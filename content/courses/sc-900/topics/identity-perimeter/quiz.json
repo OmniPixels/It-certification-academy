@@ -1,0 +1,37 @@
+[
+  {
+    "id": "identity-perimeter-check",
+    "objectiveIds": [
+      "sc-900.1.2.6"
+    ],
+    "type": "single",
+    "prompt": "In federated sign-in, what does the relying application do after receiving an assertion?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Store the partner's password for later checking",
+        "rationale": "Federation allows reliance on trusted proof without the application independently storing the user's password."
+      },
+      {
+        "id": "a",
+        "text": "Validate the trusted assertion and apply its own access rules",
+        "rationale": "The assertion supports identity verification. Authorization depends on application policy."
+      },
+      {
+        "id": "b",
+        "text": "Accept any assertion with a familiar user name",
+        "rationale": "A familiar claim is insufficient without trusted proof and validation."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

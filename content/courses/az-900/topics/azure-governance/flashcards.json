@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-governance-recall",
+    "conceptId": "azure-governance",
+    "prompt": "How does Azure Policy differ from a resource lock?",
+    "answer": "Policy checks configuration against rules. A resource lock restricts certain control-plane actions such as deletion."
+  }
+]

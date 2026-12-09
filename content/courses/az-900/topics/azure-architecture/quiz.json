@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-architecture-check",
+    "objectiveIds": [
+      "az-900.2.1.6"
+    ],
+    "type": "single",
+    "prompt": "What scope is designed to organize multiple Azure subscriptions under common governance?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "A resource group",
+        "rationale": "Resource groups exist inside subscriptions."
+      },
+      {
+        "id": "c",
+        "text": "An availability zone",
+        "rationale": "A zone is a physical resiliency boundary, not a governance container."
+      },
+      {
+        "id": "a",
+        "text": "A management group",
+        "rationale": "Management groups can group subscriptions and propagate governance."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

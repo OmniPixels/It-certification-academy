@@ -1,0 +1,37 @@
+[
+  {
+    "id": "service-trust-privacy-check",
+    "objectiveIds": [
+      "sc-900.4.1.1"
+    ],
+    "type": "single",
+    "prompt": "Where should a team look for Microsoft cloud provider audit reports and assurance material?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The Service Trust Portal",
+        "rationale": "It makes supported provider assurance information available to eligible users."
+      },
+      {
+        "id": "b",
+        "text": "The Azure pricing calculator",
+        "rationale": "The calculator estimates prospective service spend."
+      },
+      {
+        "id": "c",
+        "text": "A user’s Entra sign-in log",
+        "rationale": "Sign-in logs show authentication events, not provider audit reports."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

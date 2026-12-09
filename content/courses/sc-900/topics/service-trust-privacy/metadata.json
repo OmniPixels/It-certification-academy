@@ -1,0 +1,22 @@
+{
+  "title": "Service Trust Portal and Microsoft privacy principles",
+  "conceptId": "service-trust-privacy",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.4.1.1",
+    "sc-900.4.1.2"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/compliance/assurance/stp-get-started",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

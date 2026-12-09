@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entra-sign-in-check",
+    "objectiveIds": [
+      "sc-900.2.2.3"
+    ],
+    "type": "single",
+    "prompt": "What capability checks a new password against banned password patterns?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Azure Firewall",
+        "rationale": "A firewall manages network traffic rather than directory password choices."
+      },
+      {
+        "id": "c",
+        "text": "Microsoft Purview eDiscovery",
+        "rationale": "eDiscovery supports finding and managing relevant content for cases."
+      },
+      {
+        "id": "a",
+        "text": "Microsoft Entra Password Protection",
+        "rationale": "It evaluates attempted passwords against available banned-password protections."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

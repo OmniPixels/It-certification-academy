@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-compute-recall",
+    "conceptId": "azure-compute",
+    "prompt": "What are core resources behind an Azure VM?",
+    "answer": "A VM size and image, OS and optional data disks, and networking such as a NIC and subnet."
+  }
+]

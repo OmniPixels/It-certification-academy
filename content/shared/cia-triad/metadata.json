@@ -1,0 +1,13 @@
+{
+  "title": "The CIA triad",
+  "conceptId": "cia-triad",
+  "prerequisites": [],
+  "objectives": ["1.1"],
+  "minutes": 12,
+  "version": 1,
+  "status": "reviewed",
+  "sources": [
+    {"url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline", "accessed": "2026-12-09"},
+    {"url": "https://csrc.nist.gov/pubs/fips/199/final", "accessed": "2026-12-09"}
+  ]
+}

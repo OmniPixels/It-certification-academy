@@ -1,0 +1,37 @@
+[
+  {
+    "id": "purview-retention-check",
+    "objectiveIds": [
+      "sc-900.4.3.5"
+    ],
+    "type": "single",
+    "prompt": "What should a team use when specific board minutes require item-level record behavior?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A retention label configured for the applicable record requirements",
+        "rationale": "An item-level retention label can apply appropriate records behavior."
+      },
+      {
+        "id": "b",
+        "text": "A sensitivity label alone",
+        "rationale": "Sensitivity labels address classification and protection, not all retention behavior."
+      },
+      {
+        "id": "c",
+        "text": "A network security group",
+        "rationale": "An NSG restricts network traffic and does not govern record disposition."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "entra-sign-in-recall",
+    "conceptId": "entra-sign-in",
+    "prompt": "How can passwordless and MFA overlap?",
+    "answer": "A passwordless method can use multiple factor categories, for example possession of a bound credential plus local verification, when the method and policy support it."
+  }
+]

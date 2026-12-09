@@ -1,0 +1,8 @@
+[
+  {
+    "id": "cloud-benefits-recall",
+    "conceptId": "cloud-benefits",
+    "prompt": "How does elasticity relate to scalability?",
+    "answer": "Scalability is the capacity to handle more work. Elasticity adjusts provisioned capacity as demand changes."
+  }
+]

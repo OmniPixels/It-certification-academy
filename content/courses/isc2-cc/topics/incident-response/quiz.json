@@ -1,0 +1,37 @@
+[
+  {
+    "id": "incident-response-check",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "single",
+    "prompt": "What is a tabletop exercise especially suited to evaluate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whether decision-makers know their roles and can coordinate during a simulated incident",
+        "rationale": "A tabletop walks through decisions and communications before an emergency."
+      },
+      {
+        "id": "b",
+        "text": "Whether a backup physically restores within the required time",
+        "rationale": "A technical restoration test is needed to measure this."
+      },
+      {
+        "id": "c",
+        "text": "Whether all production controls are effective against every attack",
+        "rationale": "No single exercise establishes universal coverage."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

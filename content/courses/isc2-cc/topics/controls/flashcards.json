@@ -1,0 +1,8 @@
+[
+  {
+    "id": "controls-recall",
+    "conceptId": "controls",
+    "prompt": "What difference do control mechanism and control function capture?",
+    "answer": "Mechanism describes how a control operates. Function describes the effect it is intended to have."
+  }
+]

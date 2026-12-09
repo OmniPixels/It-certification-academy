@@ -1,0 +1,37 @@
+[
+  {
+    "id": "purview-investigation-check",
+    "objectiveIds": [
+      "sc-900.4.4.2"
+    ],
+    "type": "single",
+    "prompt": "A legal team needs to preserve and review communications relevant to a case. Which solution is the best match?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Azure Network Security Groups",
+        "rationale": "NSGs apply network rules and are not a legal case workflow."
+      },
+      {
+        "id": "a",
+        "text": "Microsoft Purview eDiscovery",
+        "rationale": "Its supported case workflows include preservation, search and review."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft Entra Conditional Access",
+        "rationale": "Conditional Access evaluates access conditions rather than preserving case content."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

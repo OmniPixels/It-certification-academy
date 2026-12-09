@@ -1,0 +1,25 @@
+{
+  "title": "Portal, Cloud Shell, Azure Arc and infrastructure as code",
+  "conceptId": "azure-management",
+  "prerequisites": [],
+  "objectives": [
+    "az-900.3.3.1",
+    "az-900.3.3.2",
+    "az-900.3.3.3",
+    "az-900.3.3.4",
+    "az-900.3.3.5"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

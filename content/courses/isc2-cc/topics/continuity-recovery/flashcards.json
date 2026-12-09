@@ -1,0 +1,8 @@
+[
+  {
+    "id": "continuity-recovery-recall",
+    "conceptId": "continuity-recovery",
+    "prompt": "Why do teams retain backups alongside replicas?",
+    "answer": "Replicas can maintain service during certain failures, while independently retained backups can preserve earlier data states."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "defender-xdr-recall",
+    "conceptId": "defender-xdr",
+    "prompt": "What is the role of Microsoft Defender XDR across products?",
+    "answer": "Correlate supported security signals and expose related incidents for investigation and response."
+  }
+]

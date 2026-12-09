@@ -1,0 +1,37 @@
+[
+  {
+    "id": "service-models-check",
+    "objectiveIds": [
+      "az-900.1.3.4"
+    ],
+    "type": "single",
+    "prompt": "Which model best fits an existing application that requires customer control of its guest operating system?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Platform as a service in every case",
+        "rationale": "PaaS typically limits customer management of the underlying OS."
+      },
+      {
+        "id": "a",
+        "text": "Infrastructure as a service",
+        "rationale": "An IaaS VM ordinarily gives the customer control of the guest OS."
+      },
+      {
+        "id": "b",
+        "text": "Software as a service",
+        "rationale": "SaaS delivers the application and does not ordinarily expose the provider-managed guest OS."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

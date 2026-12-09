@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-monitoring-check",
+    "objectiveIds": [
+      "az-900.3.4.3"
+    ],
+    "type": "single",
+    "prompt": "Which capability best fits investigating latency across application requests and dependencies?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Azure Advisor alone",
+        "rationale": "Advisor offers recommendations and is not the primary request tracing tool."
+      },
+      {
+        "id": "c",
+        "text": "Azure Policy",
+        "rationale": "Policy evaluates resource configuration rules."
+      },
+      {
+        "id": "a",
+        "text": "Azure Monitor Application Insights",
+        "rationale": "It provides application-level performance telemetry for instrumented applications."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

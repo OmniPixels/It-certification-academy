@@ -1,0 +1,8 @@
+[
+  {
+    "id": "defender-cloud-recall",
+    "conceptId": "defender-cloud",
+    "prompt": "What is the difference between posture management and workload protection?",
+    "answer": "Posture management evaluates configuration and exposure. Workload protection adds defenses and detections for supported running resources."
+  }
+]

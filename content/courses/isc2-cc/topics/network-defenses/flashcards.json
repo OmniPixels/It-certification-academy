@@ -1,0 +1,8 @@
+[
+  {
+    "id": "network-defenses-recall",
+    "conceptId": "network-defenses",
+    "prompt": "How do IDS and IPS generally differ?",
+    "answer": "An IDS detects and reports. An IPS is positioned and configured to intervene in traffic."
+  }
+]

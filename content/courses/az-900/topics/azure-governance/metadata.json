@@ -1,0 +1,23 @@
+{
+  "title": "Azure Policy, resource locks and Purview",
+  "conceptId": "azure-governance",
+  "prerequisites": [],
+  "objectives": [
+    "az-900.3.2.1",
+    "az-900.3.2.2",
+    "az-900.3.2.3"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

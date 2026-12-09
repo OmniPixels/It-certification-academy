@@ -1,0 +1,37 @@
+[
+  {
+    "id": "purview-information-protection-check",
+    "objectiveIds": [
+      "sc-900.4.3.2"
+    ],
+    "type": "single",
+    "prompt": "Which tool is best for reviewing relevant labeling and data-protection activity across supported locations?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Azure Advisor",
+        "rationale": "Advisor produces Azure resource recommendations rather than Purview labeling activity."
+      },
+      {
+        "id": "a",
+        "text": "Activity explorer",
+        "rationale": "It presents activity events for supported Purview data-protection contexts."
+      },
+      {
+        "id": "b",
+        "text": "Content explorer",
+        "rationale": "It primarily shows classified content and where it is found."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

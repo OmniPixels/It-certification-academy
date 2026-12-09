@@ -1,0 +1,14 @@
+[
+  {
+    "id": "authn",
+    "conceptId": "authentication",
+    "prompt": "What is authentication?",
+    "answer": "Verifying proof associated with the claimed identity."
+  },
+  {
+    "id": "authz",
+    "conceptId": "authentication",
+    "prompt": "What is authorization?",
+    "answer": "Deciding whether a given identity may perform an action on a particular resource."
+  }
+]

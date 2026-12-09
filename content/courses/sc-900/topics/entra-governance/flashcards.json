@@ -1,0 +1,8 @@
+[
+  {
+    "id": "entra-governance-recall",
+    "conceptId": "entra-governance",
+    "prompt": "How do user risk and sign-in risk differ?",
+    "answer": "User risk concerns possible compromise of the identity. Sign-in risk concerns the likelihood that a specific authentication is unauthorized."
+  }
+]

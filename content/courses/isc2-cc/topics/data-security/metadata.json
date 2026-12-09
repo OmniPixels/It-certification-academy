@@ -1,0 +1,21 @@
+{
+  "title": "Data handling, encryption and hashing",
+  "conceptId": "data-security",
+  "prerequisites": [],
+  "objectives": [
+    "5.1"
+  ],
+  "minutes": 12,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

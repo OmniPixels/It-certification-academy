@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-cost-check",
+    "objectiveIds": [
+      "az-900.3.1.2"
+    ],
+    "type": "single",
+    "prompt": "Which tool is best for modeling Azure spend before deploying a planned service?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Microsoft Purview",
+        "rationale": "Purview addresses data governance and compliance capabilities."
+      },
+      {
+        "id": "a",
+        "text": "The Azure pricing calculator",
+        "rationale": "It estimates cost from planned services, configurations and consumption."
+      },
+      {
+        "id": "b",
+        "text": "Azure Service Health",
+        "rationale": "It reports relevant Azure service events and planned maintenance."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

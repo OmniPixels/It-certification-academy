@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-infrastructure-security-check",
+    "objectiveIds": [
+      "sc-900.3.1.6"
+    ],
+    "type": "single",
+    "prompt": "Which service enables managed remote administration without assigning the target Azure VM a public IP?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Bastion",
+        "rationale": "Bastion provides supported RDP or SSH connectivity to VMs through a managed path."
+      },
+      {
+        "id": "b",
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault manages keys, secrets and certificates."
+      },
+      {
+        "id": "c",
+        "text": "Azure WAF",
+        "rationale": "WAF filters supported HTTP application traffic and is not the VM administration gateway."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

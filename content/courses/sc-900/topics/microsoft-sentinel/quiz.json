@@ -1,0 +1,37 @@
+[
+  {
+    "id": "microsoft-sentinel-check",
+    "objectiveIds": [
+      "sc-900.3.3.1"
+    ],
+    "type": "single",
+    "prompt": "Which capability can orchestrate approved steps across several systems after an incident opens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "SOAR",
+        "rationale": "Orchestration and automation coordinate response steps across systems."
+      },
+      {
+        "id": "b",
+        "text": "A standalone DNS zone",
+        "rationale": "A DNS zone stores name records and does not manage response workflows."
+      },
+      {
+        "id": "c",
+        "text": "Data classification alone",
+        "rationale": "Classification informs data handling and does not orchestrate an incident workflow."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

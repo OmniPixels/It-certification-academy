@@ -1,0 +1,37 @@
+[
+  {
+    "id": "network-defenses-check",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "What is the best initial way to reduce the exposure of guest wireless users to internal printers and controllers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Place guests in a dedicated network with restrictive boundary rules",
+        "rationale": "This limits routing and access between guest devices and internal services."
+      },
+      {
+        "id": "b",
+        "text": "Assign guests a familiar network name",
+        "rationale": "A network name is not an authorization or isolation control."
+      },
+      {
+        "id": "c",
+        "text": "Allow devices to pair by Bluetooth automatically",
+        "rationale": "Automatic pairing does not create a boundary between Wi-Fi networks."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

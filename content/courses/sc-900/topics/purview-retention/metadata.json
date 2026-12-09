@@ -1,0 +1,22 @@
+{
+  "title": "Purview records management and retention",
+  "conceptId": "purview-retention",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.4.3.5",
+    "sc-900.4.3.6"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/retention",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

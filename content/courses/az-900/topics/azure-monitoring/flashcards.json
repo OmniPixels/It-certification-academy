@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-monitoring-recall",
+    "conceptId": "azure-monitoring",
+    "prompt": "What is the difference between Service Health and Azure Monitor?",
+    "answer": "Service Health conveys relevant Azure platform incidents and maintenance. Azure Monitor collects and analyzes telemetry for workloads and resources."
+  }
+]

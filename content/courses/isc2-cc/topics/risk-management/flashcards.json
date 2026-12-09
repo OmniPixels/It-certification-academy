@@ -1,0 +1,8 @@
+[
+  {
+    "id": "risk-management-recall",
+    "conceptId": "risk-management",
+    "prompt": "What is residual risk?",
+    "answer": "The exposure that remains after the relevant controls are applied."
+  }
+]

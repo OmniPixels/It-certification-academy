@@ -1,0 +1,8 @@
+[
+  {
+    "id": "entra-access-recall",
+    "conceptId": "entra-access",
+    "prompt": "What is the main purpose of Conditional Access?",
+    "answer": "Evaluate applicable sign-in and access signals and enforce configured grant, block or session controls."
+  }
+]

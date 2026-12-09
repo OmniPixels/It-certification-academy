@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-governance-check",
+    "objectiveIds": [
+      "az-900.3.2.2"
+    ],
+    "type": "single",
+    "prompt": "Which feature can deny some deployments in an unapproved Azure region?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "A delete lock",
+        "rationale": "A delete lock blocks deletion at its scope and does not enforce region selection."
+      },
+      {
+        "id": "c",
+        "text": "Purview classification",
+        "rationale": "Classification describes or labels data and does not enforce the deployment region."
+      },
+      {
+        "id": "a",
+        "text": "Azure Policy with an appropriate deny effect",
+        "rationale": "Policy can evaluate a configuration against organizational rules as requests are processed."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

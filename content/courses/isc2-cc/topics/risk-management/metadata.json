@@ -1,0 +1,21 @@
+{
+  "title": "Managing cybersecurity risk",
+  "conceptId": "risk-management",
+  "prerequisites": [],
+  "objectives": [
+    "1.2"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Segmentation, defense in depth and Zero Trust",
+  "conceptId": "network-architecture",
+  "prerequisites": [],
+  "objectives": [
+    "4.2"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

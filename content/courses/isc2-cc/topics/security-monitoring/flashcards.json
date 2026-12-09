@@ -1,0 +1,8 @@
+[
+  {
+    "id": "security-monitoring-recall",
+    "conceptId": "security-monitoring",
+    "prompt": "What questions guide triage?",
+    "answer": "Is the signal credible, what systems or data may be affected, and how quickly should the organization act?"
+  }
+]

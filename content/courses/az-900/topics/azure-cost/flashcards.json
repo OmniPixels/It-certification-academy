@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-cost-recall",
+    "conceptId": "azure-cost",
+    "prompt": "Do Azure budgets by themselves stop resources when the limit is reached?",
+    "answer": "No. Budgets alert at configured thresholds. Stopping resources requires a separately designed action."
+  }
+]

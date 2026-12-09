@@ -1,0 +1,17 @@
+{
+  "title": "Building security awareness",
+  "conceptId": "security-awareness",
+  "prerequisites": [],
+  "objectives": [
+    "2.3"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

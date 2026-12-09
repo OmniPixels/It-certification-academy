@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-management-recall",
+    "conceptId": "azure-management",
+    "prompt": "What relationship do Cloud Shell and Azure CLI have?",
+    "answer": "Cloud Shell provides a hosted environment. Azure CLI is a command tool that can run there or in another suitable environment."
+  }
+]

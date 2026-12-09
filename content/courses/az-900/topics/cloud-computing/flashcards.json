@@ -1,0 +1,8 @@
+[
+  {
+    "id": "cloud-computing-recall",
+    "conceptId": "cloud-computing",
+    "prompt": "What does consumption-based pricing measure?",
+    "answer": "Actual metered usage, such as requests, compute time, storage or other billable service activity."
+  }
+]

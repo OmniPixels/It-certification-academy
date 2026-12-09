@@ -1,0 +1,37 @@
+[
+  {
+    "id": "purview-compliance-check",
+    "objectiveIds": [
+      "sc-900.4.2.3"
+    ],
+    "type": "single",
+    "prompt": "What does a higher compliance score directly indicate?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Legal certification for every regulation",
+        "rationale": "A compliance score does not establish legal status."
+      },
+      {
+        "id": "c",
+        "text": "Fewer successful network connections",
+        "rationale": "The score does not measure network traffic."
+      },
+      {
+        "id": "a",
+        "text": "Progress on scored improvement actions within the relevant assessment context",
+        "rationale": "The score reflects the tool’s assessment and scoring model."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

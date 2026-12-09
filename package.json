@@ -1,0 +1,51 @@
+{
+  "name": "it-academy",
+  "version": "1.0.0",
+  "description": "Local-first study site for foundational IT certifications.",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "validate": "node --import tsx scripts/validate-content.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OmniPixels/It-certification-academy.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/OmniPixels/It-certification-academy/issues"
+  },
+  "homepage": "https://github.com/OmniPixels/It-certification-academy#readme",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "mdast-util-to-string": "^4.0.0",
+    "mermaid": "^12.4.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "tailwindcss": "^4.3.5",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/hast": "^3.0.5",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "asset-protection-recall",
+    "conceptId": "asset-protection",
+    "prompt": "Why record end-of-support dates?",
+    "answer": "The organization can plan replacement or an approved mitigation before fixes and vendor assistance end."
+  }
+]

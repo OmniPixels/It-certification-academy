@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-networking-check",
+    "objectiveIds": [
+      "az-900.2.2.6"
+    ],
+    "type": "single",
+    "prompt": "Which Azure feature gives supported services a private IP address in a VNet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Private Endpoint",
+        "rationale": "Private Endpoint creates access through a private address in the virtual network."
+      },
+      {
+        "id": "b",
+        "text": "ExpressRoute alone",
+        "rationale": "ExpressRoute supplies a private connectivity path and does not itself create a service private endpoint."
+      },
+      {
+        "id": "c",
+        "text": "Azure DNS public zones",
+        "rationale": "A public zone hosts records visible via public DNS."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

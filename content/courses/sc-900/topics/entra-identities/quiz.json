@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entra-identities-check",
+    "objectiveIds": [
+      "sc-900.2.1.2"
+    ],
+    "type": "single",
+    "prompt": "An Azure-hosted job needs to read a specific storage container without a password in its code. Which identity fits when supported?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "A shared librarian account",
+        "rationale": "Sharing a user identity increases privilege and weakens auditing."
+      },
+      {
+        "id": "c",
+        "text": "An unauthenticated public endpoint",
+        "rationale": "Public access removes the intended identity check."
+      },
+      {
+        "id": "a",
+        "text": "A managed identity with appropriate access",
+        "rationale": "It can obtain tokens and can be assigned scoped permissions without an application-stored password."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

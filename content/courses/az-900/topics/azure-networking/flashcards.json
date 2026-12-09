@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-networking-recall",
+    "conceptId": "azure-networking",
+    "prompt": "What must be verified after adding a private endpoint?",
+    "answer": "Client DNS and network reachability, service access permissions, and whether public network access remains enabled."
+  }
+]

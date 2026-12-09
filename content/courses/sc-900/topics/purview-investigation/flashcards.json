@@ -1,0 +1,8 @@
+[
+  {
+    "id": "purview-investigation-recall",
+    "conceptId": "purview-investigation",
+    "prompt": "How does Audit differ from eDiscovery?",
+    "answer": "Audit supplies records of supported activities. eDiscovery supports finding, preserving and reviewing content for cases."
+  }
+]

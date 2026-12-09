@@ -1,0 +1,17 @@
+{
+  "title": "Redundancy, business continuity and disaster recovery",
+  "conceptId": "continuity-recovery",
+  "prerequisites": [],
+  "objectives": [
+    "2.2"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

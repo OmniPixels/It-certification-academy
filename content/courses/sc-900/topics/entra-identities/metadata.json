@@ -1,0 +1,23 @@
+{
+  "title": "Microsoft Entra ID and hybrid identities",
+  "conceptId": "entra-identities",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.2.1.1",
+    "sc-900.2.1.2",
+    "sc-900.2.1.3"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

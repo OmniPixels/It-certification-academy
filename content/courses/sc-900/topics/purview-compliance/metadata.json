@@ -1,0 +1,23 @@
+{
+  "title": "Purview portal, Compliance Manager and compliance score",
+  "conceptId": "purview-compliance",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.4.2.1",
+    "sc-900.4.2.2",
+    "sc-900.4.2.3"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

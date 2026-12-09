@@ -1,0 +1,28 @@
+{
+  "title": "Azure identity, access and defense in depth",
+  "conceptId": "azure-identity",
+  "prerequisites": [],
+  "objectives": [
+    "az-900.2.4.1",
+    "az-900.2.4.2",
+    "az-900.2.4.3",
+    "az-900.2.4.4",
+    "az-900.2.4.5",
+    "az-900.2.4.6",
+    "az-900.2.4.7",
+    "az-900.2.4.8"
+  ],
+  "minutes": 12,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

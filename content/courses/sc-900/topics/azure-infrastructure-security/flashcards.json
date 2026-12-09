@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-infrastructure-security-recall",
+    "conceptId": "azure-infrastructure-security",
+    "prompt": "How do NSGs and WAF differ?",
+    "answer": "An NSG applies network traffic rules. WAF evaluates supported HTTP traffic at the web application layer."
+  }
+]

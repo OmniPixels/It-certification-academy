@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cloud-computing-check",
+    "objectiveIds": [
+      "az-900.1.1.7"
+    ],
+    "type": "single",
+    "prompt": "What suits creating thumbnails only when a scanned file arrives?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "An unrestricted shared administrator account",
+        "rationale": "Account permissions do not provide an event-driven compute service."
+      },
+      {
+        "id": "a",
+        "text": "An event-triggered serverless function",
+        "rationale": "The function can run in response to the upload without a dedicated server to maintain."
+      },
+      {
+        "id": "b",
+        "text": "A private cloud built exclusively for this task",
+        "rationale": "The scenario does not require a dedicated cloud environment."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

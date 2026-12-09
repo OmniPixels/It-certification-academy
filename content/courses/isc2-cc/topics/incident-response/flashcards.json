@@ -1,0 +1,8 @@
+[
+  {
+    "id": "incident-response-recall",
+    "conceptId": "incident-response",
+    "prompt": "What does containment aim to achieve?",
+    "answer": "Limit current harm or spread while the team gathers evidence and prepares longer-term remediation."
+  }
+]

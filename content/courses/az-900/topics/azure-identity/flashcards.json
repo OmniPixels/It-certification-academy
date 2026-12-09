@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-identity-recall",
+    "conceptId": "azure-identity",
+    "prompt": "Why can a user satisfy Conditional Access yet still receive an access-denied error from a resource?",
+    "answer": "The sign-in conditions and resource authorization are separate checks."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "title": "Entra authentication, MFA and password management",
+  "conceptId": "entra-sign-in",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.2.2.1",
+    "sc-900.2.2.2",
+    "sc-900.2.2.3"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

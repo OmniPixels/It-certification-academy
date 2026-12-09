@@ -1,0 +1,8 @@
+[
+  {
+    "id": "entra-identities-recall",
+    "conceptId": "entra-identities",
+    "prompt": "What does hybrid identity connect?",
+    "answer": "On-premises and cloud identity environments so selected identities and sign-in behavior can be managed across both."
+  }
+]
