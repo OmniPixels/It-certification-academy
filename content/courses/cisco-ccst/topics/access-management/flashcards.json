@@ -1,0 +1,8 @@
+[
+  {
+    "id": "access-management-recall",
+    "conceptId": "access-management",
+    "prompt": "Which AAA function decides whether a verified staff member may change records?",
+    "answer": "Authorization. Authorization determines permitted actions after identity is established."
+  }
+]

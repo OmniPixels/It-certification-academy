@@ -1,0 +1,37 @@
+[
+  {
+    "id": "network-addressing-check",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "single",
+    "prompt": "What directly prevents guest devices from reaching a staff-only service across segments?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "A different MAC address on each device",
+        "rationale": "This does not address the evidence in the scenario. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+      },
+      {
+        "id": "a",
+        "text": "An enforced rule that denies guest-to-staff access",
+        "rationale": "Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+      },
+      {
+        "id": "b",
+        "text": "A private IPv4 address on the guest device",
+        "rationale": "This does not meet the requirement in the scenario. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

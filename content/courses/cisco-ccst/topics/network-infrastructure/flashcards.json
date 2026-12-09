@@ -1,0 +1,8 @@
+[
+  {
+    "id": "network-infrastructure-recall",
+    "conceptId": "network-infrastructure",
+    "prompt": "Which tool detects suspicious traffic without necessarily blocking it?",
+    "answer": "An intrusion detection system. Detection supplies a signal. Prevention adds enforcement."
+  }
+]

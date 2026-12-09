@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cryptography-check",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "single",
+    "prompt": "Which evidence best verifies both the release bytes and their publisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A valid signature checked against a trusted publisher key",
+        "rationale": "A trusted signature binds verification of the data to a signer."
+      },
+      {
+        "id": "b",
+        "text": "A matching filename",
+        "rationale": "This does not meet the requirement in the scenario. A trusted signature binds verification of the data to a signer."
+      },
+      {
+        "id": "c",
+        "text": "An unsigned checksum stored beside the download",
+        "rationale": "This does not address the evidence in the scenario. A trusted signature binds verification of the data to a signer."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "risk-decisions-recall",
+    "conceptId": "risk-decisions",
+    "prompt": "Who should accept a remaining business risk after controls are assessed?",
+    "answer": "The designated risk owner with authority for the affected service. Acceptance is an accountable business decision made at the proper authority level."
+  }
+]

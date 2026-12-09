@@ -1,6 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 const port = 4173;
+const python = process.platform === "win32" ? "python" : "python3";
 export default defineConfig({
   testDir: "tests",
   use: {
@@ -12,7 +13,7 @@ export default defineConfig({
     { name: "Mobile Chromium", use: { ...devices["Pixel 7"] } },
   ],
   webServer: {
-    command: `python3 -m http.server ${port} --bind 127.0.0.1 --directory out`,
+    command: `${python} -m http.server ${port} --bind 127.0.0.1 --directory out`,
     url: `http://127.0.0.1:${port}`,
     reuseExistingServer: false,
   },

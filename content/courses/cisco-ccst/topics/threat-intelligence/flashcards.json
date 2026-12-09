@@ -1,0 +1,8 @@
+[
+  {
+    "id": "threat-intelligence-recall",
+    "conceptId": "threat-intelligence",
+    "prompt": "A feed lists a CVE as actively exploited. What should happen before marking a specific endpoint affected?",
+    "answer": "Confirm its installed version and configuration against authoritative affected-product details. Threat intelligence supplies context. Local evidence establishes applicability."
+  }
+]

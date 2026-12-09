@@ -1,0 +1,8 @@
+[
+  {
+    "id": "secure-network-access-recall",
+    "conceptId": "secure-network-access",
+    "prompt": "Which control can place a laptop with missing updates onto a restricted network at connection time?",
+    "answer": "Network access control. NAC can evaluate device posture and assign restricted access."
+  }
+]

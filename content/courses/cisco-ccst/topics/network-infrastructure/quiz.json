@@ -1,0 +1,37 @@
+[
+  {
+    "id": "network-infrastructure-check",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "single",
+    "prompt": "Which tool detects suspicious traffic without necessarily blocking it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An intrusion detection system",
+        "rationale": "Detection supplies a signal. Prevention adds enforcement."
+      },
+      {
+        "id": "b",
+        "text": "An inline prevention rule",
+        "rationale": "This does not meet the requirement in the scenario. Detection supplies a signal. Prevention adds enforcement."
+      },
+      {
+        "id": "c",
+        "text": "A storage backup",
+        "rationale": "This does not address the evidence in the scenario. Detection supplies a signal. Prevention adds enforcement."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

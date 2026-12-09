@@ -1,0 +1,8 @@
+[
+  {
+    "id": "endpoint-compliance-recall",
+    "conceptId": "endpoint-compliance",
+    "prompt": "What is the best evidence that a specific device meets the encryption policy?",
+    "answer": "Current device posture evidence matched to the asset record. A current, identified measurement shows whether the required control is active."
+  }
+]

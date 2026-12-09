@@ -1,0 +1,37 @@
+[
+  {
+    "id": "continuity-recovery-check",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "single",
+    "prompt": "Which measurement describes how far back in time restored data may be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Recovery point objective",
+        "rationale": "The recovery point objective limits acceptable data loss measured in time."
+      },
+      {
+        "id": "b",
+        "text": "Recovery time objective",
+        "rationale": "This does not meet the requirement in the scenario. The recovery point objective limits acceptable data loss measured in time."
+      },
+      {
+        "id": "c",
+        "text": "The backup storage capacity",
+        "rationale": "This does not address the evidence in the scenario. The recovery point objective limits acceptable data loss measured in time."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

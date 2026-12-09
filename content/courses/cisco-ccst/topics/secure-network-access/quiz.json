@@ -1,0 +1,37 @@
+[
+  {
+    "id": "secure-network-access-check",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "single",
+    "prompt": "Which control can place a laptop with missing updates onto a restricted network at connection time?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "File encryption",
+        "rationale": "This does not address the evidence in the scenario. NAC can evaluate device posture and assign restricted access."
+      },
+      {
+        "id": "a",
+        "text": "Network access control",
+        "rationale": "NAC can evaluate device posture and assign restricted access."
+      },
+      {
+        "id": "b",
+        "text": "A DNS alias",
+        "rationale": "This does not meet the requirement in the scenario. NAC can evaluate device posture and assign restricted access."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

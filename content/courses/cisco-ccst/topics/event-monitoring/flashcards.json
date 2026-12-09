@@ -1,0 +1,8 @@
+[
+  {
+    "id": "event-monitoring-recall",
+    "conceptId": "event-monitoring",
+    "prompt": "Which action is appropriate when a correlated alert meets the escalation threshold?",
+    "answer": "Open the incident record and notify the on-call responder with supporting evidence. Escalation preserves context and gets the case to someone authorized to respond."
+  }
+]

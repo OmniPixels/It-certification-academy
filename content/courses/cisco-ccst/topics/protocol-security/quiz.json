@@ -1,0 +1,37 @@
+[
+  {
+    "id": "protocol-security-check",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "single",
+    "prompt": "The intended server resolves to different addresses on two kiosks. Which service should support check first?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "The keyboard driver",
+        "rationale": "This does not meet the requirement in the scenario. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+      },
+      {
+        "id": "c",
+        "text": "The storage encryption key",
+        "rationale": "This does not address the evidence in the scenario. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+      },
+      {
+        "id": "a",
+        "text": "DNS resolution and the configured resolver",
+        "rationale": "DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

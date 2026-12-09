@@ -4,7 +4,7 @@
 
 - [x] Read PROJECT.md and inspect the GitHub checkout.
 - [x] Verify current ISC2 and Microsoft objectives before writing their lessons.
-- [ ] Verify the detailed Cisco exam blueprint before mapping objectives or authoring Cisco lectures.
+- [x] Verify the detailed Cisco exam blueprint before mapping objectives or authoring Cisco lectures.
 - [x] Create a static App Router catalog, expandable syllabi, and a reusable topic route.
 - [x] Add typed Markdown and JSON contracts, content validation, SVG and Mermaid.
 - [x] Write the ISC2 CIA triad lecture and a shared authentication lecture with an ISC2 extension.
@@ -14,7 +14,7 @@
 - [x] Pass content validation, ESLint, TypeScript, static export and eight Playwright checks. All 49 lesson routes return their expected headings and practice sections.
 - [x] Add draft lecture coverage for every numbered ISC2 CC objective.
 - [x] Add draft lecture coverage for every AZ-900 and SC-900 study-guide objective.
-- [ ] Author Cisco CCST lectures after verifying the detailed 100-160 blueprint.
+- [x] Author one original Cisco CCST lecture, knowledge check, and flashcard for each of the 23 numbered objectives.
 - [ ] Review lecture depth and expand practice coverage for individual Microsoft objective bullets.
 - [ ] Add domain assessments, mock exams, missed-objective review and progress transfer.
 - [ ] Add installability, explicit offline course downloads and offline tests.
@@ -32,14 +32,14 @@
 
 ## Course coverage
 
-Source retrieval date for all entries is 2026-12-09. “Reviewed” below refers to the published lesson material. Further review is part of the release audit.
+Each syllabus records its official source and retrieval date. “Reviewed” below refers to the published lesson material. Further review is part of the release audit.
 
 | Exam | Official outline version | Current published coverage | Remaining |
 | --- | --- | --- | --- |
 | ISC2 CC | Effective 2026-09-01 | 21 lessons cover all 19 numbered objectives. Objective 1.1 uses the original reviewed lessons, with new draft lessons across all five domains and integrated AI examples. | Independent content review and expanded practice. |
 | AZ-900 | Skills measured 2026-07-20 | 12 draft lessons map to all 57 skill bullets, with one scenario-based question and flashcard per lesson. | Independent content review and expanded objective-specific practice. |
 | SC-900 | Skills measured 2026-10-21 | 16 lessons map to all 58 skill bullets. The shared authentication lesson is reviewed, and 15 additional lessons are drafts. | Independent content review and expanded objective-specific practice. |
-| Cisco CCST Cybersecurity (100-160) | Detailed outline unverified | Catalog entry and official source link. | Cisco’s public overview confirms the scope. The detailed Learning Network page returned an app shell, and the attempted PDF URLs did not return a blueprint. An official outline copy is needed for objective mapping. |
+| Cisco CCST Cybersecurity (100-160) | Cisco Learning Network outline retrieved December 8, 2026 | 23 draft lessons map to all numbered objectives across five domains. Each lesson has a worked scenario, quiz, and flashcard. | Independent content review and expanded practice. |
 
 The versioned syllabi retain exam dates, official source URLs, published weights where available, and objective mappings. Microsoft Learn does not assign IDs to individual skill bullets. The Academy assigns stable local IDs for those bullets. Run `npm run validate` to check content contracts and see the objective reference counts.
 

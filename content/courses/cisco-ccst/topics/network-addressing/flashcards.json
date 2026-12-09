@@ -1,0 +1,8 @@
+[
+  {
+    "id": "network-addressing-recall",
+    "conceptId": "network-addressing",
+    "prompt": "What directly prevents guest devices from reaching a staff-only service across segments?",
+    "answer": "An enforced rule that denies guest-to-staff access. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+  }
+]

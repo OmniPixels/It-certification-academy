@@ -1,0 +1,37 @@
+[
+  {
+    "id": "risk-decisions-check",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "single",
+    "prompt": "Who should accept a remaining business risk after controls are assessed?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "The tool that assigned its severity",
+        "rationale": "This does not address the evidence in the scenario. Acceptance is an accountable business decision made at the proper authority level."
+      },
+      {
+        "id": "a",
+        "text": "The designated risk owner with authority for the affected service",
+        "rationale": "Acceptance is an accountable business decision made at the proper authority level."
+      },
+      {
+        "id": "b",
+        "text": "The first person to see the ticket",
+        "rationale": "This does not meet the requirement in the scenario. Acceptance is an accountable business decision made at the proper authority level."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

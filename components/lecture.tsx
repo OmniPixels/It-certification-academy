@@ -207,7 +207,7 @@ export function Lecture({ blocks, href }: { blocks: LectureBlock[]; href: string
         ...old, bookmarks: { ...old.bookmarks, [href]: !old.bookmarks[href] },
       }))}>{progress.bookmarks[href] ? "Bookmarked" : "Bookmark"}</button>
       <button className="button" aria-pressed={complete} disabled={!ready} onClick={() => save(old => {
-          const completed = { ...old.completed };
+        const completed = { ...old.completed };
         for (const block of blocks) {
           if (complete) delete completed[block.id];
           else completed[block.id] = block.version;

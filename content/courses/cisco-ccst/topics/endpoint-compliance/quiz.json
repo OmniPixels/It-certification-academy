@@ -1,0 +1,37 @@
+[
+  {
+    "id": "endpoint-compliance-check",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "single",
+    "prompt": "What is the best evidence that a specific device meets the encryption policy?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Its original purchase date",
+        "rationale": "This does not meet the requirement in the scenario. A current, identified measurement shows whether the required control is active."
+      },
+      {
+        "id": "c",
+        "text": "A user saying it has always worked",
+        "rationale": "This does not address the evidence in the scenario. A current, identified measurement shows whether the required control is active."
+      },
+      {
+        "id": "a",
+        "text": "Current device posture evidence matched to the asset record",
+        "rationale": "A current, identified measurement shows whether the required control is active."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

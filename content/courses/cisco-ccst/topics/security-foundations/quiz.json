@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-foundations-check",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "single",
+    "prompt": "Which action most directly improves service availability after a tablet fails?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep a tested spare tablet",
+        "rationale": "A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+      },
+      {
+        "id": "b",
+        "text": "Encrypt its storage",
+        "rationale": "This does not meet the requirement in the scenario. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+      },
+      {
+        "id": "c",
+        "text": "Review who can export records",
+        "rationale": "This does not address the evidence in the scenario. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

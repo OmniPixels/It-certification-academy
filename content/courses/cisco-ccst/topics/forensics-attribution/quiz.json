@@ -1,0 +1,37 @@
+[
+  {
+    "id": "forensics-attribution-check",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "single",
+    "prompt": "What best demonstrates who handled an evidence drive after collection?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "A list of possible attackers",
+        "rationale": "This does not address the evidence in the scenario. Chain of custody documents control and transfer of the evidence."
+      },
+      {
+        "id": "a",
+        "text": "A chain-of-custody record documenting each handoff",
+        "rationale": "Chain of custody documents control and transfer of the evidence."
+      },
+      {
+        "id": "b",
+        "text": "A screenshot of the case title",
+        "rationale": "This does not meet the requirement in the scenario. Chain of custody documents control and transfer of the evidence."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]
