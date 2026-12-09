@@ -1,35 +1,255 @@
 [
   {
-    "id": "security-awareness-check",
+    "id": "security-awareness-q1",
     "objectiveIds": [
       "2.3"
     ],
     "type": "single",
-    "prompt": "A message from a supposed manager requests an urgent payroll change. What should staff do first?",
+    "prompt": "A text message from \"IT support\" asks you to approve an MFA prompt so they can fix your account. What should you do?",
     "choices": [
       {
         "id": "a",
-        "text": "Verify the request using the approved internal contact method",
-        "rationale": "Independent verification checks the intent without relying on contact details supplied by the message."
+        "text": "Approve it, because IT support asked",
+        "rationale": "Approving unexpected prompts can let an attacker into your account."
       },
       {
         "id": "b",
-        "text": "Reply to the message asking whether it is legitimate",
-        "rationale": "This relies on the same unverified person or channel."
+        "text": "Reply asking for their employee ID",
+        "rationale": "The sender controls the conversation and can invent an ID."
       },
       {
         "id": "c",
-        "text": "Complete the change because the message contains familiar phrasing",
-        "rationale": "Writing style is weak evidence of authority and can be imitated."
+        "text": "Deny the prompt and report it",
+        "rationale": "Unexpected MFA prompts and requests to approve them are warning signs."
+      },
+      {
+        "id": "d",
+        "text": "Forward the message to colleagues as a warning",
+        "rationale": "Use the official reporting route so the security team can act."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-awareness-q2",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "single",
+    "prompt": "Which is security training rather than awareness?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A poster reminding everyone to lock their screens",
+        "rationale": "Posters raise awareness for everyone."
+      },
+      {
+        "id": "b",
+        "text": "Teaching help desk staff identity checks",
+        "rationale": "Training builds specific skills for a role."
+      },
+      {
+        "id": "c",
+        "text": "A monthly newsletter about phishing trends",
+        "rationale": "Newsletters are awareness activities."
+      },
+      {
+        "id": "d",
+        "text": "A university degree in cybersecurity",
+        "rationale": "A degree is education."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-awareness-q3",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "single",
+    "prompt": "A caller sounds exactly like the director and urgently requests gift card codes. What is the best response?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Buy the cards, because the voice is clearly the director's",
+        "rationale": "AI can clone voices, so voice alone is not proof."
+      },
+      {
+        "id": "b",
+        "text": "Call back on the directory number to verify",
+        "rationale": "A known, independent channel defeats impersonation."
+      },
+      {
+        "id": "c",
+        "text": "Call back the number that left the message",
+        "rationale": "That number is part of the unverified request."
+      },
+      {
+        "id": "d",
+        "text": "Ask the caller a personal question to test them",
+        "rationale": "Attackers may know personal details from public sources."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-awareness-q4",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which measures show whether awareness is changing behavior? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Reporting rate for simulated and real phishing",
+        "rationale": "More reports show people recognize and act on threats."
+      },
+      {
+        "id": "b",
+        "text": "Time from receiving a suspicious message to reporting it",
+        "rationale": "Faster reporting limits damage."
+      },
+      {
+        "id": "c",
+        "text": "Number of training certificates issued",
+        "rationale": "Completion shows attendance, not behavior."
+      },
+      {
+        "id": "d",
+        "text": "Length of the annual training video",
+        "rationale": "Length does not measure effectiveness."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-awareness-q5",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "single",
+    "prompt": "Why should staff never be punished for promptly reporting that they clicked a phishing link?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clicking links is never a security problem",
+        "rationale": "Clicking can be serious; reporting quickly limits harm."
+      },
+      {
+        "id": "b",
+        "text": "Punishment is illegal in every country",
+        "rationale": "The reason is behavioral, not legal."
+      },
+      {
+        "id": "c",
+        "text": "Blame discourages fast reporting",
+        "rationale": "A reporting culture depends on people feeling safe to admit mistakes."
+      },
+      {
+        "id": "d",
+        "text": "The security team can always undo any click",
+        "rationale": "Some damage cannot be undone, which is why speed matters."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-awareness-q6",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "boolean",
+    "prompt": "AI-generated messages can remove traditional phishing clues such as poor grammar.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Fluent AI text and cloned voices make verification processes more important than spotting mistakes."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "AI tools can produce flawless writing and convincing voices."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
         "accessed": "2026-12-09"
       }
     ]

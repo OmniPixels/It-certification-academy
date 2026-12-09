@@ -1,36 +1,256 @@
 [
   {
-    "id": "continuity-recovery-check",
+    "id": "continuity-recovery-q1",
     "objectiveIds": [
       "cisco-ccst.4.4"
     ],
     "type": "single",
-    "prompt": "Which measurement describes how far back in time restored data may be?",
+    "prompt": "Which metric describes the maximum acceptable amount of data loss, measured in time?",
     "choices": [
       {
         "id": "a",
-        "text": "Recovery point objective",
-        "rationale": "The recovery point objective limits acceptable data loss measured in time."
+        "text": "RTO",
+        "rationale": "RTO is the target time to restore service."
       },
       {
         "id": "b",
-        "text": "Recovery time objective",
-        "rationale": "This does not meet the requirement in the scenario. The recovery point objective limits acceptable data loss measured in time."
+        "text": "RPO",
+        "rationale": "The recovery point objective limits how much recent data can be lost."
       },
       {
         "id": "c",
-        "text": "The backup storage capacity",
-        "rationale": "This does not address the evidence in the scenario. The recovery point objective limits acceptable data loss measured in time."
+        "text": "MTBF",
+        "rationale": "MTBF measures average time between failures."
+      },
+      {
+        "id": "d",
+        "text": "MTD",
+        "rationale": "MTD is the maximum tolerable downtime of a function."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q2",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "single",
+    "prompt": "Backups run Sunday (full) and Monday to Saturday (incremental). The server fails Thursday afternoon. What must be restored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sunday's full backup only",
+        "rationale": "That would lose all changes from Monday to Thursday."
+      },
+      {
+        "id": "b",
+        "text": "Sunday's full backup and Wednesday's incremental backup only, in that order",
+        "rationale": "Each incremental holds only one day's changes, so Monday and Tuesday are needed too."
+      },
+      {
+        "id": "c",
+        "text": "Sunday's full plus every incremental since",
+        "rationale": "Incremental restores need the last full and every incremental since, in order."
+      },
+      {
+        "id": "d",
+        "text": "Wednesday's incremental only",
+        "rationale": "An incremental alone contains only the changes from that day."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q3",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "single",
+    "prompt": "Why should at least one backup copy be offline or immutable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It makes the nightly backup jobs finish much faster",
+        "rationale": "Offline and immutable copies are about protection, not speed."
+      },
+      {
+        "id": "b",
+        "text": "Ransomware cannot encrypt or delete it",
+        "rationale": "Attackers target reachable backups, so an unreachable or locked copy survives."
+      },
+      {
+        "id": "c",
+        "text": "It removes the need to test restores",
+        "rationale": "Every backup still needs restore testing."
+      },
+      {
+        "id": "d",
+        "text": "It satisfies the RAID requirement",
+        "rationale": "RAID is a separate redundancy feature, not a backup."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q4",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about RAID are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It keeps data available when a single disk fails",
+        "rationale": "Redundancy across disks tolerates certain disk failures."
+      },
+      {
+        "id": "b",
+        "text": "It does not protect against accidental deletion",
+        "rationale": "A deletion is applied to every disk in the array."
+      },
+      {
+        "id": "c",
+        "text": "It replaces the need for backups",
+        "rationale": "RAID is not a backup because corruption and ransomware affect all disks."
+      },
+      {
+        "id": "d",
+        "text": "It keeps a copy of data in another building",
+        "rationale": "RAID disks are in the same system and location."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q5",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "single",
+    "prompt": "Which recovery site has hardware and connectivity ready but needs data restored before use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hot site",
+        "rationale": "A hot site already has current data replicated and is ready to run."
+      },
+      {
+        "id": "b",
+        "text": "Warm site",
+        "rationale": "A warm site is partly ready and needs data restored, taking hours to days."
+      },
+      {
+        "id": "c",
+        "text": "Cold site",
+        "rationale": "A cold site provides only space, power, and cooling."
+      },
+      {
+        "id": "d",
+        "text": "Mobile site",
+        "rationale": "A mobile site is a portable facility; readiness varies."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q6",
+    "objectiveIds": [
+      "cisco-ccst.4.4"
+    ],
+    "type": "boolean",
+    "prompt": "A tabletop exercise has the team talk through a scenario to find gaps without affecting production systems.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Tabletop exercises are discussion-based and do not change live systems."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Tabletops are discussion-based and leave production untouched."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

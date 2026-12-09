@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Redundancy across a library service</title>
+  <desc id="d">Two internet providers, two firewalls, two switches, a load balancer with two application servers, RAID storage, dual power with UPS and generator, and a recovery site in another region with replicated data and an immutable backup.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="15" y="15" width="470" height="370" rx="16" fill="#ffffff" stroke="#9879d2" stroke-width="2" stroke-dasharray="8 5"/>
+    <text x="250" y="38" font-size="14" font-weight="bold">Main building</text>
+    <g font-size="12">
+      <rect x="40" y="50" width="120" height="34" rx="8" fill="#dbe6f6"/><text x="100" y="72">ISP A</text>
+      <rect x="180" y="50" width="120" height="34" rx="8" fill="#dbe6f6"/><text x="240" y="72">ISP B</text>
+      <rect x="40" y="100" width="120" height="34" rx="8" fill="#f9d9d9"/><text x="100" y="122">Firewall 1</text>
+      <rect x="180" y="100" width="120" height="34" rx="8" fill="#f9d9d9"/><text x="240" y="122">Firewall 2</text>
+      <rect x="40" y="150" width="120" height="34" rx="8" fill="#dbe6f6"/><text x="100" y="172">Switch 1</text>
+      <rect x="180" y="150" width="120" height="34" rx="8" fill="#dbe6f6"/><text x="240" y="172">Switch 2</text>
+      <rect x="100" y="200" width="140" height="34" rx="8" fill="#fbe7cf"/><text x="170" y="222">Load balancer</text>
+      <rect x="40" y="250" width="120" height="34" rx="8" fill="#d8efe3"/><text x="100" y="272">App server 1</text>
+      <rect x="180" y="250" width="120" height="34" rx="8" fill="#d8efe3"/><text x="240" y="272">App server 2</text>
+      <rect x="100" y="300" width="140" height="34" rx="8" fill="#dfd6fa"/><text x="170" y="322">RAID storage</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2">
+      <path d="M100 84 V100 M240 84 V100 M100 134 V150 M240 134 V150 M100 184 L150 200 M240 184 L190 200 M150 234 L100 250 M190 234 L240 250 M100 284 L150 300 M240 284 L190 300"/>
+    </g>
+    <rect x="320" y="60" width="150" height="130" rx="10" fill="#fbe7cf" stroke="#b8661a"/>
+    <text x="395" y="84" font-size="13" font-weight="bold">Power</text>
+    <text x="395" y="108" font-size="12">dual supplies</text>
+    <text x="395" y="130" font-size="12">UPS (minutes)</text>
+    <text x="395" y="152" font-size="12">generator (hours)</text>
+    <text x="395" y="276" font-size="12" fill="#b23b3b" font-weight="bold">Same building =</text>
+    <text x="395" y="294" font-size="12" fill="#b23b3b" font-weight="bold">shared risk</text>
+    <path d="M485 200 H515" stroke="#35215d" stroke-width="3" stroke-dasharray="6 4"/>
+    <text x="500" y="190" font-size="11">replicate</text>
+    <rect x="515" y="60" width="190" height="280" rx="16" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="610" y="90" font-size="15" font-weight="bold">Recovery site</text>
+    <text x="610" y="110" font-size="12">another region</text>
+    <rect x="535" y="130" width="150" height="40" rx="8" fill="#ffffff"/><text x="610" y="155" font-size="12">replicated data</text>
+    <rect x="535" y="185" width="150" height="54" rx="8" fill="#35215d"/>
+    <text x="610" y="208" font-size="12" fill="#ffffff" font-weight="bold">Immutable backup</text>
+    <text x="610" y="226" font-size="11" fill="#ffffff">earlier versions</text>
+    <text x="610" y="270" font-size="11">Replication can copy</text>
+    <text x="610" y="286" font-size="11">corruption; backups</text>
+    <text x="610" y="302" font-size="11">let you go back in time</text>
+  </g>
+</svg>

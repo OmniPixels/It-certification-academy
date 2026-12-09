@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-metrics-recall",
+    "id": "security-metrics-card1",
     "conceptId": "security-metrics",
-    "prompt": "What makes a metric actionable?",
-    "answer": "A defined population, reliable data, threshold or target, owner, and planned response."
+    "prompt": "What is the difference between a KPI and a KRI?",
+    "answer": "A KPI tracks performance against a goal; a KRI signals rising exposure or risk."
+  },
+  {
+    "id": "security-metrics-card2",
+    "conceptId": "security-metrics",
+    "prompt": "What five elements make a metric useful?",
+    "answer": "A clear question, defined formula, data source, target or threshold, and an owner."
+  },
+  {
+    "id": "security-metrics-card3",
+    "conceptId": "security-metrics",
+    "prompt": "What is a vanity metric?",
+    "answer": "A number that looks impressive but does not support decisions, such as total attacks blocked."
+  },
+  {
+    "id": "security-metrics-card4",
+    "conceptId": "security-metrics",
+    "prompt": "Why check the denominator when a percentage changes?",
+    "answer": "Removing items from the total can make a metric improve without any real change."
+  },
+  {
+    "id": "security-metrics-card5",
+    "conceptId": "security-metrics",
+    "prompt": "How do dashboards, scorecards, and reports differ?",
+    "answer": "Dashboards show current operations, scorecards compare against targets, reports explain trends and actions."
   }
 ]

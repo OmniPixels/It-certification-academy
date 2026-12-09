@@ -1,36 +1,256 @@
 [
   {
-    "id": "os-security-check",
+    "id": "os-security-q1",
     "objectiveIds": [
       "cisco-ccst.3.1"
     ],
     "type": "single",
-    "prompt": "Which account should a patron use for routine browsing?",
+    "prompt": "What is the main goal of operating system hardening?",
     "choices": [
       {
-        "id": "c",
-        "text": "The shared endpoint management account",
-        "rationale": "This does not address the evidence in the scenario. A standard account limits the effect of mistakes and compromised applications."
-      },
-      {
         "id": "a",
-        "text": "A standard account with only required permissions",
-        "rationale": "A standard account limits the effect of mistakes and compromised applications."
+        "text": "Reduce the attack surface",
+        "rationale": "Hardening removes or restricts unnecessary components and privileges that attackers could use."
       },
       {
         "id": "b",
-        "text": "A local administrator account",
-        "rationale": "This does not meet the requirement in the scenario. A standard account limits the effect of mistakes and compromised applications."
+        "text": "Make the computer start faster",
+        "rationale": "Performance may improve, but that is not the security purpose."
+      },
+      {
+        "id": "c",
+        "text": "Give users more control over settings",
+        "rationale": "Hardening usually restricts settings rather than expanding user control."
+      },
+      {
+        "id": "d",
+        "text": "Replace the need for patching",
+        "rationale": "Hardening complements patching; it does not replace it."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "os-security-q2",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "single",
+    "prompt": "A laptop is stolen from a car. Which control most directly protects the data on its drive?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A host firewall",
+        "rationale": "A firewall filters network traffic, but the thief has the physical drive."
+      },
+      {
+        "id": "b",
+        "text": "User Account Control",
+        "rationale": "UAC prompts for elevation in a running OS and does not stop a thief from reading the disk."
+      },
+      {
+        "id": "c",
+        "text": "Full-disk encryption such as BitLocker",
+        "rationale": "Without the key, the thief cannot read the drive's contents."
+      },
+      {
+        "id": "d",
+        "text": "Application allowlisting",
+        "rationale": "Allowlisting controls which programs run, not who can read the stored data."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "os-security-q3",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "single",
+    "prompt": "Staff at reception use a local administrator account for daily work. What is the best change?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep their admin rights but install a second antivirus product as well",
+        "rationale": "Two antivirus products can conflict and do not address excessive privilege."
+      },
+      {
+        "id": "b",
+        "text": "Give staff a standard account and keep admin rights separate",
+        "rationale": "Least privilege limits what malware or mistakes can change."
+      },
+      {
+        "id": "c",
+        "text": "Disable User Account Control so prompts don't interrupt work",
+        "rationale": "Disabling UAC removes a safeguard against unauthorized changes."
+      },
+      {
+        "id": "d",
+        "text": "Share the admin password with reception staff only",
+        "rationale": "Sharing admin credentials spreads risk and weakens accountability."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "os-security-q4",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which tools are full-disk encryption features? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "FileVault",
+        "rationale": "FileVault encrypts the startup disk on macOS."
+      },
+      {
+        "id": "b",
+        "text": "LUKS",
+        "rationale": "LUKS is the standard disk encryption format on Linux."
+      },
+      {
+        "id": "c",
+        "text": "Gatekeeper",
+        "rationale": "Gatekeeper checks downloaded applications on macOS; it does not encrypt disks."
+      },
+      {
+        "id": "d",
+        "text": "AppLocker",
+        "rationale": "AppLocker controls which applications can run on Windows."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "os-security-q5",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "single",
+    "prompt": "Why should organizations apply a documented baseline such as a CIS Benchmark through central management?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Benchmarks remove the need to test changes",
+        "rationale": "Changes should still be tested on a pilot group first."
+      },
+      {
+        "id": "b",
+        "text": "Manual hardening is not allowed by any standard",
+        "rationale": "Manual hardening is possible but does not scale or prevent drift."
+      },
+      {
+        "id": "c",
+        "text": "It applies consistent settings and helps detect drift over time",
+        "rationale": "Central enforcement keeps systems aligned and reveals machines that change."
+      },
+      {
+        "id": "d",
+        "text": "Applying a baseline guarantees that no vulnerabilities remain on any system",
+        "rationale": "No baseline eliminates every vulnerability."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "os-security-q6",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "boolean",
+    "prompt": "UEFI Secure Boot helps block malware that tries to load before the operating system starts.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Secure Boot verifies signatures of boot components, blocking many bootkits."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Blocking unsigned boot components is the purpose of Secure Boot."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/cis-benchmarks",
+        "accessed": "2026-12-09"
       }
     ]
   }

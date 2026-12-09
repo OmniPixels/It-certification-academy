@@ -1,8 +1,32 @@
 [
   {
-    "id": "access-control-models-recall",
+    "id": "access-control-models-card1",
     "conceptId": "access-control-models",
-    "prompt": "How does separation of duties differ from least privilege?",
-    "answer": "Least privilege limits each identity’s privileges. Separation of duties divides sensitive operations across independent roles or identities."
+    "prompt": "What is least privilege?",
+    "answer": "Granting only the permissions needed for a task, for as long as they are needed."
+  },
+  {
+    "id": "access-control-models-card2",
+    "conceptId": "access-control-models",
+    "prompt": "Compare DAC and MAC.",
+    "answer": "In DAC owners decide who gets access; in MAC central labels and clearances decide and users cannot override them."
+  },
+  {
+    "id": "access-control-models-card3",
+    "conceptId": "access-control-models",
+    "prompt": "What is RBAC?",
+    "answer": "Permissions are assigned to roles, and users are assigned to roles."
+  },
+  {
+    "id": "access-control-models-card4",
+    "conceptId": "access-control-models",
+    "prompt": "What is ABAC?",
+    "answer": "Access decisions based on attributes of the user, resource, action, and context."
+  },
+  {
+    "id": "access-control-models-card5",
+    "conceptId": "access-control-models",
+    "prompt": "What is separation of duties?",
+    "answer": "Splitting sensitive tasks so no single person can complete them alone."
   }
 ]

@@ -1,35 +1,261 @@
 [
   {
-    "id": "security-metrics-check",
+    "id": "security-metrics-q1",
     "objectiveIds": [
       "2.4"
     ],
     "type": "single",
-    "prompt": "Which measure is most directly a risk indicator for aging servers?",
+    "prompt": "Which is a key risk indicator rather than a key performance indicator?",
     "choices": [
       {
         "id": "a",
-        "text": "The number of internet-facing servers whose vendor support has ended",
-        "rationale": "This signals a growing exposure because vendor fixes may no longer be available."
+        "text": "Percentage of staff who completed training on time",
+        "rationale": "This tracks performance against a goal."
       },
       {
         "id": "b",
-        "text": "The total number of staff who completed annual enrollment",
-        "rationale": "The measure concerns attendance or service use and does not show this asset risk."
+        "text": "Unsupported internet-facing services",
+        "rationale": "A rising count signals increased exposure."
       },
       {
         "id": "c",
-        "text": "The number of slides in the security report",
-        "rationale": "Report length does not measure exposure."
+        "text": "Average time to close help desk tickets",
+        "rationale": "This measures service performance."
+      },
+      {
+        "id": "d",
+        "text": "Percentage of patches deployed within the target window",
+        "rationale": "This tracks process performance against a goal."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-metrics-q2",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "single",
+    "prompt": "Endpoint coverage rises from 94% to 99% in one month with no new deployments. What should the analyst check first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whether the attackers have given up",
+        "rationale": "Attacker behavior does not change coverage calculations."
+      },
+      {
+        "id": "b",
+        "text": "Whether the denominator changed",
+        "rationale": "Removing devices from inventory can inflate a percentage without any improvement."
+      },
+      {
+        "id": "c",
+        "text": "Whether the dashboard colors changed",
+        "rationale": "Presentation does not explain a change in the data."
+      },
+      {
+        "id": "d",
+        "text": "Whether to stop measuring coverage",
+        "rationale": "The metric is useful once data quality is checked."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-metrics-q3",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "single",
+    "prompt": "Which output is best for showing leadership trends, context, and planned actions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An operational dashboard",
+        "rationale": "Dashboards give a current view for day-to-day decisions."
+      },
+      {
+        "id": "b",
+        "text": "A raw log export",
+        "rationale": "Raw logs lack interpretation for leadership."
+      },
+      {
+        "id": "c",
+        "text": "A report",
+        "rationale": "Reports add trends, interpretation, exceptions, and actions for an audience."
+      },
+      {
+        "id": "d",
+        "text": "A single firewall alert",
+        "rationale": "One alert does not show trends."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-metrics-q4",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "multiple",
+    "prompt": "What makes a security metric useful? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A defined formula with numerator and denominator",
+        "rationale": "Without these, results cannot be compared."
+      },
+      {
+        "id": "b",
+        "text": "A target or threshold",
+        "rationale": "Thresholds show when action is needed."
+      },
+      {
+        "id": "c",
+        "text": "An owner who acts on changes",
+        "rationale": "Metrics without owners rarely lead to action."
+      },
+      {
+        "id": "d",
+        "text": "A very large number that impresses leadership",
+        "rationale": "Vanity numbers do not support decisions."
+      },
+      {
+        "id": "e",
+        "text": "Data that is never checked for completeness",
+        "rationale": "Unchecked data can mislead."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-metrics-q5",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "single",
+    "prompt": "Teams are measured only on how fast they close vulnerability tickets. What risk does this create?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tickets will take longer to close",
+        "rationale": "The incentive pushes toward faster closure."
+      },
+      {
+        "id": "b",
+        "text": "Vulnerability scanners will stop working",
+        "rationale": "The metric does not affect scanner operation."
+      },
+      {
+        "id": "c",
+        "text": "Tickets may be closed without real fixes",
+        "rationale": "Speed-only metrics can be gamed; pair them with quality checks."
+      },
+      {
+        "id": "d",
+        "text": "Leadership will lose interest in security",
+        "rationale": "The main risk is distorted behavior, not interest."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-metrics-q6",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "boolean",
+    "prompt": "Training completion rate directly measures whether staff behave more securely.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Completion shows attendance; behavior needs measures such as reporting rates."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Completion measures attendance; behavior metrics measure effect."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
         "accessed": "2026-12-09"
       }
     ]

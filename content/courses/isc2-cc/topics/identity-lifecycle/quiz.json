@@ -1,35 +1,261 @@
 [
   {
-    "id": "identity-lifecycle-check",
+    "id": "identity-lifecycle-q1",
     "objectiveIds": [
       "3.1"
     ],
     "type": "single",
-    "prompt": "An employee transfers departments and still has former access. Which process should correct this?",
+    "prompt": "An employee moves from the front desk to procurement. What should happen to their access?",
     "choices": [
       {
         "id": "a",
-        "text": "Review the move and remove entitlements that no longer have an approved purpose",
-        "rationale": "A mover must have permissions adjusted in both directions to prevent privilege accumulation."
+        "text": "Add procurement access and keep the front desk access",
+        "rationale": "Keeping old access causes privilege creep."
       },
       {
         "id": "b",
-        "text": "Add the new role and keep old roles indefinitely",
-        "rationale": "This creates persistent access beyond current responsibilities."
+        "text": "Remove old access and add the approved new role",
+        "rationale": "Movers should lose obsolete permissions when they gain new ones."
       },
       {
         "id": "c",
-        "text": "Ask the employee to remember not to open the old application",
-        "rationale": "Relying on memory leaves the authorization in place."
+        "text": "Create a second account for procurement",
+        "rationale": "Duplicate accounts complicate accounting and reviews."
+      },
+      {
+        "id": "d",
+        "text": "Wait for the annual review to change anything",
+        "rationale": "Access should change when the job changes."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-lifecycle-q2",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "single",
+    "prompt": "What is identity proofing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Setting a strong initial password",
+        "rationale": "Passwords are credentials, not proof of identity."
+      },
+      {
+        "id": "b",
+        "text": "Confirming someone's claimed identity",
+        "rationale": "Proofing verifies identity, for example by checking documents."
+      },
+      {
+        "id": "c",
+        "text": "Reviewing access once a year",
+        "rationale": "That is an access review."
+      },
+      {
+        "id": "d",
+        "text": "Logging every sign-in attempt",
+        "rationale": "That is accounting or monitoring."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-lifecycle-q3",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "single",
+    "prompt": "An administrator is being dismissed this afternoon. When should their access be disabled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A week later, after they hand over their work",
+        "rationale": "A disgruntled administrator could cause harm during that week."
+      },
+      {
+        "id": "b",
+        "text": "During the meeting, coordinated with HR",
+        "rationale": "Timing access removal with the meeting limits the chance of misuse."
+      },
+      {
+        "id": "c",
+        "text": "Only after the next access review",
+        "rationale": "Reviews are periodic; departures need immediate action."
+      },
+      {
+        "id": "d",
+        "text": "Never, in case they are rehired",
+        "rationale": "Former staff should not keep active access."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-lifecycle-q4",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which belong in a leaver process? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Disable sign-in at the approved time",
+        "rationale": "This stops new access."
+      },
+      {
+        "id": "b",
+        "text": "Revoke active sessions where supported",
+        "rationale": "Existing sessions could otherwise continue."
+      },
+      {
+        "id": "c",
+        "text": "Transfer ownership of shared files and resources",
+        "rationale": "Ownership must be reassigned so work is not lost."
+      },
+      {
+        "id": "d",
+        "text": "Delete all audit logs about the user",
+        "rationale": "Audit evidence should be preserved."
+      },
+      {
+        "id": "e",
+        "text": "Share the leaver's password with their manager",
+        "rationale": "Passwords should never be shared."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-lifecycle-q5",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "single",
+    "prompt": "Why do service accounts and AI agents need named owners?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Owners must sign in with them daily",
+        "rationale": "Service accounts should not be used interactively."
+      },
+      {
+        "id": "b",
+        "text": "Unowned identities are rarely reviewed or removed",
+        "rationale": "Ownership ensures rotation, review, and deprovisioning happen."
+      },
+      {
+        "id": "c",
+        "text": "Owners pay licensing fees for them",
+        "rationale": "Ownership is about accountability, not billing."
+      },
+      {
+        "id": "d",
+        "text": "Service identities cannot authenticate at all unless an owner is assigned",
+        "rationale": "Authentication works regardless; accountability does not."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-lifecycle-q6",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "boolean",
+    "prompt": "Accounts are often disabled first and deleted later so that audit history and file ownership can be preserved.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Disabling stops use while retaining evidence and data links."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Disable-then-delete is common practice for this reason."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63a.html",
         "accessed": "2026-12-09"
       }
     ]

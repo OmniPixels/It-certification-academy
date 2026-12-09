@@ -9,12 +9,20 @@
     "sc-900.1.1.4",
     "sc-900.1.1.5"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/",
       "accessed": "2026-12-09"
     }
   ]

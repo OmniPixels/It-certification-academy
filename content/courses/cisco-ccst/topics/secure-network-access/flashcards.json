@@ -1,8 +1,32 @@
 [
   {
-    "id": "secure-network-access-recall",
+    "id": "secure-network-access-card1",
     "conceptId": "secure-network-access",
-    "prompt": "Which control can place a laptop with missing updates onto a restricted network at connection time?",
-    "answer": "Network access control. NAC can evaluate device posture and assign restricted access."
+    "prompt": "How are firewall and ACL rules processed?",
+    "answer": "Top to bottom; the first matching rule applies; an implicit deny drops anything unmatched."
+  },
+  {
+    "id": "secure-network-access-card2",
+    "conceptId": "secure-network-access",
+    "prompt": "What is the difference between a site-to-site and a remote-access VPN?",
+    "answer": "Site-to-site joins two networks through gateways; remote-access connects one device using client software."
+  },
+  {
+    "id": "secure-network-access-card3",
+    "conceptId": "secure-network-access",
+    "prompt": "What is split tunneling and its risk?",
+    "answer": "Only company traffic uses the VPN; other internet traffic bypasses company inspection."
+  },
+  {
+    "id": "secure-network-access-card4",
+    "conceptId": "secure-network-access",
+    "prompt": "Name the three 802.1X roles.",
+    "answer": "Supplicant (client), authenticator (switch or AP), and authentication server (RADIUS)."
+  },
+  {
+    "id": "secure-network-access-card5",
+    "conceptId": "secure-network-access",
+    "prompt": "What does posture assessment check?",
+    "answer": "Device health such as patches, running endpoint protection, and disk encryption before granting access."
   }
 ]

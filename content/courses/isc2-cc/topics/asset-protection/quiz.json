@@ -1,35 +1,261 @@
 [
   {
-    "id": "asset-protection-check",
+    "id": "asset-protection-q1",
     "objectiveIds": [
       "5.4"
     ],
     "type": "single",
-    "prompt": "A department discovers a supported workstation has settings that differ from its approved baseline. Which discipline identifies and controls this difference?",
+    "prompt": "Why is an asset inventory considered foundational?",
     "choices": [
       {
+        "id": "a",
+        "text": "It is required to calculate depreciation",
+        "rationale": "Finance may use it, but the security reason is different."
+      },
+      {
         "id": "b",
-        "text": "Business impact analysis",
-        "rationale": "It estimates impacts of disruption and does not maintain workstation baselines."
+        "text": "Unknown assets can't be protected",
+        "rationale": "Patching, monitoring, and recovery depend on knowing what exists."
       },
       {
         "id": "c",
-        "text": "Risk transfer",
-        "rationale": "It assigns some financial exposure to another party and does not track settings."
+        "text": "It replaces the need for firewalls",
+        "rationale": "Inventory supports controls but does not replace them."
       },
       {
-        "id": "a",
-        "text": "Configuration management",
-        "rationale": "It tracks approved states and changes in deployed configuration."
+        "id": "d",
+        "text": "It stops users from installing software",
+        "rationale": "Inventory records software; it does not block installs."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asset-protection-q2",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "single",
+    "prompt": "A server's settings no longer match its approved baseline, and no change record exists. What should happen first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overwrite the settings immediately",
+        "rationale": "Overwriting may destroy evidence or break a business dependency."
+      },
+      {
+        "id": "b",
+        "text": "Investigate the unauthorized drift",
+        "rationale": "Unexplained drift may indicate an error or compromise."
+      },
+      {
+        "id": "c",
+        "text": "Update the baseline to match the server",
+        "rationale": "That would approve an unreviewed change."
+      },
+      {
+        "id": "d",
+        "text": "Ignore it until the next audit",
+        "rationale": "Unauthorized changes need prompt attention."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asset-protection-q3",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "single",
+    "prompt": "What should every change plan include in case the change fails?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A press release",
+        "rationale": "Public announcements are not part of routine changes."
+      },
+      {
+        "id": "b",
+        "text": "A new asset tag",
+        "rationale": "Tags identify assets; they do not restore service."
+      },
+      {
+        "id": "c",
+        "text": "A rollback plan",
+        "rationale": "Rollback lets the team restore the previous working state."
+      },
+      {
+        "id": "d",
+        "text": "A list of every user's password",
+        "rationale": "Passwords must never be collected."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asset-protection-q4",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which belong in hardening a new server? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove unused software and services",
+        "rationale": "Fewer components mean a smaller attack surface."
+      },
+      {
+        "id": "b",
+        "text": "Change default passwords",
+        "rationale": "Defaults are widely known."
+      },
+      {
+        "id": "c",
+        "text": "Apply settings from a secure benchmark",
+        "rationale": "Benchmarks provide vetted secure configurations."
+      },
+      {
+        "id": "d",
+        "text": "Open all ports for easier troubleshooting",
+        "rationale": "Unneeded open ports increase exposure."
+      },
+      {
+        "id": "e",
+        "text": "Disable logging to save disk space",
+        "rationale": "Logs are needed for detection and investigation."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asset-protection-q5",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "single",
+    "prompt": "A critical application must run on an operating system that will lose vendor support next month. What is an acceptable approach?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep using it indefinitely without any changes",
+        "rationale": "Unsupported systems no longer receive security fixes."
+      },
+      {
+        "id": "b",
+        "text": "A time-limited exception with isolation",
+        "rationale": "Accepted exceptions need compensating safeguards and an end date."
+      },
+      {
+        "id": "c",
+        "text": "Delete the application's data",
+        "rationale": "Data deletion does not address the risk sensibly."
+      },
+      {
+        "id": "d",
+        "text": "Hide the server from the inventory",
+        "rationale": "Hiding it removes oversight and increases risk."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asset-protection-q6",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "boolean",
+    "prompt": "Emergency changes can skip review entirely.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Emergency changes get faster approval but still require review afterwards."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "A follow-up review is still required."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
         "accessed": "2026-12-09"
       }
     ]

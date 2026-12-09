@@ -1,35 +1,261 @@
 [
   {
-    "id": "azure-identity-check",
+    "id": "azure-identity-q1",
+    "objectiveIds": [
+      "az-900.2.4.4"
+    ],
+    "type": "single",
+    "prompt": "A policy requires MFA when staff sign in from outside the library network. Which feature implements this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure RBAC",
+        "rationale": "RBAC authorizes resource actions, not sign-in conditions."
+      },
+      {
+        "id": "b",
+        "text": "Conditional Access",
+        "rationale": "Conditional Access uses signals such as location to require MFA."
+      },
+      {
+        "id": "c",
+        "text": "Microsoft Entra Domain Services",
+        "rationale": "That provides legacy domain features."
+      },
+      {
+        "id": "d",
+        "text": "Azure Policy",
+        "rationale": "Policy governs resource configuration."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-identity-q2",
     "objectiveIds": [
       "az-900.2.4.5"
     ],
     "type": "single",
-    "prompt": "Which feature assigns permission to manage a specific Azure resource group?",
+    "prompt": "A developer must manage resources in one resource group but must not grant access to others. Which role and scope fit?",
     "choices": [
       {
         "id": "a",
-        "text": "Azure role-based access control",
-        "rationale": "An Azure role assignment grants specified actions at a chosen resource scope."
+        "text": "Owner on the subscription",
+        "rationale": "Owner can grant access and has too wide a scope."
       },
       {
         "id": "b",
-        "text": "Conditional Access alone",
-        "rationale": "Sign-in policy can grant or block conditions of access but does not assign the resource action permission."
+        "text": "Contributor on that resource group",
+        "rationale": "Contributor manages resources without granting access, at the right scope."
       },
       {
         "id": "c",
-        "text": "Single sign-on",
-        "rationale": "Single sign-on reduces repeated authentication and does not define resource permissions."
+        "text": "Reader on the subscription",
+        "rationale": "Reader can only view."
+      },
+      {
+        "id": "d",
+        "text": "Owner on the root management group",
+        "rationale": "Far too broad."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-identity-q3",
+    "objectiveIds": [
+      "az-900.2.4.2"
+    ],
+    "type": "single",
+    "prompt": "Which is a passwordless authentication method?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A longer password",
+        "rationale": "It is still a password."
+      },
+      {
+        "id": "b",
+        "text": "A password plus a security question",
+        "rationale": "Both are knowledge factors."
+      },
+      {
+        "id": "c",
+        "text": "A FIDO2 security key",
+        "rationale": "FIDO2 keys and passkeys replace passwords."
+      },
+      {
+        "id": "d",
+        "text": "Sharing one password across apps",
+        "rationale": "Password reuse is a risk, not a method."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-identity-q4",
+    "objectiveIds": [
+      "az-900.2.4.6"
+    ],
+    "type": "multiple",
+    "prompt": "Which are Zero Trust principles? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Verify explicitly",
+        "rationale": "Authenticate and authorize every request with all signals."
+      },
+      {
+        "id": "b",
+        "text": "Use least-privilege access",
+        "rationale": "Grant only needed access, just in time."
+      },
+      {
+        "id": "c",
+        "text": "Assume breach",
+        "rationale": "Segment, encrypt, and monitor as if attackers are inside."
+      },
+      {
+        "id": "d",
+        "text": "Trust everything inside the corporate network",
+        "rationale": "Zero Trust rejects location-based trust."
+      },
+      {
+        "id": "e",
+        "text": "Disable MFA for internal users",
+        "rationale": "Zero Trust strengthens verification."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-identity-q5",
+    "objectiveIds": [
+      "az-900.2.4.3"
+    ],
+    "type": "single",
+    "prompt": "Researchers from a partner university need access to a shared app using their own university accounts. What should be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Create new passwords for them in Entra ID",
+        "rationale": "External ID lets them keep their own identities."
+      },
+      {
+        "id": "b",
+        "text": "Entra External ID B2B collaboration",
+        "rationale": "B2B invites external users as guests with their own credentials."
+      },
+      {
+        "id": "c",
+        "text": "Azure Data Box",
+        "rationale": "That moves data offline."
+      },
+      {
+        "id": "d",
+        "text": "Region pairs",
+        "rationale": "Region pairs are for disaster recovery."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-identity-q6",
+    "objectiveIds": [
+      "az-900.2.4.8"
+    ],
+    "type": "boolean",
+    "prompt": "Microsoft Defender for Cloud can assess security posture for resources outside Azure as well.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "It extends to on-premises and multi-cloud resources."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Defender for Cloud supports hybrid and multi-cloud resources."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
         "accessed": "2026-12-09"
       }
     ]

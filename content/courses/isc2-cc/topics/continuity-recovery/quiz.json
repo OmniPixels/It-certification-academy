@@ -1,35 +1,255 @@
 [
   {
-    "id": "continuity-recovery-check",
+    "id": "continuity-recovery-q1",
     "objectiveIds": [
       "2.2"
     ],
     "type": "single",
-    "prompt": "A restored application is online within an hour but has lost six hours of transactions. Which target measures the data loss?",
+    "prompt": "During a network outage, staff use a supervised paper checkout process. What is this?",
     "choices": [
       {
         "id": "a",
-        "text": "Recovery point objective",
-        "rationale": "RPO describes the tolerable age of the restored data relative to the disruption."
+        "text": "A business continuity measure",
+        "rationale": "It keeps the activity operating during disruption."
       },
       {
         "id": "b",
-        "text": "Recovery time objective",
-        "rationale": "RTO addresses the time needed to restore service."
+        "text": "A disaster recovery measure",
+        "rationale": "DR restores the technology, such as rebuilding the server."
       },
       {
         "id": "c",
-        "text": "Availability zone",
-        "rationale": "A zone is a deployment location concept and does not define business recovery targets."
+        "text": "A detective control",
+        "rationale": "Paper checkout does not detect events."
+      },
+      {
+        "id": "d",
+        "text": "A risk transfer",
+        "rationale": "Nothing shifts financial impact to another party."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q2",
+    "objectiveIds": [
+      "2.2"
+    ],
+    "type": "single",
+    "prompt": "A service has an RPO of 15 minutes. Which approach can meet it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A full backup every night",
+        "rationale": "Nightly backups could lose up to 24 hours of data."
+      },
+      {
+        "id": "b",
+        "text": "A weekly backup stored off-site",
+        "rationale": "Weekly backups could lose days of data."
+      },
+      {
+        "id": "c",
+        "text": "Copies taken at least every 15 minutes",
+        "rationale": "Data must be captured at least as often as the RPO."
+      },
+      {
+        "id": "d",
+        "text": "A second standby server that holds no copy of the data",
+        "rationale": "A spare server without current data does not limit data loss."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q3",
+    "objectiveIds": [
+      "2.2"
+    ],
+    "type": "single",
+    "prompt": "Two load-balanced servers sit in the same room on the same power circuit. What weakness remains?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "None, because the servers are redundant",
+        "rationale": "They still share the room and the power circuit."
+      },
+      {
+        "id": "b",
+        "text": "A shared single point of failure",
+        "rationale": "A power or room failure would stop both servers."
+      },
+      {
+        "id": "c",
+        "text": "The load balancer will double the data loss",
+        "rationale": "Load balancing does not increase data loss."
+      },
+      {
+        "id": "d",
+        "text": "They cannot be backed up",
+        "rationale": "Redundant servers can still be backed up."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q4",
+    "objectiveIds": [
+      "2.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about replication and backups are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Replication can copy corruption to every copy instantly",
+        "rationale": "Replication faithfully copies whatever changes, including bad ones."
+      },
+      {
+        "id": "b",
+        "text": "Backups let you restore an earlier, clean version",
+        "rationale": "Backups preserve points in time."
+      },
+      {
+        "id": "c",
+        "text": "RAID removes the need for any backups",
+        "rationale": "RAID protects against disk failure, not deletion or ransomware."
+      },
+      {
+        "id": "d",
+        "text": "A backup job that reports success is proven restorable",
+        "rationale": "Only a restore test proves recoverability."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q5",
+    "objectiveIds": [
+      "2.2"
+    ],
+    "type": "single",
+    "prompt": "What does the maximum tolerable downtime (MTD) represent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The target time to restore a service",
+        "rationale": "That is the RTO."
+      },
+      {
+        "id": "b",
+        "text": "The maximum acceptable data loss",
+        "rationale": "That is the RPO."
+      },
+      {
+        "id": "c",
+        "text": "The longest outage the business can bear",
+        "rationale": "The RTO must fit inside the MTD."
+      },
+      {
+        "id": "d",
+        "text": "The average time between hardware failures",
+        "rationale": "That is MTBF."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "continuity-recovery-q6",
+    "objectiveIds": [
+      "2.2"
+    ],
+    "type": "boolean",
+    "prompt": "Business continuity planning covers people, facilities, suppliers, and communications as well as technology.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Continuity keeps the whole business functioning, not just IT systems."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "BC is broader than technology recovery."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
         "accessed": "2026-12-09"
       }
     ]

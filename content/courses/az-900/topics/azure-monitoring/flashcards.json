@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-monitoring-recall",
+    "id": "azure-monitoring-card1",
     "conceptId": "azure-monitoring",
-    "prompt": "What is the difference between Service Health and Azure Monitor?",
-    "answer": "Service Health conveys relevant Azure platform incidents and maintenance. Azure Monitor collects and analyzes telemetry for workloads and resources."
+    "prompt": "What does Azure Advisor do?",
+    "answer": "Gives recommendations across reliability, security, performance, operational excellence, and cost."
+  },
+  {
+    "id": "azure-monitoring-card2",
+    "conceptId": "azure-monitoring",
+    "prompt": "What are the three parts of Azure Service Health?",
+    "answer": "Azure status (global), Service Health (your services and regions), and Resource Health (your resources)."
+  },
+  {
+    "id": "azure-monitoring-card3",
+    "conceptId": "azure-monitoring",
+    "prompt": "What two data types does Azure Monitor collect?",
+    "answer": "Metrics and logs."
+  },
+  {
+    "id": "azure-monitoring-card4",
+    "conceptId": "azure-monitoring",
+    "prompt": "What is Log Analytics?",
+    "answer": "The Azure Monitor tool for querying log data with Kusto Query Language."
+  },
+  {
+    "id": "azure-monitoring-card5",
+    "conceptId": "azure-monitoring",
+    "prompt": "What does Application Insights monitor?",
+    "answer": "Web application performance, failures, dependencies, usage, and availability."
   }
 ]

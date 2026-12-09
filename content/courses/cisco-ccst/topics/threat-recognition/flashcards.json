@@ -1,8 +1,32 @@
 [
   {
-    "id": "threat-recognition-recall",
+    "id": "threat-recognition-card1",
     "conceptId": "threat-recognition",
-    "prompt": "A caller posing as support asks a worker to disclose a sign-in code. What is the best first action?",
-    "answer": "End the call and verify through the published help desk number. Independent verification avoids trusting the communication channel chosen by the caller."
+    "prompt": "How does a worm differ from a virus?",
+    "answer": "A worm spreads by itself across a network; a virus needs a host file or program to be run or shared."
+  },
+  {
+    "id": "threat-recognition-card2",
+    "conceptId": "threat-recognition",
+    "prompt": "What is business email compromise?",
+    "answer": "Impersonating an executive or supplier by email to redirect payments or obtain sensitive data."
+  },
+  {
+    "id": "threat-recognition-card3",
+    "conceptId": "threat-recognition",
+    "prompt": "What is password spraying?",
+    "answer": "Trying a few common passwords against many accounts to stay below lockout limits."
+  },
+  {
+    "id": "threat-recognition-card4",
+    "conceptId": "threat-recognition",
+    "prompt": "What is the safest response to an unusual urgent request for money or credentials?",
+    "answer": "Verify through a separate, known channel and report the message; never use contact details from the request."
+  },
+  {
+    "id": "threat-recognition-card5",
+    "conceptId": "threat-recognition",
+    "prompt": "Name four kinds of threat actor.",
+    "answer": "Cybercriminals, nation-state groups, hacktivists, and insiders (plus low-skill script kiddies)."
   }
 ]

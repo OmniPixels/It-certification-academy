@@ -1,8 +1,32 @@
 [
   {
-    "id": "network-infrastructure-recall",
+    "id": "network-infrastructure-card1",
     "conceptId": "network-infrastructure",
-    "prompt": "Which tool detects suspicious traffic without necessarily blocking it?",
-    "answer": "An intrusion detection system. Detection supplies a signal. Prevention adds enforcement."
+    "prompt": "What is the difference between an IDS and an IPS?",
+    "answer": "An IDS monitors a copy of traffic and alerts; an IPS sits inline and can block traffic."
+  },
+  {
+    "id": "network-infrastructure-card2",
+    "conceptId": "network-infrastructure",
+    "prompt": "What is the difference between a stateful firewall and a stateless ACL?",
+    "answer": "A stateful firewall tracks connections and allows replies automatically; a stateless ACL judges each packet alone."
+  },
+  {
+    "id": "network-infrastructure-card3",
+    "conceptId": "network-infrastructure",
+    "prompt": "What is a false negative?",
+    "answer": "A real attack that produced no alert."
+  },
+  {
+    "id": "network-infrastructure-card4",
+    "conceptId": "network-infrastructure",
+    "prompt": "Name four segments a typical small business network should separate.",
+    "answer": "Staff, servers, guest Wi-Fi, IoT or cameras, and a management network."
+  },
+  {
+    "id": "network-infrastructure-card5",
+    "conceptId": "network-infrastructure",
+    "prompt": "What is the core idea of Zero Trust?",
+    "answer": "No implicit trust based on location; every request is verified using identity, device health, and policy."
   }
 ]

@@ -1,35 +1,255 @@
 [
   {
-    "id": "packet-paths-check",
+    "id": "packet-paths-q1",
     "objectiveIds": [
       "4.1"
     ],
     "type": "single",
-    "prompt": "A laptop is connected to Wi-Fi, but DNS cannot resolve an internal hostname. What does successful Wi-Fi association establish?",
+    "prompt": "At which OSI layer do routers forward packets using IP addresses?",
     "choices": [
       {
         "id": "a",
-        "text": "A local wireless link is available",
-        "rationale": "Association supports local link connectivity. It does not prove DNS or application reachability."
+        "text": "Layer 2, data link",
+        "rationale": "Layer 2 uses MAC addresses and is where switches operate."
       },
       {
         "id": "b",
-        "text": "The internal application passed its security checks",
-        "rationale": "Association does not exercise the remote application."
+        "text": "Layer 3, network",
+        "rationale": "Routing between networks with IP addresses happens at layer 3."
       },
       {
         "id": "c",
-        "text": "All corporate traffic traverses the VPN",
-        "rationale": "The Wi-Fi link does not establish tunnel or routing policy."
+        "text": "Layer 4, transport",
+        "rationale": "Layer 4 handles ports and end-to-end delivery."
+      },
+      {
+        "id": "d",
+        "text": "Layer 7, application",
+        "rationale": "Layer 7 provides services to applications."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "packet-paths-q2",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "What is the correct order of the TCP three-way handshake?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ACK, SYN, SYN-ACK",
+        "rationale": "The client starts with SYN, not ACK."
+      },
+      {
+        "id": "b",
+        "text": "SYN, SYN-ACK, ACK",
+        "rationale": "The client sends SYN, the server replies SYN-ACK, and the client confirms with ACK."
+      },
+      {
+        "id": "c",
+        "text": "SYN, ACK, FIN",
+        "rationale": "FIN closes a connection; it is not part of opening one."
+      },
+      {
+        "id": "d",
+        "text": "SYN-ACK, SYN, ACK",
+        "rationale": "The server's SYN-ACK responds to the client's SYN."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "packet-paths-q3",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "Link lights are on and the workstation can ping its gateway, but website names do not resolve. Which area should be checked next?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The network cable",
+        "rationale": "A working link and gateway ping show the cable is fine."
+      },
+      {
+        "id": "b",
+        "text": "The switch port speed",
+        "rationale": "Port speed would not stop name resolution specifically."
+      },
+      {
+        "id": "c",
+        "text": "Name resolution (DNS)",
+        "rationale": "Lower layers work, so the failure is in resolving names."
+      },
+      {
+        "id": "d",
+        "text": "The monitor settings",
+        "rationale": "Display settings do not affect network access."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "packet-paths-q4",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about TCP and UDP are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "TCP retransmits lost data",
+        "rationale": "TCP acknowledges and retransmits for reliable delivery."
+      },
+      {
+        "id": "b",
+        "text": "UDP has no handshake",
+        "rationale": "UDP is connectionless and simply sends datagrams."
+      },
+      {
+        "id": "c",
+        "text": "UDP encrypts every datagram",
+        "rationale": "UDP provides no encryption."
+      },
+      {
+        "id": "d",
+        "text": "TCP is only used for voice calls",
+        "rationale": "Real-time voice often uses UDP; TCP is used for web, email, and file transfer."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "packet-paths-q5",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "A remote user connects to the office through a VPN on a malware-infected laptop. What does the VPN do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Removes the malware before connecting",
+        "rationale": "VPNs do not scan or clean devices."
+      },
+      {
+        "id": "b",
+        "text": "Prevents the user from accessing anything",
+        "rationale": "A VPN connects users; authorization decides what they can reach."
+      },
+      {
+        "id": "c",
+        "text": "Encrypts traffic but brings the infection inside",
+        "rationale": "The tunnel protects traffic in transit, not the endpoint."
+      },
+      {
+        "id": "d",
+        "text": "Converts the laptop into a trusted device",
+        "rationale": "A VPN does not establish device trust."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "packet-paths-q6",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "boolean",
+    "prompt": "An IP address identifies a host on a network, while a port identifies a service on that host.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Addresses locate endpoints; ports identify the application service."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Addresses and ports answer different questions in exactly this way."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1122",
         "accessed": "2026-12-09"
       }
     ]

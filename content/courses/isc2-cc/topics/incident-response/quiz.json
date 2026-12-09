@@ -1,35 +1,261 @@
 [
   {
-    "id": "incident-response-check",
+    "id": "incident-response-q1",
     "objectiveIds": [
       "5.3"
     ],
     "type": "single",
-    "prompt": "What is a tabletop exercise especially suited to evaluate?",
+    "prompt": "A team isolates an infected laptop from the network. Which phase is this?",
     "choices": [
       {
         "id": "a",
-        "text": "Whether decision-makers know their roles and can coordinate during a simulated incident",
-        "rationale": "A tabletop walks through decisions and communications before an emergency."
+        "text": "Preparation",
+        "rationale": "Preparation happens before incidents."
       },
       {
         "id": "b",
-        "text": "Whether a backup physically restores within the required time",
-        "rationale": "A technical restoration test is needed to measure this."
+        "text": "Containment",
+        "rationale": "Isolating a device limits further harm."
       },
       {
         "id": "c",
-        "text": "Whether all production controls are effective against every attack",
-        "rationale": "No single exercise establishes universal coverage."
+        "text": "Eradication",
+        "rationale": "Eradication removes the cause, such as the malware itself."
+      },
+      {
+        "id": "d",
+        "text": "Post-incident activity",
+        "rationale": "That phase reviews lessons after recovery."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q2",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "single",
+    "prompt": "Why should responders often capture memory before powering off a compromised computer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Memory capture makes the computer run faster",
+        "rationale": "Capture is about evidence, not performance."
+      },
+      {
+        "id": "b",
+        "text": "Volatile evidence is lost at shutdown",
+        "rationale": "Running processes and memory contents disappear when power is removed."
+      },
+      {
+        "id": "c",
+        "text": "Powering off is always illegal during incidents",
+        "rationale": "There is no such rule; the reason is evidence."
+      },
+      {
+        "id": "d",
+        "text": "Memory contains the backups",
+        "rationale": "Backups are stored separately."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q3",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "single",
+    "prompt": "What does chain of custody document?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The organization's reporting hierarchy",
+        "rationale": "That is an org chart."
+      },
+      {
+        "id": "b",
+        "text": "The list of approved vendors",
+        "rationale": "Vendor lists are procurement records."
+      },
+      {
+        "id": "c",
+        "text": "Who handled evidence, and when",
+        "rationale": "Custody records keep evidence reliable for investigation or court."
+      },
+      {
+        "id": "d",
+        "text": "The order of firewall rules",
+        "rationale": "Rule order is a configuration detail."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q4",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which belong in an incident response plan? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Roles and decision authority",
+        "rationale": "People must know who can act."
+      },
+      {
+        "id": "b",
+        "text": "Contact and escalation lists",
+        "rationale": "Responders need to reach the right people quickly."
+      },
+      {
+        "id": "c",
+        "text": "Communication and notification procedures",
+        "rationale": "Legal and public communications must be coordinated."
+      },
+      {
+        "id": "d",
+        "text": "Every employee's home address for publication",
+        "rationale": "Personal data should not be published."
+      },
+      {
+        "id": "e",
+        "text": "A promise that incidents will never happen",
+        "rationale": "Plans prepare for incidents rather than deny them."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q5",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "single",
+    "prompt": "After recovery, the team meets to discuss what happened without blaming individuals. What is the main purpose?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To decide who will be disciplined",
+        "rationale": "Blameless reviews avoid discouraging honest reporting."
+      },
+      {
+        "id": "b",
+        "text": "To close the ticket as quickly as possible",
+        "rationale": "Speed is not the purpose of the review."
+      },
+      {
+        "id": "c",
+        "text": "To find improvements that prevent recurrence",
+        "rationale": "Lessons learned feed back into preparation."
+      },
+      {
+        "id": "d",
+        "text": "To delete the evidence that was collected",
+        "rationale": "Evidence follows retention rules."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q6",
+    "objectiveIds": [
+      "5.3"
+    ],
+    "type": "boolean",
+    "prompt": "Containment, eradication, and recovery activities can overlap as responders learn more.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Response is iterative; scope often grows as evidence emerges."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "These activities frequently overlap in practice."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
         "accessed": "2026-12-09"
       }
     ]

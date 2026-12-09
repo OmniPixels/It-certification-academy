@@ -1,35 +1,261 @@
 [
   {
-    "id": "azure-compute-check",
+    "id": "azure-compute-q1",
     "objectiveIds": [
-      "az-900.2.2.2"
+      "az-900.2.2.1"
     ],
     "type": "single",
-    "prompt": "Which Azure option manages a group of VM instances that can scale in count?",
+    "prompt": "A small piece of code must run each time a file is uploaded, and the library wants to pay only when it runs. What should it use?",
     "choices": [
       {
-        "id": "c",
-        "text": "Azure DNS",
-        "rationale": "DNS hosts name records and does not provision compute instances."
-      },
-      {
         "id": "a",
-        "text": "Azure Virtual Machine Scale Sets",
-        "rationale": "Scale sets manage groups of virtual machines and can adjust capacity."
+        "text": "A virtual machine running all day",
+        "rationale": "A VM is billed while running, even when idle."
       },
       {
         "id": "b",
+        "text": "Azure Functions",
+        "rationale": "Functions run on events and bill per execution."
+      },
+      {
+        "id": "c",
         "text": "Azure Virtual Desktop",
-        "rationale": "Virtual Desktop delivers desktops and applications to users."
+        "rationale": "That delivers desktops to users."
+      },
+      {
+        "id": "d",
+        "text": "An availability set",
+        "rationale": "That spreads VMs across fault domains."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-compute-q2",
+    "objectiveIds": [
+      "az-900.2.2.2"
+    ],
+    "type": "single",
+    "prompt": "What does an availability set protect against?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An entire region going offline",
+        "rationale": "Region pairs and multi-region designs address that."
+      },
+      {
+        "id": "b",
+        "text": "Hardware failures and maintenance in one datacenter",
+        "rationale": "Fault and update domains spread VMs within a datacenter."
+      },
+      {
+        "id": "c",
+        "text": "High network latency for users abroad",
+        "rationale": "Region choice affects latency."
+      },
+      {
+        "id": "d",
+        "text": "Unauthorized sign-ins",
+        "rationale": "Identity services address that."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-compute-q3",
+    "objectiveIds": [
+      "az-900.2.2.1"
+    ],
+    "type": "single",
+    "prompt": "Why do containers usually start faster than virtual machines?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They run on dedicated hardware",
+        "rationale": "Containers usually share hosts."
+      },
+      {
+        "id": "b",
+        "text": "They share the host OS kernel",
+        "rationale": "No full OS boot is needed."
+      },
+      {
+        "id": "c",
+        "text": "They have no application code",
+        "rationale": "Containers package application code."
+      },
+      {
+        "id": "d",
+        "text": "They can only run for a few seconds",
+        "rationale": "Containers can run indefinitely."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-compute-q4",
+    "objectiveIds": [
+      "az-900.2.2.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which resources does an Azure virtual machine need? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A disk for the operating system",
+        "rationale": "Every VM has an OS disk."
+      },
+      {
+        "id": "b",
+        "text": "A network interface",
+        "rationale": "The NIC connects the VM to a network."
+      },
+      {
+        "id": "c",
+        "text": "A virtual network and subnet",
+        "rationale": "The NIC must attach to a subnet in a virtual network."
+      },
+      {
+        "id": "d",
+        "text": "A Microsoft 365 license",
+        "rationale": "VMs do not require Microsoft 365."
+      },
+      {
+        "id": "e",
+        "text": "A management group of its own",
+        "rationale": "VMs live in resource groups within subscriptions."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-compute-q5",
+    "objectiveIds": [
+      "az-900.2.2.4"
+    ],
+    "type": "single",
+    "prompt": "A team needs to host a standard web app with autoscaling and no OS management. Which is usually the simplest choice?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Virtual Machines",
+        "rationale": "VMs require OS management."
+      },
+      {
+        "id": "b",
+        "text": "Azure App Service",
+        "rationale": "App Service is managed PaaS for web apps."
+      },
+      {
+        "id": "c",
+        "text": "Azure Virtual Desktop",
+        "rationale": "That is for user desktops."
+      },
+      {
+        "id": "d",
+        "text": "Azure Data Box",
+        "rationale": "That is for offline data transfer."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-compute-q6",
+    "objectiveIds": [
+      "az-900.2.2.2"
+    ],
+    "type": "boolean",
+    "prompt": "Virtual Machine Scale Sets can automatically add and remove identical VMs based on demand.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Scale sets support autoscaling of identical, load-balanced VMs."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Autoscaling identical VMs is the purpose of scale sets."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
         "accessed": "2026-12-09"
       }
     ]

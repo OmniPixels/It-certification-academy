@@ -1,35 +1,255 @@
 [
   {
-    "id": "cloud-security-check",
+    "id": "cloud-security-q1",
     "objectiveIds": [
       "4.3"
     ],
     "type": "single",
-    "prompt": "Who should normally configure which library staff can access folders in an organization's SaaS tenant?",
+    "prompt": "In IaaS, who is usually responsible for patching the guest operating system?",
     "choices": [
       {
+        "id": "a",
+        "text": "The customer",
+        "rationale": "In IaaS the customer manages the operating system and everything above it."
+      },
+      {
         "id": "b",
-        "text": "The operator of the provider’s physical datacenter",
-        "rationale": "Datacenter operations do not ordinarily decide customer folder membership."
+        "text": "The cloud provider",
+        "rationale": "The provider manages hardware and virtualization in IaaS."
       },
       {
         "id": "c",
-        "text": "The operator of the local ISP",
-        "rationale": "The ISP provides connectivity and does not control SaaS permissions."
+        "text": "The hardware manufacturer",
+        "rationale": "Manufacturers supply hardware, not OS patches for customer VMs."
       },
       {
-        "id": "a",
-        "text": "The customer organization",
-        "rationale": "The provider operates the application, while the organization controls its staff permissions and use."
+        "id": "d",
+        "text": "Nobody, because cloud servers never need patches",
+        "rationale": "Cloud VMs need patching like any server."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-q2",
+    "objectiveIds": [
+      "4.3"
+    ],
+    "type": "single",
+    "prompt": "A staff member shares a confidential file from a SaaS document service with \"anyone with the link.\" Who is responsible for preventing this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The SaaS provider, because it runs the service",
+        "rationale": "The provider runs the service but does not set tenant sharing policy."
+      },
+      {
+        "id": "b",
+        "text": "The customer, through sharing settings and training",
+        "rationale": "Tenant settings and user behavior are customer responsibilities."
+      },
+      {
+        "id": "c",
+        "text": "The internet service provider",
+        "rationale": "ISPs carry traffic and do not control sharing settings."
+      },
+      {
+        "id": "d",
+        "text": "No one, because SaaS is secure by default",
+        "rationale": "Defaults vary and customers must configure them."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-q3",
+    "objectiveIds": [
+      "4.3"
+    ],
+    "type": "single",
+    "prompt": "Which cloud characteristic allows a service to add capacity quickly during a usage spike?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Measured service",
+        "rationale": "Measured service tracks consumption for billing."
+      },
+      {
+        "id": "b",
+        "text": "Broad network access",
+        "rationale": "That means reaching services over standard networks."
+      },
+      {
+        "id": "c",
+        "text": "Rapid elasticity",
+        "rationale": "Elasticity scales resources up and down quickly."
+      },
+      {
+        "id": "d",
+        "text": "Community cloud",
+        "rationale": "That is a deployment model, not a characteristic."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-q4",
+    "objectiveIds": [
+      "4.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which are common causes of cloud data exposure? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Storage configured for public access by mistake",
+        "rationale": "Misconfiguration is a leading cause of cloud breaches."
+      },
+      {
+        "id": "b",
+        "text": "Stolen administrator credentials without MFA",
+        "rationale": "Compromised identities give attackers direct access."
+      },
+      {
+        "id": "c",
+        "text": "The provider's data center doors being unlocked",
+        "rationale": "Physical data center security is the provider's job and rarely the cause."
+      },
+      {
+        "id": "d",
+        "text": "Using a region close to users",
+        "rationale": "Region choice alone does not expose data."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-q5",
+    "objectiveIds": [
+      "4.3"
+    ],
+    "type": "single",
+    "prompt": "An organization connects its on-premises data center to a public cloud provider and runs workloads in both. Which deployment model is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Community cloud",
+        "rationale": "Community clouds serve a group with shared concerns."
+      },
+      {
+        "id": "b",
+        "text": "Private cloud",
+        "rationale": "Private cloud serves one organization without the public component."
+      },
+      {
+        "id": "c",
+        "text": "Hybrid cloud",
+        "rationale": "Hybrid combines separate environments that work together."
+      },
+      {
+        "id": "d",
+        "text": "Software as a service",
+        "rationale": "SaaS is a service model, not a deployment model."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-security-q6",
+    "objectiveIds": [
+      "4.3"
+    ],
+    "type": "boolean",
+    "prompt": "In every cloud service model, the customer remains responsible for its data and user access.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Data, identities, and access configuration always stay with the customer."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Even in SaaS, customers control data and access."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Data lifecycle and cryptographic tools</title>
+  <desc id="d">Lifecycle stages create, store, use, share, archive and destroy. Symmetric encryption uses one shared key; asymmetric uses a public and private key pair; hashing produces a one-way fixed-size digest.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="14" font-weight="bold">
+      <rect x="20" y="25" width="100" height="44" rx="22" fill="#d8efe3"/><text x="70" y="52">Create</text>
+      <rect x="135" y="25" width="100" height="44" rx="22" fill="#dbe6f6"/><text x="185" y="52">Store</text>
+      <rect x="250" y="25" width="100" height="44" rx="22" fill="#dbe6f6"/><text x="300" y="52">Use</text>
+      <rect x="365" y="25" width="100" height="44" rx="22" fill="#fbe7cf"/><text x="415" y="52">Share</text>
+      <rect x="480" y="25" width="100" height="44" rx="22" fill="#dfd6fa"/><text x="530" y="52">Archive</text>
+      <rect x="595" y="25" width="105" height="44" rx="22" fill="#f9d9d9"/><text x="647" y="52">Destroy</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2"><path d="M120 47 H135 M235 47 H250 M350 47 H365 M465 47 H480 M580 47 H595"/></g>
+    <text x="360" y="92" font-size="12">classification decides handling at every stage · sanitize: clear, purge, destroy</text>
+    <g font-size="13">
+      <rect x="20" y="110" width="215" height="270" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="127" y="138" font-size="16" font-weight="bold">Symmetric</text>
+      <rect x="85" y="156" width="84" height="40" rx="8" fill="#dbe6f6"/><text x="127" y="181" font-weight="bold">1 key</text>
+      <text x="127" y="226">same key locks</text><text x="127" y="246">and unlocks</text>
+      <text x="127" y="286">fast, bulk data</text><text x="127" y="306">e.g. AES</text>
+      <text x="127" y="346" font-size="12" fill="#b23b3b">challenge: sharing</text><text x="127" y="362" font-size="12" fill="#b23b3b">the key safely</text>
+      <rect x="252" y="110" width="215" height="270" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="360" y="138" font-size="16" font-weight="bold">Asymmetric</text>
+      <rect x="270" y="156" width="84" height="40" rx="8" fill="#d8efe3"/><text x="312" y="181" font-weight="bold">public</text>
+      <rect x="366" y="156" width="84" height="40" rx="8" fill="#35215d"/><text x="408" y="181" font-weight="bold" fill="#ffffff">private</text>
+      <text x="360" y="226">public: encrypt, verify</text><text x="360" y="246">private: decrypt, sign</text>
+      <text x="360" y="286">key exchange,</text><text x="360" y="306">digital signatures</text>
+      <text x="360" y="346" font-size="12">e.g. RSA, ECC;</text><text x="360" y="362" font-size="12">TLS uses both types</text>
+      <rect x="485" y="110" width="215" height="270" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="592" y="138" font-size="16" font-weight="bold">Hashing</text>
+      <rect x="505" y="156" width="70" height="40" rx="8" fill="#fbe7cf"/><text x="540" y="181">any input</text>
+      <path d="M575 176 H605" stroke="#35215d" stroke-width="2"/><path d="M603 171 L612 176 L603 181Z"/>
+      <rect x="612" y="156" width="74" height="40" rx="8" fill="#fbe7cf"/><text x="649" y="181">digest</text>
+      <text x="592" y="226">one way, no key,</text><text x="592" y="246">fixed size</text>
+      <text x="592" y="286">integrity checks</text><text x="592" y="306">e.g. SHA-256</text>
+      <text x="592" y="346" font-size="12">passwords: salted,</text><text x="592" y="362" font-size="12">slow algorithms</text>
+    </g>
+  </g>
+</svg>

@@ -1,8 +1,32 @@
 [
   {
-    "id": "incident-response-recall",
+    "id": "incident-response-card1",
     "conceptId": "incident-response",
-    "prompt": "What distinguishes eradication from containment?",
-    "answer": "Eradication removes the cause or persistence after containment limits spread. Containment limits harm while eradication addresses the conditions that could let the incident continue."
+    "prompt": "Name the four phases of the NIST incident response lifecycle.",
+    "answer": "Preparation; detection and analysis; containment, eradication, and recovery; post-incident activity."
+  },
+  {
+    "id": "incident-response-card2",
+    "conceptId": "incident-response",
+    "prompt": "What is a playbook?",
+    "answer": "A step-by-step procedure for responding to a specific type of incident, such as ransomware or phishing."
+  },
+  {
+    "id": "incident-response-card3",
+    "conceptId": "incident-response",
+    "prompt": "What is the difference between containment and eradication?",
+    "answer": "Containment stops the spread and limits damage; eradication removes the root cause and attacker footholds."
+  },
+  {
+    "id": "incident-response-card4",
+    "conceptId": "incident-response",
+    "prompt": "What are MTTD and MTTR?",
+    "answer": "Mean time to detect and mean time to respond, used to measure incident response performance."
+  },
+  {
+    "id": "incident-response-card5",
+    "conceptId": "incident-response",
+    "prompt": "What is the purpose of a lessons-learned review?",
+    "answer": "To find root causes and improvements in a blameless way, then track the actions to completion."
   }
 ]

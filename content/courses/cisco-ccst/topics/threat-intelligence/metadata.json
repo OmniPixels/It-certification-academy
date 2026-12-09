@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.4.2"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://attack.mitre.org/",
+      "accessed": "2026-12-09"
     }
   ]
 }

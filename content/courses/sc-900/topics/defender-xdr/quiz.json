@@ -1,35 +1,262 @@
 [
   {
-    "id": "defender-xdr-check",
+    "id": "defender-xdr-q1",
     "objectiveIds": [
-      "sc-900.3.4.3"
+      "sc-900.3.4.4"
     ],
     "type": "single",
-    "prompt": "Which product is most directly focused on threat detection and response on an enrolled workstation?",
+    "prompt": "Which product acts as a cloud access security broker (CASB)?",
     "choices": [
       {
-        "id": "c",
-        "text": "Microsoft Purview Compliance Manager",
-        "rationale": "It helps manage compliance assessments and improvement actions."
-      },
-      {
         "id": "a",
-        "text": "Microsoft Defender for Endpoint",
-        "rationale": "It supplies supported endpoint protection and detection and response."
+        "text": "Defender for Endpoint",
+        "rationale": "That protects devices."
       },
       {
         "id": "b",
-        "text": "Microsoft Defender for Office 365",
-        "rationale": "This product focuses on supported messaging and collaboration workloads."
+        "text": "Defender for Cloud Apps",
+        "rationale": "It provides visibility and control over cloud apps."
+      },
+      {
+        "id": "c",
+        "text": "Defender for Identity",
+        "rationale": "That monitors on-premises AD."
+      },
+      {
+        "id": "d",
+        "text": "Defender for Office 365",
+        "rationale": "That protects email and collaboration."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-xdr-q2",
+    "objectiveIds": [
+      "sc-900.3.4.5"
+    ],
+    "type": "single",
+    "prompt": "An attacker uses pass-the-hash against an on-premises domain controller. Which product is designed to detect this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Defender for Office 365",
+        "rationale": "It focuses on email threats."
+      },
+      {
+        "id": "b",
+        "text": "Defender for Cloud Apps",
+        "rationale": "It focuses on SaaS apps."
+      },
+      {
+        "id": "c",
+        "text": "Defender for Identity",
+        "rationale": "It analyzes on-premises AD signals for identity attacks."
+      },
+      {
+        "id": "d",
+        "text": "Defender Threat Intelligence",
+        "rationale": "TI provides context, not domain controller monitoring."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-xdr-q3",
+    "objectiveIds": [
+      "sc-900.3.4.2"
+    ],
+    "type": "single",
+    "prompt": "Which Defender for Office 365 feature checks URLs when a user clicks them?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Safe Links",
+        "rationale": "Safe Links verifies URLs at click time."
+      },
+      {
+        "id": "b",
+        "text": "Safe Attachments",
+        "rationale": "That sandboxes attachments."
+      },
+      {
+        "id": "c",
+        "text": "Attack simulation training",
+        "rationale": "That runs phishing simulations."
+      },
+      {
+        "id": "d",
+        "text": "Advanced hunting",
+        "rationale": "That queries raw data."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-xdr-q4",
+    "objectiveIds": [
+      "sc-900.3.4.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which are capabilities of Defender for Endpoint? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Endpoint detection and response",
+        "rationale": "EDR detects advanced attacks on devices."
+      },
+      {
+        "id": "b",
+        "text": "Attack surface reduction rules",
+        "rationale": "ASR blocks risky behaviors."
+      },
+      {
+        "id": "c",
+        "text": "Next-generation antivirus protection",
+        "rationale": "Microsoft Defender Antivirus is included."
+      },
+      {
+        "id": "d",
+        "text": "Issuing TLS certificates",
+        "rationale": "Not an endpoint feature."
+      },
+      {
+        "id": "e",
+        "text": "Hosting web applications",
+        "rationale": "Not related."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-xdr-q5",
+    "objectiveIds": [
+      "sc-900.3.4.1",
+      "sc-900.3.4.8"
+    ],
+    "type": "single",
+    "prompt": "An analyst wants one view of an attack that touched email, a laptop, and a user account. Where should they look?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Separate consoles for each product",
+        "rationale": "XDR unifies them."
+      },
+      {
+        "id": "b",
+        "text": "The Microsoft Defender portal incidents queue",
+        "rationale": "Defender XDR correlates alerts into a single incident."
+      },
+      {
+        "id": "c",
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault stores secrets."
+      },
+      {
+        "id": "d",
+        "text": "The Service Trust Portal",
+        "rationale": "That provides compliance documents."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-xdr-q6",
+    "objectiveIds": [
+      "sc-900.3.4.6"
+    ],
+    "type": "boolean",
+    "prompt": "Defender Vulnerability Management prioritizes vulnerabilities using threat and business context.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "It prioritizes based on the threat landscape, detections, and business context."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Prioritization is a core capability."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,36 +1,256 @@
 [
   {
-    "id": "secure-network-access-check",
+    "id": "secure-network-access-q1",
     "objectiveIds": [
       "cisco-ccst.2.5"
     ],
     "type": "single",
-    "prompt": "Which control can place a laptop with missing updates onto a restricted network at connection time?",
+    "prompt": "An ACL has \"permit tcp any any\" as rule 1 and \"deny tcp any host 10.1.1.5 eq 22\" as rule 2. What happens to SSH traffic to 10.1.1.5?",
     "choices": [
       {
-        "id": "c",
-        "text": "File encryption",
-        "rationale": "This does not address the evidence in the scenario. NAC can evaluate device posture and assign restricted access."
-      },
-      {
         "id": "a",
-        "text": "Network access control",
-        "rationale": "NAC can evaluate device posture and assign restricted access."
+        "text": "It is denied, because the deny rule is more specific",
+        "rationale": "ACLs use first match, not the most specific match."
       },
       {
         "id": "b",
-        "text": "A DNS alias",
-        "rationale": "This does not meet the requirement in the scenario. NAC can evaluate device posture and assign restricted access."
+        "text": "It is permitted, because rule 1 matches first",
+        "rationale": "Processing stops at the first matching rule, so rule 2 is never reached."
+      },
+      {
+        "id": "c",
+        "text": "It is denied by the implicit deny at the end",
+        "rationale": "The implicit deny applies only when no earlier rule matches."
+      },
+      {
+        "id": "d",
+        "text": "It is logged and then dropped",
+        "rationale": "Nothing in rule 1 drops or logs the traffic."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "secure-network-access-q2",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "single",
+    "prompt": "Which VPN type connects a branch office network to head office without users running client software?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Site-to-site VPN",
+        "rationale": "Gateways at each site build the tunnel, so users need no client."
+      },
+      {
+        "id": "b",
+        "text": "Remote-access VPN",
+        "rationale": "Remote-access VPNs connect individual devices through client software."
+      },
+      {
+        "id": "c",
+        "text": "Split-tunnel VPN",
+        "rationale": "Split tunneling describes which traffic goes through a tunnel, not what it connects."
+      },
+      {
+        "id": "d",
+        "text": "Enhanced Open",
+        "rationale": "Enhanced Open encrypts open Wi-Fi, which is unrelated to VPNs."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "secure-network-access-q3",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "single",
+    "prompt": "A company enables split tunneling for remote users. What is the main security trade-off?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All traffic becomes slower because it passes through head office",
+        "rationale": "That describes full tunneling."
+      },
+      {
+        "id": "b",
+        "text": "Internet traffic bypasses company inspection and filtering",
+        "rationale": "Only company-bound traffic uses the tunnel, so other browsing is not inspected."
+      },
+      {
+        "id": "c",
+        "text": "The VPN no longer encrypts traffic to company servers",
+        "rationale": "Company-bound traffic is still encrypted through the tunnel."
+      },
+      {
+        "id": "d",
+        "text": "Users can no longer reach internal applications",
+        "rationale": "Internal applications remain reachable through the tunnel."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "secure-network-access-q4",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "single",
+    "prompt": "In 802.1X, what role does the access switch play?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Supplicant",
+        "rationale": "The supplicant is the client device requesting access."
+      },
+      {
+        "id": "b",
+        "text": "Authentication server",
+        "rationale": "The RADIUS server makes the authentication decision."
+      },
+      {
+        "id": "c",
+        "text": "Authenticator",
+        "rationale": "The switch relays credentials to RADIUS and enforces the result on the port."
+      },
+      {
+        "id": "d",
+        "text": "Certificate authority",
+        "rationale": "A CA issues certificates and is not part of the 802.1X exchange."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "secure-network-access-q5",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which measures reduce the risk of visitors plugging into meeting room ports? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shut down unused switch ports",
+        "rationale": "Disabled ports offer no network access."
+      },
+      {
+        "id": "b",
+        "text": "Require 802.1X authentication on access ports",
+        "rationale": "Unauthenticated devices are denied or placed in a restricted VLAN."
+      },
+      {
+        "id": "c",
+        "text": "Put all meeting room ports on the server VLAN",
+        "rationale": "That would expose servers to anyone who plugs in."
+      },
+      {
+        "id": "d",
+        "text": "Turn off DHCP snooping",
+        "rationale": "DHCP snooping protects against rogue DHCP servers and should stay on."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "secure-network-access-q6",
+    "objectiveIds": [
+      "cisco-ccst.2.5"
+    ],
+    "type": "boolean",
+    "prompt": "Most firewall policies and Cisco ACLs end with an implicit deny for traffic not explicitly permitted.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Unmatched traffic is dropped by the implicit deny at the end of the list."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "The implicit deny is standard behavior in Cisco ACLs and most firewalls."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

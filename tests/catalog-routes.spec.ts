@@ -20,11 +20,13 @@ test("Cisco lessons use the same reading and practice flow", async ({ page }) =>
   await page.goto("/courses/cisco-ccst/");
   await page.getByRole("link", { name: /Network security architecture Open lesson/ }).click();
   await expect(page.getByRole("heading", { name: "Network security architecture", level: 1 })).toBeVisible();
-  await expect(page.locator("figure svg")).toBeVisible();
-  const question = page.getByRole("group", { name: /detects suspicious traffic/ });
-  await question.getByRole("radio", { name: "An intrusion detection system" }).check();
+  const image = page.getByRole("img", { name: /A layered network diagram/ });
+  await expect(image).toBeVisible();
+  expect(await image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+  const question = page.getByRole("group", { name: /watches a mirrored copy of traffic/ });
+  await question.getByRole("radio", { name: "IDS", exact: true }).check();
   await question.getByRole("button", { name: "Check answer" }).click();
   await expect(question.getByRole("status")).toContainText("Correct");
-  await page.getByRole("heading", { name: "Flashcards" }).locator("..").locator("summary").click();
-  await expect(page.locator("details[open] p").filter({ hasText: /Detection supplies a signal/ })).toBeVisible();
+  await page.getByRole("heading", { name: "Flashcards" }).locator("..").locator("summary").filter({ hasText: "difference between an IDS and an IPS" }).click();
+  await expect(page.locator("details[open] p").filter({ hasText: /An IDS monitors a copy of traffic/ })).toBeVisible();
 });

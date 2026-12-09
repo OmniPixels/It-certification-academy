@@ -11,12 +11,20 @@
     "az-900.1.1.6",
     "az-900.1.1.7"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
       "accessed": "2026-12-09"
     }
   ]

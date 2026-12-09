@@ -1,8 +1,32 @@
 [
   {
-    "id": "os-security-recall",
+    "id": "os-security-card1",
     "conceptId": "os-security",
-    "prompt": "Which account should a patron use for routine browsing?",
-    "answer": "A standard account with only required permissions. A standard account limits the effect of mistakes and compromised applications."
+    "prompt": "What is the attack surface?",
+    "answer": "The total set of ways an attacker could interact with a system, including services, ports, software, and accounts."
+  },
+  {
+    "id": "os-security-card2",
+    "conceptId": "os-security",
+    "prompt": "Name the full-disk encryption tools for Windows, macOS, and Linux.",
+    "answer": "BitLocker, FileVault, and LUKS."
+  },
+  {
+    "id": "os-security-card3",
+    "conceptId": "os-security",
+    "prompt": "Why use a standard user account for daily work?",
+    "answer": "It limits what malware or mistakes can change; admin rights are used only when needed."
+  },
+  {
+    "id": "os-security-card4",
+    "conceptId": "os-security",
+    "prompt": "What does application allowlisting do?",
+    "answer": "It allows only approved programs to run, blocking unapproved software and much malware."
+  },
+  {
+    "id": "os-security-card5",
+    "conceptId": "os-security",
+    "prompt": "What is configuration drift?",
+    "answer": "The gradual change of systems away from their approved baseline over time."
   }
 ]

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Pause, verify, report</title>
+  <desc id="d">A request arrives by email, phone, text or in person. Pause and check if it is unexpected, urgent or secret, or asks for money, credentials or data. Verify through a known channel, then report.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="40" width="170" height="220" rx="14" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="105" y="70" font-size="16" font-weight="bold">Request arrives</text>
+    <g font-size="13"><text x="105" y="100">email · phone</text><text x="105" y="122">text · in person</text><text x="105" y="122" dy="0"/></g>
+    <text x="105" y="160" font-size="13" font-weight="bold">Pressure tactics</text>
+    <g font-size="12"><text x="105" y="182">urgency</text><text x="105" y="200">authority</text><text x="105" y="218">curiosity, fear</text><text x="105" y="240">AI voice or text</text></g>
+    <path d="M190 150 H222" stroke="#35215d" stroke-width="3"/><path d="M220 144 L230 150 L220 156Z"/>
+    <rect x="230" y="40" width="200" height="220" rx="14" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="330" y="70" font-size="16" font-weight="bold">Pause and check</text>
+    <g font-size="13"><text x="330" y="104">Unexpected?</text><text x="330" y="134">Urgent or secret?</text><text x="330" y="164">Money, credentials,</text><text x="330" y="182">or data?</text><text x="330" y="222" font-weight="bold">Any yes → verify</text></g>
+    <path d="M430 150 H462" stroke="#35215d" stroke-width="3"/><path d="M460 144 L470 150 L460 156Z"/>
+    <rect x="470" y="40" width="230" height="100" rx="14" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="585" y="70" font-size="16" font-weight="bold">Verify</text>
+    <text x="585" y="96" font-size="13">call the directory number</text>
+    <text x="585" y="116" font-size="13">not the one in the message</text>
+    <rect x="470" y="160" width="230" height="100" rx="14" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="585" y="190" font-size="16" font-weight="bold">Report</text>
+    <text x="585" y="216" font-size="13">report button or service desk</text>
+    <text x="585" y="236" font-size="13">even if you already clicked</text>
+    <path d="M585 140 V160" stroke="#35215d" stroke-width="3"/>
+    <rect x="60" y="290" width="600" height="80" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="318" font-size="15" font-weight="bold">Measure behavior, not just completion</text>
+    <text x="360" y="344" font-size="13">reporting rate · time to report · repeat clicks · verified call-backs</text>
+  </g>
+</svg>

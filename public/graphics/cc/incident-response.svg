@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Incident response lifecycle</title>
+  <desc id="d">Preparation, detection and analysis, containment eradication and recovery, and post-incident activity in a loop. A chain of custody record and a roles panel sit beside it.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="14">
+      <rect x="30" y="30" width="190" height="80" rx="14" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/><text x="125" y="62" font-weight="bold">1 Preparation</text><text x="125" y="86" font-size="12">plan, roles, tools, drills</text>
+      <rect x="270" y="30" width="190" height="80" rx="14" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/><text x="365" y="62" font-weight="bold">2 Detect and analyze</text><text x="365" y="86" font-size="12">validate, scope, severity</text>
+      <rect x="270" y="160" width="190" height="110" rx="14" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/><text x="365" y="188" font-weight="bold">3 Contain</text><text x="365" y="212" font-weight="bold">Eradicate</text><text x="365" y="236" font-weight="bold">Recover</text><text x="365" y="258" font-size="12">limit, remove, restore</text>
+      <rect x="30" y="175" width="190" height="80" rx="14" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/><text x="125" y="207" font-weight="bold">4 Post-incident</text><text x="125" y="231" font-size="12">blameless lessons learned</text>
+    </g>
+    <g stroke="#35215d" stroke-width="3" fill="#35215d">
+      <path d="M220 70 H262"/><path d="M260 64 L270 70 L260 76Z"/>
+      <path d="M365 110 V152"/><path d="M359 150 L365 160 L371 150Z"/>
+      <path d="M270 215 H228"/><path d="M230 209 L220 215 L230 221Z"/>
+      <path d="M125 175 V118"/><path d="M119 120 L125 110 L131 120Z"/>
+    </g>
+    <rect x="490" y="30" width="210" height="190" rx="14" fill="#ffffff" stroke="#35215d" stroke-width="2"/>
+    <text x="595" y="58" font-size="15" font-weight="bold">Chain of custody</text>
+    <g font-size="13"><text x="595" y="88">what was collected</text><text x="595" y="112">by whom, when</text><text x="595" y="136">how it was stored</text><text x="595" y="160">every handoff</text></g>
+    <text x="595" y="196" font-size="12" fill="#b23b3b">volatile data first</text>
+    <rect x="30" y="295" width="670" height="85" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="365" y="322" font-size="15" font-weight="bold">Roles agreed in advance</text>
+    <text x="365" y="350" font-size="13">incident lead · technical responders · information owner</text>
+    <text x="365" y="370" font-size="13">legal and privacy · communications · management</text>
+  </g>
+</svg>

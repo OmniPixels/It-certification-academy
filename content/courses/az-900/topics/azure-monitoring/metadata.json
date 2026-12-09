@@ -7,8 +7,8 @@
     "az-900.3.4.2",
     "az-900.3.4.3"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -16,7 +16,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/service-health/overview",
       "accessed": "2026-12-09"
     }
   ]

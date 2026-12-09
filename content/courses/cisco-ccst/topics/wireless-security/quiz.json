@@ -1,36 +1,262 @@
 [
   {
-    "id": "wireless-security-check",
+    "id": "wireless-security-q1",
     "objectiveIds": [
       "cisco-ccst.2.4"
     ],
     "type": "single",
-    "prompt": "Which change best isolates patron traffic from staff systems?",
+    "prompt": "Which wireless security option should never be used because it can be cracked in minutes?",
     "choices": [
       {
+        "id": "a",
+        "text": "WEP",
+        "rationale": "WEP's RC4 implementation is broken and can be cracked quickly."
+      },
+      {
         "id": "b",
-        "text": "Hide the staff SSID",
-        "rationale": "This does not meet the requirement in the scenario. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+        "text": "WPA3-Personal",
+        "rationale": "WPA3-Personal is the current standard and resists offline guessing."
       },
       {
         "id": "c",
-        "text": "Rename the staff network every week",
-        "rationale": "This does not address the evidence in the scenario. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+        "text": "WPA2 with AES",
+        "rationale": "WPA2-AES remains acceptable with a strong passphrase or Enterprise mode."
       },
       {
-        "id": "a",
-        "text": "Place the guest SSID on a separate network with enforced access rules",
-        "rationale": "Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+        "id": "d",
+        "text": "WPA3-Enterprise",
+        "rationale": "WPA3-Enterprise is the strongest common option."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "wireless-security-q2",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "single",
+    "prompt": "A 40-person firm wants to remove a departing employee's Wi-Fi access without changing anyone else's settings. What should it use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "WPA2-Personal with a new passphrase each quarter",
+        "rationale": "Every device would need the new passphrase, affecting everyone."
+      },
+      {
+        "id": "b",
+        "text": "WPA3-Enterprise with 802.1X and individual accounts",
+        "rationale": "Disabling one account removes that user's access without touching others."
+      },
+      {
+        "id": "c",
+        "text": "A hidden SSID that only staff know",
+        "rationale": "The SSID is revealed during connections and is not an access control."
+      },
+      {
+        "id": "d",
+        "text": "MAC address filtering for each laptop",
+        "rationale": "MAC addresses can be spoofed and lists are hard to maintain."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "wireless-security-q3",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "single",
+    "prompt": "Users in the car park see two networks named \"Office-Staff,\" one with a stronger signal. What is the likely threat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "WPS brute force",
+        "rationale": "WPS attacks target the PIN on a legitimate AP, not a duplicate network name."
+      },
+      {
+        "id": "b",
+        "text": "Jamming",
+        "rationale": "Jamming disrupts the radio channel rather than offering a copied network."
+      },
+      {
+        "id": "c",
+        "text": "An evil twin access point",
+        "rationale": "An attacker's AP copying a legitimate SSID is an evil twin."
+      },
+      {
+        "id": "d",
+        "text": "War driving",
+        "rationale": "War driving is searching for networks, not impersonating one."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "wireless-security-q4",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which settings belong in a secure small-office wireless configuration? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Disable WPS",
+        "rationale": "WPS PIN mode can be brute-forced."
+      },
+      {
+        "id": "b",
+        "text": "Put guests on a separate VLAN with client isolation",
+        "rationale": "This keeps guests away from internal systems and each other."
+      },
+      {
+        "id": "c",
+        "text": "Change default administrator credentials on APs",
+        "rationale": "Default credentials are published and easily abused."
+      },
+      {
+        "id": "d",
+        "text": "Rely on a hidden SSID instead of encryption",
+        "rationale": "Hidden SSIDs are easily discovered and provide no encryption."
+      },
+      {
+        "id": "e",
+        "text": "Enable WEP for older devices",
+        "rationale": "WEP is broken; legacy devices should be isolated or replaced."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "wireless-security-q5",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "single",
+    "prompt": "Which WPA3 feature prevents attackers from cracking a captured handshake offline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "TKIP",
+        "rationale": "TKIP is the deprecated WPA encryption method."
+      },
+      {
+        "id": "b",
+        "text": "Client isolation",
+        "rationale": "Client isolation blocks guest-to-guest traffic but does not affect handshakes."
+      },
+      {
+        "id": "c",
+        "text": "SAE",
+        "rationale": "Simultaneous Authentication of Equals requires live interaction for each password guess."
+      },
+      {
+        "id": "d",
+        "text": "Hidden SSID broadcast",
+        "rationale": "Hiding the SSID does not change the handshake."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "wireless-security-q6",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "boolean",
+    "prompt": "Protected Management Frames help defend against forged deauthentication attacks.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "PMF authenticates management frames, so forged disconnect messages are rejected."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "PMF is specifically designed to stop forged management frames like deauthentication."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.wi-fi.org/discover-wi-fi/security",
+        "accessed": "2026-12-09"
       }
     ]
   }

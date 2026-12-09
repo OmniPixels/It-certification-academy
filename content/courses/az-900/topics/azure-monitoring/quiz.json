@@ -1,35 +1,261 @@
 [
   {
-    "id": "azure-monitoring-check",
+    "id": "azure-monitoring-q1",
     "objectiveIds": [
-      "az-900.3.4.3"
+      "az-900.3.4.2"
     ],
     "type": "single",
-    "prompt": "Which capability best fits investigating latency across application requests and dependencies?",
+    "prompt": "Users report an app is down. The admin wants to know if an Azure platform outage in their region is the cause. Which tool should they check first?",
     "choices": [
       {
+        "id": "a",
+        "text": "Azure Advisor",
+        "rationale": "Advisor gives improvement recommendations."
+      },
+      {
         "id": "b",
-        "text": "Azure Advisor alone",
-        "rationale": "Advisor offers recommendations and is not the primary request tracing tool."
+        "text": "Azure Service Health",
+        "rationale": "It shows platform issues affecting your services and regions."
       },
       {
         "id": "c",
-        "text": "Azure Policy",
-        "rationale": "Policy evaluates resource configuration rules."
+        "text": "Pricing calculator",
+        "rationale": "It estimates costs."
       },
       {
-        "id": "a",
-        "text": "Azure Monitor Application Insights",
-        "rationale": "It provides application-level performance telemetry for instrumented applications."
+        "id": "d",
+        "text": "Azure Policy",
+        "rationale": "Policy enforces configuration rules."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-monitoring-q2",
+    "objectiveIds": [
+      "az-900.3.4.1"
+    ],
+    "type": "single",
+    "prompt": "Which is one of Azure Advisor's recommendation categories?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Software licensing compliance",
+        "rationale": "Not an Advisor category."
+      },
+      {
+        "id": "b",
+        "text": "Operational excellence",
+        "rationale": "Advisor covers reliability, security, performance, operational excellence, and cost."
+      },
+      {
+        "id": "c",
+        "text": "Data residency",
+        "rationale": "Not an Advisor category."
+      },
+      {
+        "id": "d",
+        "text": "Networking",
+        "rationale": "Not an Advisor category."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-monitoring-q3",
+    "objectiveIds": [
+      "az-900.3.4.3"
+    ],
+    "type": "single",
+    "prompt": "Developers want to see response times, failure rates, and dependency calls for their web app. Which feature should they use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Resource locks",
+        "rationale": "Locks prevent deletion."
+      },
+      {
+        "id": "b",
+        "text": "The public Azure status page",
+        "rationale": "Azure status shows global service health."
+      },
+      {
+        "id": "c",
+        "text": "Application Insights",
+        "rationale": "It monitors application performance and usage."
+      },
+      {
+        "id": "d",
+        "text": "Azure Arc",
+        "rationale": "Arc extends management to non-Azure resources."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-monitoring-q4",
+    "objectiveIds": [
+      "az-900.3.4.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which are part of Azure Monitor? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Log Analytics",
+        "rationale": "Queries log data with KQL."
+      },
+      {
+        "id": "b",
+        "text": "Alerts with action groups",
+        "rationale": "Notify or automate when conditions are met."
+      },
+      {
+        "id": "c",
+        "text": "Application Insights",
+        "rationale": "Monitors application performance."
+      },
+      {
+        "id": "d",
+        "text": "Azure Policy initiatives",
+        "rationale": "Policy is governance, not monitoring."
+      },
+      {
+        "id": "e",
+        "text": "Azure Data Box",
+        "rationale": "Data Box transfers data offline."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-monitoring-q5",
+    "objectiveIds": [
+      "az-900.3.4.2"
+    ],
+    "type": "single",
+    "prompt": "What does Resource Health show?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The health of every Azure service worldwide",
+        "rationale": "That is Azure status."
+      },
+      {
+        "id": "b",
+        "text": "The health of your individual resources",
+        "rationale": "Resource Health shows whether a specific resource is available."
+      },
+      {
+        "id": "c",
+        "text": "Cost recommendations",
+        "rationale": "That is Advisor."
+      },
+      {
+        "id": "d",
+        "text": "Policy compliance",
+        "rationale": "That is Azure Policy."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-monitoring-q6",
+    "objectiveIds": [
+      "az-900.3.4.3"
+    ],
+    "type": "boolean",
+    "prompt": "Azure Monitor can collect data from on-premises and other cloud resources, not only Azure.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Azure Monitor supports hybrid and multi-cloud data collection."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "It collects data beyond Azure."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/overview",
         "accessed": "2026-12-09"
       }
     ]

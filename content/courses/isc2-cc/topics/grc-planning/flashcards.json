@@ -1,8 +1,32 @@
 [
   {
-    "id": "grc-planning-recall",
+    "id": "grc-planning-card1",
     "conceptId": "grc-planning",
-    "prompt": "What does governance contribute to GRC?",
-    "answer": "Direction, accountable decision-makers, and oversight of how the organization manages its objectives and risks."
+    "prompt": "How do governance, risk, and compliance differ?",
+    "answer": "Governance sets direction and accountability; risk management treats uncertainty; compliance verifies obligations are met."
+  },
+  {
+    "id": "grc-planning-card2",
+    "conceptId": "grc-planning",
+    "prompt": "What is a target profile?",
+    "answer": "A description of the desired security outcomes, compared with the current profile to find gaps."
+  },
+  {
+    "id": "grc-planning-card3",
+    "conceptId": "grc-planning",
+    "prompt": "What does a RACI chart show?",
+    "answer": "Who is Responsible, Accountable, Consulted, and Informed for each activity."
+  },
+  {
+    "id": "grc-planning-card4",
+    "conceptId": "grc-planning",
+    "prompt": "What three records should a GRC program keep linked?",
+    "answer": "The risk register, control inventory, and evidence tracker."
+  },
+  {
+    "id": "grc-planning-card5",
+    "conceptId": "grc-planning",
+    "prompt": "Does compliance mean security?",
+    "answer": "No. It shows that specific obligations were met; other risks may remain."
   }
 ]

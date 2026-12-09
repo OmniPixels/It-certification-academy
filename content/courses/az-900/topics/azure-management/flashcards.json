@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-management-recall",
+    "id": "azure-management-card1",
     "conceptId": "azure-management",
-    "prompt": "What relationship do Cloud Shell and Azure CLI have?",
-    "answer": "Cloud Shell provides a hosted environment. Azure CLI is a command tool that can run there or in another suitable environment."
+    "prompt": "What is the Azure portal?",
+    "answer": "A web-based graphical console to build, manage, and monitor Azure resources."
+  },
+  {
+    "id": "azure-management-card2",
+    "conceptId": "azure-management",
+    "prompt": "Azure CLI versus Azure PowerShell?",
+    "answer": "Both manage Azure from the command line; CLI uses az commands, PowerShell uses cmdlets."
+  },
+  {
+    "id": "azure-management-card3",
+    "conceptId": "azure-management",
+    "prompt": "What does Azure Arc do?",
+    "answer": "Extends Azure management, policy, RBAC, and security to resources outside Azure."
+  },
+  {
+    "id": "azure-management-card4",
+    "conceptId": "azure-management",
+    "prompt": "What is infrastructure as code?",
+    "answer": "Defining and deploying infrastructure from code files rather than manual steps."
+  },
+  {
+    "id": "azure-management-card5",
+    "conceptId": "azure-management",
+    "prompt": "What is Azure Resource Manager?",
+    "answer": "The deployment and management layer that processes every Azure management request."
   }
 ]

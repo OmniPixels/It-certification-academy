@@ -1,12 +1,12 @@
 {
-  "title": "Incident response plans and exercises",
+  "title": "Incident response",
   "conceptId": "incident-response",
   "prerequisites": [],
   "objectives": [
     "5.3"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -15,6 +15,10 @@
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
       "accessed": "2026-12-09"
     }
   ]

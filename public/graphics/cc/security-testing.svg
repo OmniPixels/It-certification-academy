@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Security testing approaches and teams</title>
+  <desc id="d">Testing approaches from least to most intrusive: threat modeling, static analysis, vulnerability scan, dynamic testing, penetration test. Blue, red and purple teams. Rules of engagement checklist.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <text x="360" y="32" font-size="14" font-weight="bold">Less intrusive → more intrusive</text>
+    <g font-size="13">
+      <rect x="20" y="45" width="128" height="70" rx="10" fill="#d8efe3"/><text x="84" y="74" font-weight="bold">Threat model</text><text x="84" y="94" font-size="11">design review</text>
+      <rect x="158" y="45" width="128" height="70" rx="10" fill="#d8efe3"/><text x="222" y="74" font-weight="bold">Static (SAST)</text><text x="222" y="94" font-size="11">reads code</text>
+      <rect x="296" y="45" width="128" height="70" rx="10" fill="#fbe7cf"/><text x="360" y="74" font-weight="bold">Vuln scan</text><text x="360" y="94" font-size="11">suspected flaws</text>
+      <rect x="434" y="45" width="128" height="70" rx="10" fill="#fbe7cf"/><text x="498" y="74" font-weight="bold">Dynamic (DAST)</text><text x="498" y="94" font-size="11">running app</text>
+      <rect x="572" y="45" width="128" height="70" rx="10" fill="#f9d9d9"/><text x="636" y="74" font-weight="bold">Pen test</text><text x="636" y="94" font-size="11">tries to exploit</text>
+    </g>
+    <g font-size="13">
+      <rect x="20" y="140" width="200" height="100" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/><text x="120" y="172" font-size="16" font-weight="bold">Blue team</text><text x="120" y="198">defend, detect,</text><text x="120" y="218">respond</text>
+      <rect x="260" y="140" width="200" height="100" rx="12" fill="#dfd6fa" stroke="#5c37a7" stroke-width="2"/><text x="360" y="172" font-size="16" font-weight="bold">Purple team</text><text x="360" y="198">combine both to</text><text x="360" y="218">improve detections</text>
+      <rect x="500" y="140" width="200" height="100" rx="12" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/><text x="600" y="172" font-size="16" font-weight="bold">Red team</text><text x="600" y="198">authorized attacker</text><text x="600" y="218">simulation</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2"><path d="M220 190 H260 M460 190 H500"/></g>
+    <rect x="20" y="262" width="680" height="118" rx="14" fill="#ffffff" stroke="#35215d" stroke-width="2"/>
+    <text x="360" y="290" font-size="15" font-weight="bold">Rules of engagement</text>
+    <g font-size="13">
+      <text x="140" y="320">✓ written authorization</text><text x="360" y="320">✓ scope: systems, times</text><text x="580" y="320">✓ allowed techniques</text>
+      <text x="140" y="352">✓ stop conditions</text><text x="360" y="352">✓ emergency contacts</text><text x="580" y="352">✓ results handling</text>
+    </g>
+  </g>
+</svg>

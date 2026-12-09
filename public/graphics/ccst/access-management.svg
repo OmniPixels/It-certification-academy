@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+  <title id="t">Centralized AAA for a network device</title>
+  <desc id="d">A technician signs in to a switch, the switch asks the AAA server, the server checks the directory and returns a decision, and the switch sends accounting records.</desc>
+  <rect width="720" height="360" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="120" width="130" height="80" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="85" y="155" font-size="17" font-weight="bold">Technician</text>
+    <text x="85" y="178" font-size="13">username + MFA</text>
+    <rect x="215" y="120" width="130" height="80" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="280" y="155" font-size="17" font-weight="bold">Switch</text>
+    <text x="280" y="178" font-size="13">AAA client</text>
+    <rect x="410" y="120" width="140" height="80" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="480" y="150" font-size="17" font-weight="bold">AAA server</text>
+    <text x="480" y="172" font-size="13">RADIUS or</text>
+    <text x="480" y="189" font-size="13">TACACS+</text>
+    <rect x="600" y="120" width="105" height="80" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="652" y="155" font-size="16" font-weight="bold">Directory</text>
+    <text x="652" y="178" font-size="13">users, groups</text>
+    <path d="M150 150 H207" stroke="#35215d" stroke-width="3"/><path d="M205 144 L215 150 L205 156Z"/>
+    <path d="M345 140 H402" stroke="#35215d" stroke-width="3"/><path d="M400 134 L410 140 L400 146Z"/>
+    <path d="M410 180 H353" stroke="#2e7d5b" stroke-width="3"/><path d="M355 174 L345 180 L355 186Z" fill="#2e7d5b"/>
+    <path d="M550 160 H592" stroke="#35215d" stroke-width="3"/><path d="M590 154 L600 160 L590 166Z"/>
+    <text x="178" y="140" font-size="12">1 sign in</text>
+    <text x="378" y="130" font-size="12">2 request</text>
+    <text x="378" y="200" font-size="12" fill="#2e7d5b">3 decision</text>
+    <rect x="40" y="245" width="200" height="90" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="140" y="275" font-size="17" font-weight="bold">Authentication</text>
+    <text x="140" y="300" font-size="14">Who are you?</text>
+    <text x="140" y="320" font-size="12">passwords, keys, biometrics</text>
+    <rect x="260" y="245" width="200" height="90" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="275" font-size="17" font-weight="bold">Authorization</text>
+    <text x="360" y="300" font-size="14">What may you do?</text>
+    <text x="360" y="320" font-size="12">roles, least privilege</text>
+    <rect x="480" y="245" width="200" height="90" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="580" y="275" font-size="17" font-weight="bold">Accounting</text>
+    <text x="580" y="300" font-size="14">What did you do?</text>
+    <text x="580" y="320" font-size="12">logs of sign-ins, commands</text>
+    <path d="M280 120 C 280 60, 480 60, 480 112" stroke="#b8661a" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+    <text x="380" y="62" font-size="12" fill="#b8661a">4 accounting records of each command</text>
+  </g>
+</svg>

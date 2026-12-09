@@ -1,8 +1,32 @@
 [
   {
-    "id": "cloud-security-recall",
+    "id": "cloud-security-card1",
     "conceptId": "cloud-security",
-    "prompt": "Which service model typically leaves guest OS patching to the customer?",
-    "answer": "Infrastructure as a service, subject to the product's actual contract and management options."
+    "prompt": "What are the five essential cloud characteristics?",
+    "answer": "On-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service."
+  },
+  {
+    "id": "cloud-security-card2",
+    "conceptId": "cloud-security",
+    "prompt": "Compare IaaS, PaaS, and SaaS.",
+    "answer": "IaaS: customer manages OS and up. PaaS: customer manages app and data. SaaS: customer manages data, users, and settings."
+  },
+  {
+    "id": "cloud-security-card3",
+    "conceptId": "cloud-security",
+    "prompt": "What is a hybrid cloud?",
+    "answer": "Separate environments, such as on-premises and public cloud, that work together."
+  },
+  {
+    "id": "cloud-security-card4",
+    "conceptId": "cloud-security",
+    "prompt": "What does the customer always own in shared responsibility?",
+    "answer": "Its data, identities and accounts, and access configuration."
+  },
+  {
+    "id": "cloud-security-card5",
+    "conceptId": "cloud-security",
+    "prompt": "What is the leading cause of cloud breaches?",
+    "answer": "Customer misconfiguration and compromised credentials."
   }
 ]

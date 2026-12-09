@@ -1,8 +1,32 @@
 [
   {
-    "id": "incident-response-recall",
+    "id": "incident-response-card1",
     "conceptId": "incident-response",
-    "prompt": "What does containment aim to achieve?",
-    "answer": "Limit current harm or spread while the team gathers evidence and prepares longer-term remediation."
+    "prompt": "What are the incident response phases?",
+    "answer": "Preparation; detection and analysis; containment, eradication, and recovery; post-incident activity."
+  },
+  {
+    "id": "incident-response-card2",
+    "conceptId": "incident-response",
+    "prompt": "What is containment?",
+    "answer": "Actions that limit further harm, such as isolating a device or disabling an account."
+  },
+  {
+    "id": "incident-response-card3",
+    "conceptId": "incident-response",
+    "prompt": "What is chain of custody?",
+    "answer": "A record of who collected and handled evidence, when, and how it moved."
+  },
+  {
+    "id": "incident-response-card4",
+    "conceptId": "incident-response",
+    "prompt": "Why collect volatile data first?",
+    "answer": "Memory and running state are lost when a system is powered off."
+  },
+  {
+    "id": "incident-response-card5",
+    "conceptId": "incident-response",
+    "prompt": "What is a tabletop exercise?",
+    "answer": "A discussion-based walkthrough of a scenario to test decisions and communications."
   }
 ]

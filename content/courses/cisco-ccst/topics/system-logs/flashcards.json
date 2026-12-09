@@ -1,8 +1,32 @@
 [
   {
-    "id": "system-logs-recall",
+    "id": "system-logs-card1",
     "conceptId": "system-logs",
-    "prompt": "What makes a sequence drawn from multiple systems more reliable?",
-    "answer": "Normalize timestamps and cross-check source and actor details. Time alignment and corroboration make the sequence easier to verify."
+    "prompt": "What do Windows events 4624, 4625, and 4672 mean?",
+    "answer": "Successful logon, failed logon, and special (admin-level) privileges assigned at logon."
+  },
+  {
+    "id": "system-logs-card2",
+    "conceptId": "system-logs",
+    "prompt": "Why is event 1102 serious?",
+    "answer": "It means the security audit log was cleared, a common way attackers hide their activity."
+  },
+  {
+    "id": "system-logs-card3",
+    "conceptId": "system-logs",
+    "prompt": "What are syslog levels 0 and 7?",
+    "answer": "0 is Emergency (most severe) and 7 is Debugging (least severe)."
+  },
+  {
+    "id": "system-logs-card4",
+    "conceptId": "system-logs",
+    "prompt": "What is log correlation?",
+    "answer": "Lining up events from multiple sources by time and shared details to reconstruct what happened."
+  },
+  {
+    "id": "system-logs-card5",
+    "conceptId": "system-logs",
+    "prompt": "Why centralize logs in a SIEM?",
+    "answer": "To store them securely, search across sources, alert on patterns, and preserve evidence if local logs are deleted."
   }
 ]

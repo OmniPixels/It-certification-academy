@@ -1,8 +1,32 @@
 [
   {
-    "id": "service-trust-privacy-recall",
+    "id": "service-trust-privacy-card1",
     "conceptId": "service-trust-privacy",
-    "prompt": "What does a provider audit report fail to establish by itself?",
-    "answer": "Whether the customer configured and operated its own tenant controls correctly."
+    "prompt": "What is the Service Trust Portal?",
+    "answer": "Microsoft's site for certifications, audit reports, white papers, and compliance resources about its cloud services."
+  },
+  {
+    "id": "service-trust-privacy-card2",
+    "conceptId": "service-trust-privacy",
+    "prompt": "What is My Library in the STP?",
+    "answer": "A place to save documents and receive notifications when they are updated."
+  },
+  {
+    "id": "service-trust-privacy-card3",
+    "conceptId": "service-trust-privacy",
+    "prompt": "List Microsoft's six privacy principles.",
+    "answer": "Control, transparency, security, strong legal protections, no content-based targeting, benefits to you."
+  },
+  {
+    "id": "service-trust-privacy-card4",
+    "conceptId": "service-trust-privacy",
+    "prompt": "How do organizations use STP documents?",
+    "answer": "For due diligence, vendor risk assessments, and evidence for auditors and regulators."
+  },
+  {
+    "id": "service-trust-privacy-card5",
+    "conceptId": "service-trust-privacy",
+    "prompt": "Does Microsoft's certification make a customer compliant?",
+    "answer": "No. It covers Microsoft's controls; customers have their own responsibilities."
   }
 ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "purview-information-protection-recall",
+    "id": "purview-information-protection-card1",
     "conceptId": "purview-information-protection",
-    "prompt": "How does DLP complement sensitivity labels?",
-    "answer": "Labels classify and can protect content. DLP evaluates configured conditions and can restrict or monitor how content moves."
+    "prompt": "What are sensitive information types?",
+    "answer": "Pattern-based classifiers that detect data like card numbers and passport numbers."
+  },
+  {
+    "id": "purview-information-protection-card2",
+    "conceptId": "purview-information-protection",
+    "prompt": "What are trainable classifiers?",
+    "answer": "Machine-learning classifiers that recognize content by its nature, such as resumes or contracts."
+  },
+  {
+    "id": "purview-information-protection-card3",
+    "conceptId": "purview-information-protection",
+    "prompt": "Content explorer versus Activity explorer?",
+    "answer": "Content explorer shows where sensitive content is; Activity explorer shows what users did with it."
+  },
+  {
+    "id": "purview-information-protection-card4",
+    "conceptId": "purview-information-protection",
+    "prompt": "What can sensitivity labels do?",
+    "answer": "Classify content persistently and optionally encrypt, mark, and protect containers."
+  },
+  {
+    "id": "purview-information-protection-card5",
+    "conceptId": "purview-information-protection",
+    "prompt": "What does a DLP policy include?",
+    "answer": "Locations, conditions such as sensitive info types, and actions such as policy tips or blocking."
   }
 ]

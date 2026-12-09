@@ -5,12 +5,20 @@
   "objectives": [
     "2.2"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.ready.gov/business-continuity-plan",
       "accessed": "2026-12-09"
     }
   ]

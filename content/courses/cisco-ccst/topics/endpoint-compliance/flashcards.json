@@ -1,8 +1,32 @@
 [
   {
-    "id": "endpoint-compliance-recall",
+    "id": "endpoint-compliance-card1",
     "conceptId": "endpoint-compliance",
-    "prompt": "What is the best evidence that a specific device meets the encryption policy?",
-    "answer": "Current device posture evidence matched to the asset record. A current, identified measurement shows whether the required control is active."
+    "prompt": "What should a hardware inventory record for each device?",
+    "answer": "Identifiers, owner, location, model and OS, lifecycle dates, and security state such as encryption and agent status."
+  },
+  {
+    "id": "endpoint-compliance-card2",
+    "conceptId": "endpoint-compliance",
+    "prompt": "What is an unmanaged device?",
+    "answer": "A device seen on the network that is missing from the management system or inventory."
+  },
+  {
+    "id": "endpoint-compliance-card3",
+    "conceptId": "endpoint-compliance",
+    "prompt": "Name three MDM policies.",
+    "answer": "Screen lock, device encryption, minimum OS version, endpoint protection required, blocking jailbroken devices, remote wipe."
+  },
+  {
+    "id": "endpoint-compliance-card4",
+    "conceptId": "endpoint-compliance",
+    "prompt": "How is BYOD usually managed?",
+    "answer": "Through a work profile or app protection so company data can be controlled and selectively wiped without touching personal data."
+  },
+  {
+    "id": "endpoint-compliance-card5",
+    "conceptId": "endpoint-compliance",
+    "prompt": "What is cryptographic erase?",
+    "answer": "Sanitizing an encrypted drive by destroying its encryption key so the data cannot be read."
   }
 ]

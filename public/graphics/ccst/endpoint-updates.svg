@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Patch management cycle</title>
+  <desc id="d">Six steps in a cycle: inventory, monitor advisories, assess and prioritize, test on a pilot group, deploy in rings, verify and report. An emergency path goes from assess straight to deploy for actively exploited flaws.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <circle cx="360" cy="200" r="135" fill="none" stroke="#9879d2" stroke-width="3"/>
+    <g font-size="14">
+      <rect x="280" y="35" width="160" height="56" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="360" y="60" font-weight="bold">1 Inventory</text><text x="360" y="79" font-size="12">systems, versions</text>
+      <rect x="500" y="90" width="180" height="56" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="590" y="115" font-weight="bold">2 Monitor</text><text x="590" y="134" font-size="12">advisories, CISA KEV</text>
+      <rect x="500" y="254" width="180" height="56" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+      <text x="590" y="279" font-weight="bold">3 Prioritize</text><text x="590" y="298" font-size="12">exploited, exposed, CVSS</text>
+      <rect x="280" y="309" width="160" height="56" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="360" y="334" font-weight="bold">4 Test</text><text x="360" y="353" font-size="12">pilot group</text>
+      <rect x="40" y="254" width="180" height="56" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="130" y="279" font-weight="bold">5 Deploy in rings</text><text x="130" y="298" font-size="12">maintenance window</text>
+      <rect x="40" y="90" width="180" height="56" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="130" y="115" font-weight="bold">6 Verify</text><text x="130" y="134" font-size="12">report, chase failures</text>
+    </g>
+    <path d="M500 282 C 420 230, 300 230, 220 282" stroke="#b23b3b" stroke-width="3" stroke-dasharray="8 5" fill="none"/>
+    <path d="M226 274 L214 286 L230 288Z" fill="#b23b3b"/>
+    <text x="360" y="205" font-size="13" font-weight="bold" fill="#b23b3b">Emergency path</text>
+    <text x="360" y="223" font-size="12" fill="#b23b3b">actively exploited: mitigate,</text>
+    <text x="360" y="239" font-size="12" fill="#b23b3b">quick test, deploy within days</text>
+  </g>
+</svg>

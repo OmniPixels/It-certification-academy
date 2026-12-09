@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Endpoint asset lifecycle</title>
+  <desc id="d">Five stages around a central inventory: procure and register, enroll in management, apply policy and monitor compliance, maintain with updates and reviews, and retire by wiping and updating the inventory.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <circle cx="360" cy="205" r="125" fill="none" stroke="#9879d2" stroke-width="3" stroke-dasharray="10 6"/>
+    <rect x="285" y="170" width="150" height="70" rx="12" fill="#35215d"/>
+    <text x="360" y="200" font-size="16" font-weight="bold" fill="#ffffff">Inventory</text>
+    <text x="360" y="222" font-size="12" fill="#ffffff">hardware + software</text>
+    <g font-size="14">
+      <rect x="275" y="25" width="170" height="56" rx="12" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="360" y="49" font-weight="bold">1 Procure</text><text x="360" y="68" font-size="12">tag, serial, owner</text>
+      <rect x="510" y="110" width="190" height="56" rx="12" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="605" y="134" font-weight="bold">2 Enroll</text><text x="605" y="153" font-size="12">MDM / UEM agent</text>
+      <rect x="480" y="275" width="210" height="62" rx="12" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="585" y="299" font-weight="bold">3 Policy and compliance</text><text x="585" y="320" font-size="12">lock, encrypt, update, EDR</text>
+      <rect x="30" y="275" width="210" height="62" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="135" y="299" font-weight="bold">4 Maintain</text><text x="135" y="320" font-size="12">patch, review, replace</text>
+      <rect x="20" y="110" width="190" height="56" rx="12" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+      <text x="115" y="134" font-weight="bold">5 Retire</text><text x="115" y="153" font-size="12">wipe, revoke, record</text>
+    </g>
+    <text x="360" y="380" font-size="13">Non-compliant devices lose access through conditional access until fixed</text>
+  </g>
+</svg>

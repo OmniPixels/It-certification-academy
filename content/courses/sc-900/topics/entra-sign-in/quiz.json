@@ -1,35 +1,255 @@
 [
   {
-    "id": "entra-sign-in-check",
+    "id": "entra-sign-in-q1",
     "objectiveIds": [
-      "sc-900.2.2.3"
+      "sc-900.2.2.2"
     ],
     "type": "single",
-    "prompt": "What capability checks a new password against banned password patterns?",
+    "prompt": "Which combination is true multifactor authentication?",
     "choices": [
       {
+        "id": "a",
+        "text": "A password and a PIN",
+        "rationale": "Both are something you know."
+      },
+      {
         "id": "b",
-        "text": "Azure Firewall",
-        "rationale": "A firewall manages network traffic rather than directory password choices."
+        "text": "A password and an Authenticator approval",
+        "rationale": "Know plus have are different categories."
       },
       {
         "id": "c",
-        "text": "Microsoft Purview eDiscovery",
-        "rationale": "eDiscovery supports finding and managing relevant content for cases."
+        "text": "Two different passwords",
+        "rationale": "Both are knowledge factors."
       },
       {
-        "id": "a",
-        "text": "Microsoft Entra Password Protection",
-        "rationale": "It evaluates attempted passwords against available banned-password protections."
+        "id": "d",
+        "text": "A username and a password",
+        "rationale": "A username is identification, not a factor."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-sign-in-q2",
+    "objectiveIds": [
+      "sc-900.2.2.1"
+    ],
+    "type": "single",
+    "prompt": "IT administrators need the most phishing-resistant sign-in available. Which method fits best?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "SMS one-time codes",
+        "rationale": "SMS can be intercepted or phished."
+      },
+      {
+        "id": "b",
+        "text": "A long password",
+        "rationale": "Passwords can be phished."
+      },
+      {
+        "id": "c",
+        "text": "FIDO2 security keys",
+        "rationale": "FIDO2 keys and passkeys are phishing-resistant."
+      },
+      {
+        "id": "d",
+        "text": "Security questions",
+        "rationale": "Answers can be guessed or researched."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-sign-in-q3",
+    "objectiveIds": [
+      "sc-900.2.2.3"
+    ],
+    "type": "single",
+    "prompt": "What does Microsoft Entra Password Protection do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stores passwords in plain text for recovery",
+        "rationale": "It never stores plain-text passwords."
+      },
+      {
+        "id": "b",
+        "text": "Blocks weak and banned passwords",
+        "rationale": "It uses global and custom banned lists."
+      },
+      {
+        "id": "c",
+        "text": "Removes the need for MFA",
+        "rationale": "It complements MFA."
+      },
+      {
+        "id": "d",
+        "text": "Encrypts email messages",
+        "rationale": "Not related to passwords."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-sign-in-q4",
+    "objectiveIds": [
+      "sc-900.2.2.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are part of Entra ID security defaults? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Requiring all users to register for MFA",
+        "rationale": "Security defaults require MFA registration."
+      },
+      {
+        "id": "b",
+        "text": "Blocking legacy authentication protocols",
+        "rationale": "Legacy protocols can't perform MFA."
+      },
+      {
+        "id": "c",
+        "text": "Automatically buying Entra ID P2 licenses",
+        "rationale": "Security defaults are free."
+      },
+      {
+        "id": "d",
+        "text": "Disabling all administrator accounts",
+        "rationale": "Admins must use MFA, not be disabled."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-sign-in-q5",
+    "objectiveIds": [
+      "sc-900.2.2.3"
+    ],
+    "type": "single",
+    "prompt": "Users often call the help desk to reset forgotten passwords. Which capability reduces these calls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smart lockout",
+        "rationale": "That limits guessing attempts."
+      },
+      {
+        "id": "b",
+        "text": "Self-service password reset",
+        "rationale": "Users verify themselves and reset their own passwords."
+      },
+      {
+        "id": "c",
+        "text": "A global banned password list",
+        "rationale": "That blocks weak passwords."
+      },
+      {
+        "id": "d",
+        "text": "Temporary Access Pass for everyone",
+        "rationale": "TAP is for onboarding and recovery, not routine resets."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-sign-in-q6",
+    "objectiveIds": [
+      "sc-900.2.2.1"
+    ],
+    "type": "boolean",
+    "prompt": "Windows Hello for Business lets users sign in with a PIN or biometric instead of a password.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "It replaces passwords with device-bound credentials."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is exactly what Windows Hello for Business does."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods",
         "accessed": "2026-12-09"
       }
     ]

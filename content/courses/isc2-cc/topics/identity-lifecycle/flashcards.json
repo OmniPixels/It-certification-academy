@@ -1,8 +1,32 @@
 [
   {
-    "id": "identity-lifecycle-recall",
+    "id": "identity-lifecycle-card1",
     "conceptId": "identity-lifecycle",
-    "prompt": "What are the main lifecycle stages?",
-    "answer": "Define roles and approvals, provision, review and adjust, then deprovision."
+    "prompt": "What are the stages of the identity lifecycle?",
+    "answer": "Joiner (provision), mover (change), review, and leaver (deprovision)."
+  },
+  {
+    "id": "identity-lifecycle-card2",
+    "conceptId": "identity-lifecycle",
+    "prompt": "What is privilege creep?",
+    "answer": "Accumulating permissions over time when old access is not removed after job changes."
+  },
+  {
+    "id": "identity-lifecycle-card3",
+    "conceptId": "identity-lifecycle",
+    "prompt": "What is an access review?",
+    "answer": "A periodic check by managers or resource owners that each identity's access is still needed."
+  },
+  {
+    "id": "identity-lifecycle-card4",
+    "conceptId": "identity-lifecycle",
+    "prompt": "What should happen when someone leaves?",
+    "answer": "Disable sign-in, revoke sessions, remove group memberships, collect devices, and transfer ownership."
+  },
+  {
+    "id": "identity-lifecycle-card5",
+    "conceptId": "identity-lifecycle",
+    "prompt": "What do service accounts and AI agents need?",
+    "answer": "A named owner, least privilege, credential rotation, review dates, and deprovisioning."
   }
 ]

@@ -1,36 +1,256 @@
 [
   {
-    "id": "forensics-attribution-check",
+    "id": "forensics-attribution-q1",
     "objectiveIds": [
       "cisco-ccst.5.2"
     ],
     "type": "single",
-    "prompt": "What best demonstrates who handled an evidence drive after collection?",
+    "prompt": "Which evidence should be collected first according to the order of volatility?",
     "choices": [
       {
-        "id": "c",
-        "text": "A list of possible attackers",
-        "rationale": "This does not address the evidence in the scenario. Chain of custody documents control and transfer of the evidence."
-      },
-      {
         "id": "a",
-        "text": "A chain-of-custody record documenting each handoff",
-        "rationale": "Chain of custody documents control and transfer of the evidence."
+        "text": "Backup tapes",
+        "rationale": "Backups are the least volatile and can be collected later."
       },
       {
         "id": "b",
-        "text": "A screenshot of the case title",
-        "rationale": "This does not meet the requirement in the scenario. Chain of custody documents control and transfer of the evidence."
+        "text": "The hard drive",
+        "rationale": "Disk contents persist after shutdown, so they come after memory."
+      },
+      {
+        "id": "c",
+        "text": "Memory (RAM)",
+        "rationale": "RAM contents are lost at shutdown, so they are collected before disk."
+      },
+      {
+        "id": "d",
+        "text": "Archived firewall logs",
+        "rationale": "Archived logs are stable compared with memory."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "forensics-attribution-q2",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "single",
+    "prompt": "Why do forensic specialists calculate a SHA-256 hash of a drive and its image?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To encrypt the evidence so no one else can read it",
+        "rationale": "Hashing does not encrypt anything."
+      },
+      {
+        "id": "b",
+        "text": "To prove the image is exact and unchanged",
+        "rationale": "Matching hashes show the copy is identical, and later checks show no changes."
+      },
+      {
+        "id": "c",
+        "text": "To compress the image for storage",
+        "rationale": "Hashes are fixed-length fingerprints, not compressed data."
+      },
+      {
+        "id": "d",
+        "text": "To identify the attacker's IP address",
+        "rationale": "A hash identifies data, not network sources."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "forensics-attribution-q3",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "single",
+    "prompt": "HR asks a technician to check a laptop for evidence that a departing employee copied files. What should the technician do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sign in and search the laptop for copied files",
+        "rationale": "Signing in and searching changes the system and may taint evidence."
+      },
+      {
+        "id": "b",
+        "text": "Secure it unopened and log its custody",
+        "rationale": "Preserving the original and documenting handling protects the evidence."
+      },
+      {
+        "id": "c",
+        "text": "Reinstall the operating system so the laptop can be reassigned quickly",
+        "rationale": "Reinstalling destroys the evidence."
+      },
+      {
+        "id": "d",
+        "text": "Email the laptop's files to HR for review",
+        "rationale": "Copying files this way changes metadata and spreads sensitive data."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "forensics-attribution-q4",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "multiple",
+    "prompt": "What does a chain of custody record include? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Who released and who received the evidence at each transfer",
+        "rationale": "Every handoff must be documented."
+      },
+      {
+        "id": "b",
+        "text": "The date, time, and purpose of each transfer",
+        "rationale": "Timing and purpose show the evidence was handled properly."
+      },
+      {
+        "id": "c",
+        "text": "The technician's opinion of who the attacker is",
+        "rationale": "Opinions about attribution do not belong on the custody record."
+      },
+      {
+        "id": "d",
+        "text": "The password to the suspect's personal email",
+        "rationale": "Collecting personal credentials is not part of chain of custody."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "forensics-attribution-q5",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "single",
+    "prompt": "Logs show an attack came from an IP address registered to a hosting provider in another country. What can you conclude?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The attacker lives in that country",
+        "rationale": "The IP may be a relay, VPN, or compromised server."
+      },
+      {
+        "id": "b",
+        "text": "The hosting provider launched the attack",
+        "rationale": "Providers' servers are often compromised or rented by attackers."
+      },
+      {
+        "id": "c",
+        "text": "Only that traffic came from that address",
+        "rationale": "The address shows the last hop, not who controlled it."
+      },
+      {
+        "id": "d",
+        "text": "You should attack that IP to stop the threat",
+        "rationale": "Hacking back is illegal in most places and may hit an innocent victim."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "forensics-attribution-q6",
+    "objectiveIds": [
+      "cisco-ccst.5.2"
+    ],
+    "type": "boolean",
+    "prompt": "When litigation is expected, a legal hold suspends normal deletion of relevant data.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Legal holds require preserving relevant data despite routine retention schedules."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "A legal hold specifically suspends deletion of relevant data."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

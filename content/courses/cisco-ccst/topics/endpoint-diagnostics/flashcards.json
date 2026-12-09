@@ -1,8 +1,32 @@
 [
   {
-    "id": "endpoint-diagnostics-recall",
+    "id": "endpoint-diagnostics-card1",
     "conceptId": "endpoint-diagnostics",
-    "prompt": "Which tool checks whether the name resolves to the expected IP address?",
-    "answer": "Nslookup. Nslookup tests DNS resolution directly."
+    "prompt": "What is the bottom-up order for network troubleshooting?",
+    "answer": "Link, addressing, local gateway, remote IP, then DNS."
+  },
+  {
+    "id": "endpoint-diagnostics-card2",
+    "conceptId": "endpoint-diagnostics",
+    "prompt": "What does ipconfig /all show?",
+    "answer": "IP address, mask, gateway, DNS servers, MAC address, and DHCP status for each adapter."
+  },
+  {
+    "id": "endpoint-diagnostics-card3",
+    "conceptId": "endpoint-diagnostics",
+    "prompt": "What does netstat -ano do?",
+    "answer": "Lists all connections and listening ports numerically, with the owning process ID."
+  },
+  {
+    "id": "endpoint-diagnostics-card4",
+    "conceptId": "endpoint-diagnostics",
+    "prompt": "What is the Linux equivalent of netstat for listening ports?",
+    "answer": "ss -tulpn (TCP, UDP, listening, process, numeric)."
+  },
+  {
+    "id": "endpoint-diagnostics-card5",
+    "conceptId": "endpoint-diagnostics",
+    "prompt": "Why is the hosts file security-relevant?",
+    "answer": "It overrides DNS, so malware can edit it to redirect users to malicious sites."
   }
 ]

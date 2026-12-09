@@ -1,35 +1,261 @@
 [
   {
-    "id": "purview-investigation-check",
+    "id": "purview-investigation-q1",
+    "objectiveIds": [
+      "sc-900.4.4.1"
+    ],
+    "type": "single",
+    "prompt": "Which Purview solution detects risky activity such as a departing employee downloading many files?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Audit (Standard)",
+        "rationale": "Audit records activity but doesn't score risk."
+      },
+      {
+        "id": "b",
+        "text": "Insider Risk Management",
+        "rationale": "It detects and investigates risky internal activity."
+      },
+      {
+        "id": "c",
+        "text": "Compliance Manager",
+        "rationale": "That tracks compliance controls."
+      },
+      {
+        "id": "d",
+        "text": "Service Trust Portal",
+        "rationale": "That provides Microsoft's compliance documents."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-investigation-q2",
     "objectiveIds": [
       "sc-900.4.4.2"
     ],
     "type": "single",
-    "prompt": "A legal team needs to preserve and review communications relevant to a case. Which solution is the best match?",
+    "prompt": "Legal counsel needs a former employee's mailbox preserved even if someone tries to delete messages. What should be used?",
     "choices": [
       {
-        "id": "c",
-        "text": "Azure Network Security Groups",
-        "rationale": "NSGs apply network rules and are not a legal case workflow."
-      },
-      {
         "id": "a",
-        "text": "Microsoft Purview eDiscovery",
-        "rationale": "Its supported case workflows include preservation, search and review."
+        "text": "A DLP policy tip on outbound email",
+        "rationale": "DLP prevents sharing, not preservation."
       },
       {
         "id": "b",
-        "text": "Microsoft Entra Conditional Access",
-        "rationale": "Conditional Access evaluates access conditions rather than preserving case content."
+        "text": "An eDiscovery legal hold",
+        "rationale": "Holds preserve content for the case."
+      },
+      {
+        "id": "c",
+        "text": "An insider risk notice",
+        "rationale": "Notices remind users of policy."
+      },
+      {
+        "id": "d",
+        "text": "A sensitivity label with watermark",
+        "rationale": "Labels classify and protect content."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-investigation-q3",
+    "objectiveIds": [
+      "sc-900.4.4.3"
+    ],
+    "type": "single",
+    "prompt": "How long are Audit (Standard) records retained by default?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "7 days",
+        "rationale": "Longer than that."
+      },
+      {
+        "id": "b",
+        "text": "30 days",
+        "rationale": "Longer than that."
+      },
+      {
+        "id": "c",
+        "text": "180 days",
+        "rationale": "Audit (Standard) retains records for 180 days."
+      },
+      {
+        "id": "d",
+        "text": "10 years",
+        "rationale": "That requires Audit (Premium) with an add-on."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-investigation-q4",
+    "objectiveIds": [
+      "sc-900.4.4.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are stages in an eDiscovery workflow? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Place content on legal hold",
+        "rationale": "Holds preserve relevant content."
+      },
+      {
+        "id": "b",
+        "text": "Search for relevant content",
+        "rationale": "Searches find items for the case."
+      },
+      {
+        "id": "c",
+        "text": "Review and tag content in a review set",
+        "rationale": "Review sets support analysis."
+      },
+      {
+        "id": "d",
+        "text": "Publish sensitivity labels to users",
+        "rationale": "That is Information Protection."
+      },
+      {
+        "id": "e",
+        "text": "Calculate a secure score",
+        "rationale": "That is Defender for Cloud or Defender XDR."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-investigation-q5",
+    "objectiveIds": [
+      "sc-900.4.4.3"
+    ],
+    "type": "single",
+    "prompt": "After a breach, investigators need to know whether an attacker read specific emails. Which capability helps most?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Audit (Standard) search only",
+        "rationale": "Standard lacks the intelligent MailItemsAccessed insight."
+      },
+      {
+        "id": "b",
+        "text": "Audit (Premium) MailItemsAccessed event",
+        "rationale": "It records mailbox item access for forensic investigation."
+      },
+      {
+        "id": "c",
+        "text": "Content explorer",
+        "rationale": "That shows where sensitive content is stored."
+      },
+      {
+        "id": "d",
+        "text": "A retention policy",
+        "rationale": "Retention keeps content but doesn't record reads."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-investigation-q6",
+    "objectiveIds": [
+      "sc-900.4.4.1"
+    ],
+    "type": "boolean",
+    "prompt": "Insider Risk Management pseudonymizes user names by default to protect privacy.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Pseudonymization is on by default."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Names are pseudonymized by default."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
         "accessed": "2026-12-09"
       }
     ]

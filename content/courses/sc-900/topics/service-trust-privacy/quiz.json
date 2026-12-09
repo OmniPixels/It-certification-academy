@@ -1,35 +1,261 @@
 [
   {
-    "id": "service-trust-privacy-check",
+    "id": "service-trust-privacy-q1",
     "objectiveIds": [
       "sc-900.4.1.1"
     ],
     "type": "single",
-    "prompt": "Where should a team look for Microsoft cloud provider audit reports and assurance material?",
+    "prompt": "Where can an organization download Microsoft's independent audit reports, such as SOC 2?",
     "choices": [
       {
         "id": "a",
-        "text": "The Service Trust Portal",
-        "rationale": "It makes supported provider assurance information available to eligible users."
+        "text": "Azure Advisor",
+        "rationale": "Advisor gives resource recommendations."
       },
       {
         "id": "b",
-        "text": "The Azure pricing calculator",
-        "rationale": "The calculator estimates prospective service spend."
+        "text": "The Service Trust Portal",
+        "rationale": "It publishes audit reports, certifications, and compliance documents."
       },
       {
         "id": "c",
-        "text": "A user’s Entra sign-in log",
-        "rationale": "Sign-in logs show authentication events, not provider audit reports."
+        "text": "Microsoft Sentinel",
+        "rationale": "Sentinel is a SIEM."
+      },
+      {
+        "id": "d",
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault stores secrets."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-trust-privacy-q2",
+    "objectiveIds": [
+      "sc-900.4.1.1"
+    ],
+    "type": "single",
+    "prompt": "A compliance officer wants to be notified when a new version of a saved audit report is published. Which feature should she use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Advanced hunting",
+        "rationale": "That queries security data."
+      },
+      {
+        "id": "b",
+        "text": "My Library in the Service Trust Portal",
+        "rationale": "My Library saves documents and sends update notifications."
+      },
+      {
+        "id": "c",
+        "text": "Conditional Access",
+        "rationale": "That controls sign-in access."
+      },
+      {
+        "id": "d",
+        "text": "Azure Policy",
+        "rationale": "That governs resource configuration."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-trust-privacy-q3",
+    "objectiveIds": [
+      "sc-900.4.1.2"
+    ],
+    "type": "single",
+    "prompt": "Which is one of Microsoft's privacy principles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Content-based ad targeting",
+        "rationale": "Microsoft commits to no content-based targeting."
+      },
+      {
+        "id": "b",
+        "text": "Transparency",
+        "rationale": "Being transparent about data collection and use is a principle."
+      },
+      {
+        "id": "c",
+        "text": "Unlimited data retention",
+        "rationale": "Not a privacy principle."
+      },
+      {
+        "id": "d",
+        "text": "Default public sharing",
+        "rationale": "Not a privacy principle."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-trust-privacy-q4",
+    "objectiveIds": [
+      "sc-900.4.1.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are Microsoft privacy principles? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Control",
+        "rationale": "Customers control their privacy."
+      },
+      {
+        "id": "b",
+        "text": "Security",
+        "rationale": "Data is protected with strong security and encryption."
+      },
+      {
+        "id": "c",
+        "text": "Strong legal protections",
+        "rationale": "Microsoft respects local privacy laws."
+      },
+      {
+        "id": "d",
+        "text": "Selling customer data to advertisers",
+        "rationale": "Contrary to Microsoft's principles."
+      },
+      {
+        "id": "e",
+        "text": "Collecting data without notice",
+        "rationale": "Contrary to transparency."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-trust-privacy-q5",
+    "objectiveIds": [
+      "sc-900.4.1.1"
+    ],
+    "type": "single",
+    "prompt": "A library downloads Microsoft's ISO 27001 certificate. What does this certificate demonstrate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The library itself is ISO 27001 certified",
+        "rationale": "The certificate covers Microsoft's controls."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft's controls were audited",
+        "rationale": "Customers still have their own responsibilities."
+      },
+      {
+        "id": "c",
+        "text": "All library data is automatically compliant",
+        "rationale": "Customers must configure their own tenant."
+      },
+      {
+        "id": "d",
+        "text": "No further security work is needed",
+        "rationale": "Shared responsibility still applies."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-trust-privacy-q6",
+    "objectiveIds": [
+      "sc-900.4.1.1"
+    ],
+    "type": "boolean",
+    "prompt": "Some Service Trust Portal documents require signing in with a Microsoft cloud services account.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Many reports require sign-in and acceptance of terms."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Sign-in is required for many documents."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Microsoft Defender XDR</title>
+  <desc id="d">Defender for Office 365, Endpoint, Identity and Cloud Apps feed a correlation engine, with Vulnerability Management and Threat Intelligence. Unified incidents, automatic attack disruption and advanced hunting appear in the Defender portal.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="12">
+      <rect x="20" y="20" width="200" height="90" rx="12" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/><text x="120" y="44" font-weight="bold">Defender for Office 365</text><text x="120" y="66">email, Teams, links</text><text x="120" y="86">Safe Attachments / Links</text>
+      <rect x="20" y="124" width="200" height="90" rx="12" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/><text x="120" y="148" font-weight="bold">Defender for Endpoint</text><text x="120" y="170">devices: antivirus, EDR</text><text x="120" y="190">attack surface reduction</text>
+      <rect x="500" y="20" width="200" height="90" rx="12" fill="#ffffff" stroke="#b8661a" stroke-width="2"/><text x="600" y="44" font-weight="bold">Defender for Identity</text><text x="600" y="66">on-premises AD signals</text><text x="600" y="86">lateral movement, pass-the-hash</text>
+      <rect x="500" y="124" width="200" height="90" rx="12" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/><text x="600" y="148" font-weight="bold">Defender for Cloud Apps</text><text x="600" y="170">CASB for SaaS apps</text><text x="600" y="190">shadow IT, session control</text>
+    </g>
+    <circle cx="360" cy="117" r="80" fill="#35215d"/>
+    <text x="360" y="108" font-size="15" font-weight="bold" fill="#ffffff">Defender XDR</text>
+    <text x="360" y="128" font-size="11" fill="#ffffff">correlate signals</text>
+    <text x="360" y="144" font-size="11" fill="#ffffff">into incidents</text>
+    <g stroke="#9879d2" stroke-width="3"><path d="M220 65 L290 90 M220 169 L290 140 M500 65 L430 90 M500 169 L430 140"/></g>
+    <g font-size="12">
+      <rect x="20" y="232" width="330" height="50" rx="10" fill="#dfd6fa"/><text x="185" y="252" font-weight="bold">Defender Vulnerability Management</text><text x="185" y="270" font-size="11">discover, assess, prioritize, remediate</text>
+      <rect x="370" y="232" width="330" height="50" rx="10" fill="#dfd6fa"/><text x="535" y="252" font-weight="bold">Defender Threat Intelligence</text><text x="535" y="270" font-size="11">actor profiles, indicators, infrastructure</text>
+    </g>
+    <path d="M360 197 V232" stroke="#9879d2" stroke-width="3"/>
+    <rect x="20" y="298" width="680" height="84" rx="14" fill="#ffffff" stroke="#35215d" stroke-width="2"/>
+    <text x="360" y="322" font-size="14" font-weight="bold">Microsoft Defender portal</text>
+    <g font-size="12"><text x="135" y="350">unified incidents</text><text x="290" y="350">automatic attack disruption</text><text x="460" y="350">advanced hunting (KQL)</text><text x="610" y="350">Secure Score</text>
+    <text x="360" y="372" font-size="11">integrated with Microsoft Sentinel</text></g>
+  </g>
+</svg>

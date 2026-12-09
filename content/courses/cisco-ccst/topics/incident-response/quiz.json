@@ -1,36 +1,256 @@
 [
   {
-    "id": "incident-response-check",
+    "id": "incident-response-q1",
     "objectiveIds": [
       "cisco-ccst.5.4"
     ],
     "type": "single",
-    "prompt": "What distinguishes eradication from containment?",
+    "prompt": "In which phase are playbooks written, contact lists prepared, and tabletop exercises run?",
     "choices": [
       {
+        "id": "a",
+        "text": "Preparation",
+        "rationale": "These activities happen before an incident so the response goes smoothly."
+      },
+      {
         "id": "b",
-        "text": "Eradication means writing the initial alert",
-        "rationale": "This does not meet the requirement in the scenario. Containment limits harm while eradication addresses the conditions that could let the incident continue."
+        "text": "Detection and analysis",
+        "rationale": "This phase confirms and scopes an incident that is already happening."
       },
       {
         "id": "c",
-        "text": "Eradication means returning to service without further checks",
-        "rationale": "This does not address the evidence in the scenario. Containment limits harm while eradication addresses the conditions that could let the incident continue."
+        "text": "Containment",
+        "rationale": "Containment limits damage during the incident."
       },
       {
-        "id": "a",
-        "text": "Eradication removes the cause or persistence after containment limits spread",
-        "rationale": "Containment limits harm while eradication addresses the conditions that could let the incident continue."
+        "id": "d",
+        "text": "Post-incident activity",
+        "rationale": "Lessons learned may update playbooks, but initial creation is preparation."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q2",
+    "objectiveIds": [
+      "cisco-ccst.5.4"
+    ],
+    "type": "single",
+    "prompt": "Malware is found on 12 servers. Why should eradication happen on all of them at once?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To reduce the number of change tickets",
+        "rationale": "Paperwork is not the reason."
+      },
+      {
+        "id": "b",
+        "text": "So infected hosts can't reinfect cleaned ones",
+        "rationale": "Staggered cleanup lets the attacker move back to cleaned systems."
+      },
+      {
+        "id": "c",
+        "text": "Because eradication tools can only work on batches of servers at once",
+        "rationale": "Tools work on individual systems too."
+      },
+      {
+        "id": "d",
+        "text": "So the incident can be closed the same day",
+        "rationale": "Speed of closure is less important than complete removal."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q3",
+    "objectiveIds": [
+      "cisco-ccst.5.4"
+    ],
+    "type": "single",
+    "prompt": "Which action is short-term containment for a compromised user account?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Writing the final incident report",
+        "rationale": "Reporting happens after the incident."
+      },
+      {
+        "id": "b",
+        "text": "Revoking sessions and disabling the account",
+        "rationale": "This immediately stops the attacker's access through that account."
+      },
+      {
+        "id": "c",
+        "text": "Running a blameless lessons-learned meeting",
+        "rationale": "That is post-incident activity."
+      },
+      {
+        "id": "d",
+        "text": "Buying a new SIEM product",
+        "rationale": "Tool purchases may follow lessons learned, not containment."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q4",
+    "objectiveIds": [
+      "cisco-ccst.5.4"
+    ],
+    "type": "multiple",
+    "prompt": "What should a lessons-learned review produce? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A root cause and final timeline",
+        "rationale": "Understanding the cause and sequence guides improvements."
+      },
+      {
+        "id": "b",
+        "text": "Tracked improvement actions with owners",
+        "rationale": "Actions must be followed through to prevent recurrence."
+      },
+      {
+        "id": "c",
+        "text": "A list of employees to discipline",
+        "rationale": "Reviews are blameless and focus on systems and processes."
+      },
+      {
+        "id": "d",
+        "text": "A decision to delete the incident logs",
+        "rationale": "Logs should be retained per policy and may be evidence."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q5",
+    "objectiveIds": [
+      "cisco-ccst.5.4"
+    ],
+    "type": "single",
+    "prompt": "What does recovery include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Deleting the incident record",
+        "rationale": "Records are retained for reporting and review."
+      },
+      {
+        "id": "b",
+        "text": "Restoring from clean sources and monitoring",
+        "rationale": "Systems return to service carefully, watched for signs of reinfection."
+      },
+      {
+        "id": "c",
+        "text": "Disabling all logging to speed up systems",
+        "rationale": "Monitoring is especially important after recovery."
+      },
+      {
+        "id": "d",
+        "text": "Notifying the media each time another system is recovered",
+        "rationale": "Public communication is handled separately and selectively."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-response-q6",
+    "objectiveIds": [
+      "cisco-ccst.5.4"
+    ],
+    "type": "boolean",
+    "prompt": "Lessons-learned reviews should be blameless and focus on improving processes and controls.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Blameless reviews encourage honest reporting and fix underlying causes."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Blame discourages honesty; the goal is improvement."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

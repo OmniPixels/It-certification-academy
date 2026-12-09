@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-governance-recall",
+    "id": "azure-governance-card1",
     "conceptId": "azure-governance",
-    "prompt": "How does Azure Policy differ from a resource lock?",
-    "answer": "Policy checks configuration against rules. A resource lock restricts certain control-plane actions such as deletion."
+    "prompt": "What does Azure Policy do?",
+    "answer": "Enforces and audits rules for resource configuration across scopes."
+  },
+  {
+    "id": "azure-governance-card2",
+    "conceptId": "azure-governance",
+    "prompt": "What is a policy initiative?",
+    "answer": "A group of related policy definitions assigned and managed together."
+  },
+  {
+    "id": "azure-governance-card3",
+    "conceptId": "azure-governance",
+    "prompt": "Delete lock versus ReadOnly lock?",
+    "answer": "Delete prevents deletion only; ReadOnly prevents changes and deletion."
+  },
+  {
+    "id": "azure-governance-card4",
+    "conceptId": "azure-governance",
+    "prompt": "How does Policy differ from RBAC?",
+    "answer": "RBAC controls who can act; Policy controls which configurations are allowed."
+  },
+  {
+    "id": "azure-governance-card5",
+    "conceptId": "azure-governance",
+    "prompt": "What does Microsoft Purview do?",
+    "answer": "Discovers, maps, classifies, and governs data across on-premises, multi-cloud, and SaaS."
   }
 ]

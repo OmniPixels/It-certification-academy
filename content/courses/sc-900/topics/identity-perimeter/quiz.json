@@ -1,35 +1,262 @@
 [
   {
-    "id": "identity-perimeter-check",
+    "id": "identity-perimeter-q1",
+    "objectiveIds": [
+      "sc-900.1.2.1"
+    ],
+    "type": "single",
+    "prompt": "Why is identity considered the primary security perimeter today?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Firewalls are no longer sold",
+        "rationale": "Firewalls still exist and are useful."
+      },
+      {
+        "id": "b",
+        "text": "Access now happens from anywhere",
+        "rationale": "Access happens from anywhere, so identity is the common control point."
+      },
+      {
+        "id": "c",
+        "text": "Identities never change",
+        "rationale": "Identities change across their lifecycle."
+      },
+      {
+        "id": "d",
+        "text": "Encryption is no longer needed",
+        "rationale": "Encryption is still essential."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-perimeter-q2",
+    "objectiveIds": [
+      "sc-900.1.2.4"
+    ],
+    "type": "single",
+    "prompt": "What does an identity provider do in modern authentication?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stores files for users",
+        "rationale": "That is a storage service."
+      },
+      {
+        "id": "b",
+        "text": "Authenticates users and issues tokens",
+        "rationale": "Apps trust the IdP's tokens instead of handling credentials."
+      },
+      {
+        "id": "c",
+        "text": "Routes network packets between the office and the internet",
+        "rationale": "That is a router."
+      },
+      {
+        "id": "d",
+        "text": "Encrypts hard drives",
+        "rationale": "That is disk encryption."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-perimeter-q3",
     "objectiveIds": [
       "sc-900.1.2.6"
     ],
     "type": "single",
-    "prompt": "In federated sign-in, what does the relying application do after receiving an assertion?",
+    "prompt": "Partner university researchers should use their own university accounts to access the library's app. Which concept enables this?",
     "choices": [
       {
-        "id": "c",
-        "text": "Store the partner's password for later checking",
-        "rationale": "Federation allows reliance on trusted proof without the application independently storing the user's password."
-      },
-      {
         "id": "a",
-        "text": "Validate the trusted assertion and apply its own access rules",
-        "rationale": "The assertion supports identity verification. Authorization depends on application policy."
+        "text": "Hashing",
+        "rationale": "Hashing is for integrity and password storage."
       },
       {
         "id": "b",
-        "text": "Accept any assertion with a familiar user name",
-        "rationale": "A familiar claim is insufficient without trusted proof and validation."
+        "text": "Data residency",
+        "rationale": "Residency concerns storage location."
+      },
+      {
+        "id": "c",
+        "text": "Federation",
+        "rationale": "Federation uses trust between identity providers."
+      },
+      {
+        "id": "d",
+        "text": "Defense in depth",
+        "rationale": "That is a layered security strategy."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-perimeter-q4",
+    "objectiveIds": [
+      "sc-900.1.2.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which are the four pillars of an identity infrastructure? Select all that apply.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Administration",
+        "rationale": "Managing identities over their lifecycle."
+      },
+      {
+        "id": "b",
+        "text": "Authentication",
+        "rationale": "Proving who an identity is."
+      },
+      {
+        "id": "c",
+        "text": "Authorization",
+        "rationale": "Deciding what the identity can do."
+      },
+      {
+        "id": "d",
+        "text": "Auditing",
+        "rationale": "Tracking who did what and when."
+      },
+      {
+        "id": "e",
+        "text": "Advertising",
+        "rationale": "Not an identity pillar."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-perimeter-q5",
+    "objectiveIds": [
+      "sc-900.1.2.5"
+    ],
+    "type": "single",
+    "prompt": "What is Active Directory Domain Services (AD DS)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A cloud SaaS email product",
+        "rationale": "AD DS is a directory service."
+      },
+      {
+        "id": "b",
+        "text": "An on-premises directory service",
+        "rationale": "AD DS stores domain objects and verifies credentials on Windows networks."
+      },
+      {
+        "id": "c",
+        "text": "A hardware firewall appliance for the network edge",
+        "rationale": "AD DS is not a firewall."
+      },
+      {
+        "id": "d",
+        "text": "A data loss prevention tool",
+        "rationale": "DLP is a Purview feature."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "identity-perimeter-q6",
+    "objectiveIds": [
+      "sc-900.1.2.6"
+    ],
+    "type": "boolean",
+    "prompt": "In federation, trust between two organizations' identity providers is always bidirectional.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Trust can be one-way."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "One organization can trust another's IdP without the reverse."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
         "accessed": "2026-12-09"
       }
     ]

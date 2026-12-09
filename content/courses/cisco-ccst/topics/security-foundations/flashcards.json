@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-foundations-recall",
+    "id": "security-foundations-card1",
     "conceptId": "security-foundations",
-    "prompt": "Which action most directly improves service availability after a tablet fails?",
-    "answer": "Keep a tested spare tablet. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+    "prompt": "What do confidentiality, integrity, and availability each protect against?",
+    "answer": "Confidentiality protects against unauthorized disclosure, integrity against improper change, and availability against loss of timely access."
+  },
+  {
+    "id": "security-foundations-card2",
+    "conceptId": "security-foundations",
+    "prompt": "Define a vulnerability.",
+    "answer": "A weakness that a threat could take advantage of, such as a missing patch, weak password, or overly broad permission."
+  },
+  {
+    "id": "security-foundations-card3",
+    "conceptId": "security-foundations",
+    "prompt": "How do organizations rank risks?",
+    "answer": "By estimating likelihood and impact, often scoring each and plotting them on a risk matrix."
+  },
+  {
+    "id": "security-foundations-card4",
+    "conceptId": "security-foundations",
+    "prompt": "What is residual risk?",
+    "answer": "The risk that remains after controls are applied; management decides whether it is acceptable."
+  },
+  {
+    "id": "security-foundations-card5",
+    "conceptId": "security-foundations",
+    "prompt": "What four ethical rules guide a technician's security work?",
+    "answer": "Act only with authorization, stay within scope, protect data you encounter, and report findings and mistakes honestly."
   }
 ]

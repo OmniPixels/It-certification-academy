@@ -1,26 +1,32 @@
 [
   {
-    "id": "service-models-check",
+    "id": "service-models-q1",
     "objectiveIds": [
+      "az-900.1.3.1",
       "az-900.1.3.4"
     ],
     "type": "single",
-    "prompt": "Which model best fits an existing application that requires customer control of its guest operating system?",
+    "prompt": "A library must move an old server application that needs a specific operating system configuration to Azure quickly, with minimal changes. Which service type fits?",
     "choices": [
       {
-        "id": "c",
-        "text": "Platform as a service in every case",
-        "rationale": "PaaS typically limits customer management of the underlying OS."
-      },
-      {
         "id": "a",
-        "text": "Infrastructure as a service",
-        "rationale": "An IaaS VM ordinarily gives the customer control of the guest OS."
+        "text": "IaaS",
+        "rationale": "Virtual machines allow lift-and-shift with full OS control."
       },
       {
         "id": "b",
-        "text": "Software as a service",
-        "rationale": "SaaS delivers the application and does not ordinarily expose the provider-managed guest OS."
+        "text": "PaaS",
+        "rationale": "PaaS manages the OS, so custom OS configuration is limited."
+      },
+      {
+        "id": "c",
+        "text": "SaaS",
+        "rationale": "SaaS supplies a finished application, not a place to host custom software."
+      },
+      {
+        "id": "d",
+        "text": "Serverless functions",
+        "rationale": "Functions run code, not full legacy server applications."
       }
     ],
     "correctIds": [
@@ -30,6 +36,222 @@
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-models-q2",
+    "objectiveIds": [
+      "az-900.1.3.2"
+    ],
+    "type": "single",
+    "prompt": "In PaaS, who manages the operating system?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The customer",
+        "rationale": "In PaaS, the customer manages applications and data, not the OS."
+      },
+      {
+        "id": "b",
+        "text": "The cloud provider",
+        "rationale": "PaaS providers manage OS, middleware, and runtime."
+      },
+      {
+        "id": "c",
+        "text": "The end users",
+        "rationale": "End users only use the application."
+      },
+      {
+        "id": "d",
+        "text": "The internet service provider",
+        "rationale": "ISPs do not manage cloud operating systems."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-models-q3",
+    "objectiveIds": [
+      "az-900.1.3.3"
+    ],
+    "type": "single",
+    "prompt": "Which is an example of SaaS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Virtual Machines",
+        "rationale": "That is IaaS."
+      },
+      {
+        "id": "b",
+        "text": "Azure App Service",
+        "rationale": "That is PaaS."
+      },
+      {
+        "id": "c",
+        "text": "Microsoft 365",
+        "rationale": "Microsoft 365 is a finished application delivered as a service."
+      },
+      {
+        "id": "d",
+        "text": "Azure Virtual Network",
+        "rationale": "That is an IaaS networking component."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-models-q4",
+    "objectiveIds": [
+      "az-900.1.3.3"
+    ],
+    "type": "multiple",
+    "prompt": "A library uses a SaaS email service. What remains the library's responsibility? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Managing which users have accounts",
+        "rationale": "Users and access remain customer responsibilities."
+      },
+      {
+        "id": "b",
+        "text": "The data stored in mailboxes",
+        "rationale": "Customer data is always the customer's responsibility."
+      },
+      {
+        "id": "c",
+        "text": "Patching the email servers' operating systems",
+        "rationale": "The SaaS provider patches the servers."
+      },
+      {
+        "id": "d",
+        "text": "Replacing failed disks in the data center",
+        "rationale": "Physical hardware is the provider's job."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-models-q5",
+    "objectiveIds": [
+      "az-900.1.3.2",
+      "az-900.1.3.4"
+    ],
+    "type": "single",
+    "prompt": "Developers want to deploy a custom web app with autoscaling, without managing servers or operating systems. Which type fits best?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "IaaS",
+        "rationale": "IaaS would require managing the OS and VMs."
+      },
+      {
+        "id": "b",
+        "text": "PaaS",
+        "rationale": "PaaS lets developers focus on code while the platform handles infrastructure."
+      },
+      {
+        "id": "c",
+        "text": "SaaS",
+        "rationale": "SaaS provides finished apps, not a platform for custom code."
+      },
+      {
+        "id": "d",
+        "text": "On-premises hosting",
+        "rationale": "That requires managing all the infrastructure."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "service-models-q6",
+    "objectiveIds": [
+      "az-900.1.3.1"
+    ],
+    "type": "boolean",
+    "prompt": "IaaS gives the customer more control over the environment than SaaS.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "IaaS leaves the OS and software stack under customer control."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "IaaS is the most flexible, customer-controlled model."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
         "accessed": "2026-12-09"
       }
     ]

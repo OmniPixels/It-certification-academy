@@ -6,8 +6,8 @@
     "sc-900.2.3.1",
     "sc-900.2.3.2"
   ],
-  "minutes": 9,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -16,6 +16,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview",
       "accessed": "2026-12-09"
     }
   ]

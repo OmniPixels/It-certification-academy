@@ -1,8 +1,32 @@
 [
   {
-    "id": "continuity-recovery-recall",
+    "id": "continuity-recovery-card1",
     "conceptId": "continuity-recovery",
-    "prompt": "Which measurement describes how far back in time restored data may be?",
-    "answer": "Recovery point objective. The recovery point objective limits acceptable data loss measured in time."
+    "prompt": "What is the difference between RTO and RPO?",
+    "answer": "RTO is how quickly a system must be restored; RPO is how much data, measured in time, can be lost."
+  },
+  {
+    "id": "continuity-recovery-card2",
+    "conceptId": "continuity-recovery",
+    "prompt": "What is the 3-2-1 backup rule?",
+    "answer": "Three copies, on two media types, with one copy off-site; add one offline or immutable copy for ransomware."
+  },
+  {
+    "id": "continuity-recovery-card3",
+    "conceptId": "continuity-recovery",
+    "prompt": "How do incremental and differential backups differ?",
+    "answer": "Incremental copies changes since the last backup of any kind; differential copies changes since the last full backup."
+  },
+  {
+    "id": "continuity-recovery-card4",
+    "conceptId": "continuity-recovery",
+    "prompt": "Rank hot, warm, and cold sites by recovery speed.",
+    "answer": "Hot (fastest), warm, then cold (slowest)."
+  },
+  {
+    "id": "continuity-recovery-card5",
+    "conceptId": "continuity-recovery",
+    "prompt": "Why is RAID not a backup?",
+    "answer": "Deletion, corruption, or ransomware affect every disk in the array at once."
   }
 ]

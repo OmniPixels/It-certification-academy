@@ -1,8 +1,32 @@
 [
   {
-    "id": "service-models-recall",
+    "id": "service-models-card1",
     "conceptId": "service-models",
-    "prompt": "What does the customer usually manage with PaaS?",
-    "answer": "The application, its data, its access, and the customer-configurable service settings."
+    "prompt": "What does the customer manage in IaaS?",
+    "answer": "The operating system, applications, data, and configuration; the provider manages hardware and virtualization."
+  },
+  {
+    "id": "service-models-card2",
+    "conceptId": "service-models",
+    "prompt": "What does the customer manage in PaaS?",
+    "answer": "Applications and data; the provider manages OS, middleware, and runtime."
+  },
+  {
+    "id": "service-models-card3",
+    "conceptId": "service-models",
+    "prompt": "What does the customer manage in SaaS?",
+    "answer": "Data, users, devices, and settings."
+  },
+  {
+    "id": "service-models-card4",
+    "conceptId": "service-models",
+    "prompt": "Give an Azure example of IaaS, PaaS, and SaaS.",
+    "answer": "Virtual Machines (IaaS), App Service (PaaS), Microsoft 365 (SaaS)."
+  },
+  {
+    "id": "service-models-card5",
+    "conceptId": "service-models",
+    "prompt": "Which model suits lift-and-shift migration?",
+    "answer": "IaaS."
   }
 ]

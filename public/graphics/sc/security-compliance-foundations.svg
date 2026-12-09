@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Security foundations: shared responsibility, defense in depth, Zero Trust</title>
+  <desc id="d">Customers always own data, devices and identities. Defense-in-depth layers surround data. Zero Trust principles rest on six pillars. Encryption is reversible with keys; hashing is one-way.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="20" width="200" height="270" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+    <text x="120" y="46" font-size="14" font-weight="bold">Always the customer</text>
+    <g font-size="11"><text x="52" y="72">On-prem</text><text x="95" y="72">IaaS</text><text x="138" y="72">PaaS</text><text x="181" y="72">SaaS</text></g>
+    <rect x="35" y="82" width="170" height="40" rx="6" fill="#fbe7cf"/><text x="120" y="107" font-size="12">Information and data</text>
+    <rect x="35" y="128" width="170" height="40" rx="6" fill="#fbe7cf"/><text x="120" y="153" font-size="12">Devices</text>
+    <rect x="35" y="174" width="170" height="40" rx="6" fill="#fbe7cf"/><text x="120" y="199" font-size="12">Accounts, identities</text>
+    <text x="120" y="240" font-size="11">other layers shift to the</text>
+    <text x="120" y="256" font-size="11">provider from IaaS to SaaS</text>
+    <circle cx="350" cy="155" r="128" fill="#dfd6fa"/>
+    <circle cx="350" cy="155" r="108" fill="#e9e2fb"/>
+    <circle cx="350" cy="155" r="88" fill="#dbe6f6"/>
+    <circle cx="350" cy="155" r="68" fill="#e4ecf8"/>
+    <circle cx="350" cy="155" r="48" fill="#d8efe3"/>
+    <circle cx="350" cy="155" r="28" fill="#35215d"/>
+    <g font-size="10"><text x="350" y="40">Physical</text><text x="350" y="60">Identity and access</text><text x="350" y="80">Perimeter</text><text x="350" y="100">Network</text><text x="350" y="120">Compute, application</text><text x="350" y="159" fill="#ffffff" font-weight="bold">Data</text></g>
+    <rect x="490" y="20" width="210" height="270" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="595" y="46" font-size="14" font-weight="bold">Zero Trust</text>
+    <g font-size="12"><text x="595" y="72">verify explicitly</text><text x="595" y="92">least privilege</text><text x="595" y="112">assume breach</text></g>
+    <g font-size="11">
+      <rect x="505" y="130" width="90" height="40" rx="6" fill="#d8efe3"/><text x="550" y="155">Identities</text>
+      <rect x="600" y="130" width="90" height="40" rx="6" fill="#d8efe3"/><text x="645" y="155">Devices</text>
+      <rect x="505" y="176" width="90" height="40" rx="6" fill="#d8efe3"/><text x="550" y="201">Applications</text>
+      <rect x="600" y="176" width="90" height="40" rx="6" fill="#d8efe3"/><text x="645" y="201">Data</text>
+      <rect x="505" y="222" width="90" height="40" rx="6" fill="#d8efe3"/><text x="550" y="247">Infrastructure</text>
+      <rect x="600" y="222" width="90" height="40" rx="6" fill="#d8efe3"/><text x="645" y="247">Networks</text>
+    </g>
+    <text x="595" y="280" font-size="11">six pillars</text>
+    <rect x="20" y="306" width="330" height="76" rx="14" fill="#dbe6f6"/>
+    <text x="185" y="332" font-size="14" font-weight="bold">Encryption</text>
+    <text x="185" y="352" font-size="12">reversible with the right key</text>
+    <text x="185" y="370" font-size="11">symmetric · asymmetric · at rest, in transit, in use</text>
+    <rect x="370" y="306" width="330" height="76" rx="14" fill="#fbe7cf"/>
+    <text x="535" y="332" font-size="14" font-weight="bold">Hashing</text>
+    <text x="535" y="352" font-size="12">one-way, fixed-length digest</text>
+    <text x="535" y="370" font-size="11">integrity checks · salted password storage</text>
+  </g>
+</svg>

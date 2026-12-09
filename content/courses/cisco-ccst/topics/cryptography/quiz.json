@@ -1,36 +1,256 @@
 [
   {
-    "id": "cryptography-check",
+    "id": "cryptography-q1",
     "objectiveIds": [
       "cisco-ccst.1.4"
     ],
     "type": "single",
-    "prompt": "Which evidence best verifies both the release bytes and their publisher?",
+    "prompt": "Why does TLS use asymmetric cryptography during the handshake and symmetric encryption for the session?",
     "choices": [
       {
         "id": "a",
-        "text": "A valid signature checked against a trusted publisher key",
-        "rationale": "A trusted signature binds verification of the data to a signer."
+        "text": "Symmetric encryption cannot protect web traffic",
+        "rationale": "Symmetric encryption protects the bulk of every TLS session."
       },
       {
         "id": "b",
-        "text": "A matching filename",
-        "rationale": "This does not meet the requirement in the scenario. A trusted signature binds verification of the data to a signer."
+        "text": "Asymmetric handles key exchange; symmetric is faster for bulk data",
+        "rationale": "The handshake authenticates the server and agrees on a session key, then fast symmetric encryption protects the data."
       },
       {
         "id": "c",
-        "text": "An unsigned checksum stored beside the download",
-        "rationale": "This does not address the evidence in the scenario. A trusted signature binds verification of the data to a signer."
+        "text": "Asymmetric encryption is faster than symmetric for large amounts of data",
+        "rationale": "Asymmetric operations are much slower, which is why they are limited to the handshake."
+      },
+      {
+        "id": "d",
+        "text": "Browsers do not support asymmetric keys after the handshake",
+        "rationale": "The design choice is about speed and key exchange, not browser support."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cryptography-q2",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "single",
+    "prompt": "A publisher lists a SHA-256 value for an installer. What does comparing it with your download prove?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The installer has been scanned and is free of any malware",
+        "rationale": "A matching hash shows the file is unchanged, not that the original was safe."
+      },
+      {
+        "id": "b",
+        "text": "The file you have matches the file the publisher hashed",
+        "rationale": "Identical hashes show the bytes have not changed, assuming the listed value came from a trustworthy page."
+      },
+      {
+        "id": "c",
+        "text": "The file was encrypted during download",
+        "rationale": "Hashing does not encrypt anything."
+      },
+      {
+        "id": "d",
+        "text": "The publisher's private key is valid",
+        "rationale": "Verifying a key requires a digital signature, not a bare hash."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cryptography-q3",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "single",
+    "prompt": "Which statement correctly describes a digital signature?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The signer encrypts the whole document with the recipient's public key",
+        "rationale": "That provides confidentiality for the recipient, not a signature."
+      },
+      {
+        "id": "b",
+        "text": "The signer hashes the document with a shared symmetric key",
+        "rationale": "A shared key would let both parties create the same value, which removes non-repudiation."
+      },
+      {
+        "id": "c",
+        "text": "The signer encrypts a hash of the document with their own private key",
+        "rationale": "Anyone with the signer's public key can verify it, proving integrity and authenticity."
+      },
+      {
+        "id": "d",
+        "text": "The signer adds a salt so the document cannot be read",
+        "rationale": "Salts are used in password hashing and do not create signatures."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cryptography-q4",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which algorithms should not be used for new security purposes? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "MD5",
+        "rationale": "Practical collisions exist for MD5, so it is unsafe for integrity or signatures."
+      },
+      {
+        "id": "b",
+        "text": "AES-256",
+        "rationale": "AES with 256-bit keys is a current, strong symmetric algorithm."
+      },
+      {
+        "id": "c",
+        "text": "SHA-1",
+        "rationale": "SHA-1 collisions have been demonstrated, so it is deprecated for security use."
+      },
+      {
+        "id": "d",
+        "text": "SHA-256",
+        "rationale": "SHA-256 is part of the SHA-2 family and is still considered secure."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cryptography-q5",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "single",
+    "prompt": "Users see a browser warning for the HR portal. The certificate expired yesterday and is otherwise correct. What is the best response?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tell users to click through the warning",
+        "rationale": "Training users to ignore warnings makes real attacks easier to miss."
+      },
+      {
+        "id": "b",
+        "text": "Treat it as an on-path attack and shut down the portal",
+        "rationale": "An expired but otherwise correct certificate points to a renewal problem, not interception."
+      },
+      {
+        "id": "c",
+        "text": "Renew the certificate and set up automatic renewal or reminders",
+        "rationale": "This addresses the cause and prevents the same lapse next time."
+      },
+      {
+        "id": "d",
+        "text": "Replace HTTPS with HTTP until a new certificate arrives",
+        "rationale": "Removing encryption would expose HR data in transit."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cryptography-q6",
+    "objectiveIds": [
+      "cisco-ccst.1.4"
+    ],
+    "type": "boolean",
+    "prompt": "Salting means adding a random value to each password before hashing so identical passwords produce different hashes.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Salts make identical passwords hash differently and defeat precomputed tables."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is exactly what a salt does in password storage."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+        "accessed": "2026-12-09"
       }
     ]
   }

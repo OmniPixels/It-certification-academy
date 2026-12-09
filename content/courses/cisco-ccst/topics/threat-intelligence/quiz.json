@@ -1,36 +1,256 @@
 [
   {
-    "id": "threat-intelligence-check",
+    "id": "threat-intelligence-q1",
     "objectiveIds": [
       "cisco-ccst.4.2"
     ],
     "type": "single",
-    "prompt": "A feed lists a CVE as actively exploited. What should happen before marking a specific endpoint affected?",
+    "prompt": "Which is an example of tactical threat intelligence?",
     "choices": [
       {
+        "id": "a",
+        "text": "A yearly report on ransomware trends for the board",
+        "rationale": "Trend reports for executives are strategic intelligence."
+      },
+      {
         "id": "b",
-        "text": "Assume every endpoint is affected",
-        "rationale": "This does not meet the requirement in the scenario. Threat intelligence supplies context. Local evidence establishes applicability."
+        "text": "A list of malicious file hashes and domains",
+        "rationale": "Specific indicators used for blocking and detection are tactical."
       },
       {
         "id": "c",
-        "text": "Ignore the report unless a user complains",
-        "rationale": "This does not address the evidence in the scenario. Threat intelligence supplies context. Local evidence establishes applicability."
+        "text": "A summary of how a group typically gains access",
+        "rationale": "Descriptions of attacker methods for planning are operational."
       },
       {
-        "id": "a",
-        "text": "Confirm its installed version and configuration against authoritative affected-product details",
-        "rationale": "Threat intelligence supplies context. Local evidence establishes applicability."
+        "id": "d",
+        "text": "A budget request for new security staff",
+        "rationale": "A budget request is a decision, not intelligence."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-intelligence-q2",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "single",
+    "prompt": "Why is detecting attacker techniques more durable than blocking IP addresses?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "IP addresses cannot be blocked by firewalls",
+        "rationale": "Firewalls block IP addresses routinely."
+      },
+      {
+        "id": "b",
+        "text": "Techniques are listed in the CVE database",
+        "rationale": "CVE lists vulnerabilities, not attacker techniques."
+      },
+      {
+        "id": "c",
+        "text": "Attackers change IPs easily, but not methods",
+        "rationale": "Behavior is costlier for attackers to change than infrastructure."
+      },
+      {
+        "id": "d",
+        "text": "Blocking IP addresses violates the rules of the Traffic Light Protocol",
+        "rationale": "TLP governs sharing, not blocking."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-intelligence-q3",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "single",
+    "prompt": "A TLP:AMBER advisory arrives from a sector ISAC. Where may the technician share it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the company's public blog",
+        "rationale": "Public posting is allowed only for TLP:CLEAR."
+      },
+      {
+        "id": "b",
+        "text": "Within the organization on a need-to-know basis",
+        "rationale": "AMBER allows sharing within the recipient organization and its clients as needed."
+      },
+      {
+        "id": "c",
+        "text": "Only with the named individual who originally sent it to you",
+        "rationale": "That restriction describes TLP:RED."
+      },
+      {
+        "id": "d",
+        "text": "Anywhere, because ISAC data is public",
+        "rationale": "ISAC information carries the label chosen by the source."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-intelligence-q4",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which steps are reasonable after receiving relevant indicators of compromise? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Search past firewall and DNS logs for the indicators",
+        "rationale": "Hunting reveals whether the threat was already present."
+      },
+      {
+        "id": "b",
+        "text": "Add the indicators to firewall or EDR blocklists after checking them",
+        "rationale": "Blocking stops future connections, once the indicators are confirmed reasonable."
+      },
+      {
+        "id": "c",
+        "text": "Block the entire cloud provider's address range used by one indicator",
+        "rationale": "Overly broad blocks can cut off legitimate services."
+      },
+      {
+        "id": "d",
+        "text": "Post the indicators and victim names on social media",
+        "rationale": "Sharing must follow TLP and protect sensitive details."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-intelligence-q5",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "single",
+    "prompt": "What is MITRE ATT&CK?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A vulnerability scoring system",
+        "rationale": "Vulnerability scoring is CVSS."
+      },
+      {
+        "id": "b",
+        "text": "A knowledge base of attacker techniques",
+        "rationale": "ATT&CK catalogs observed adversary behavior for detection and planning."
+      },
+      {
+        "id": "c",
+        "text": "A government law that sets data breach notification deadlines",
+        "rationale": "ATT&CK is a framework, not a law."
+      },
+      {
+        "id": "d",
+        "text": "A commercial antivirus product",
+        "rationale": "ATT&CK is a free framework, not a product."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-intelligence-q6",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "boolean",
+    "prompt": "Intelligence is most useful when it is relevant, timely, accurate, and actionable.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "These qualities turn raw data into intelligence that supports decisions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Relevance, timeliness, accuracy, and actionability define useful intelligence."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/150/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

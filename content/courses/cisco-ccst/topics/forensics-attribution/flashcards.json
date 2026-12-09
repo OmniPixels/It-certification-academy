@@ -1,8 +1,32 @@
 [
   {
-    "id": "forensics-attribution-recall",
+    "id": "forensics-attribution-card1",
     "conceptId": "forensics-attribution",
-    "prompt": "What best demonstrates who handled an evidence drive after collection?",
-    "answer": "A chain-of-custody record documenting each handoff. Chain of custody documents control and transfer of the evidence."
+    "prompt": "What is the order of volatility?",
+    "answer": "Collecting evidence from most to least volatile: CPU and cache, RAM, network state, temp files, disk, remote logs, backups."
+  },
+  {
+    "id": "forensics-attribution-card2",
+    "conceptId": "forensics-attribution",
+    "prompt": "What is chain of custody?",
+    "answer": "A documented record of everyone who handled evidence, with dates, times, and purposes, proving it was not tampered with."
+  },
+  {
+    "id": "forensics-attribution-card3",
+    "conceptId": "forensics-attribution",
+    "prompt": "Why use a write blocker?",
+    "answer": "It lets you read a seized drive without the operating system modifying it."
+  },
+  {
+    "id": "forensics-attribution-card4",
+    "conceptId": "forensics-attribution",
+    "prompt": "Why is attribution difficult?",
+    "answer": "Attackers use relays, VPNs, shared tools, and false flags, so evidence often points to intermediaries."
+  },
+  {
+    "id": "forensics-attribution-card5",
+    "conceptId": "forensics-attribution",
+    "prompt": "What is a forensic image?",
+    "answer": "A bit-for-bit copy of a drive or memory, verified with a hash, used for analysis instead of the original."
   }
 ]

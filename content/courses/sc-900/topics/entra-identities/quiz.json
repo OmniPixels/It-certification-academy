@@ -1,26 +1,75 @@
 [
   {
-    "id": "entra-identities-check",
+    "id": "entra-identities-q1",
     "objectiveIds": [
       "sc-900.2.1.2"
     ],
     "type": "single",
-    "prompt": "An Azure-hosted job needs to read a specific storage container without a password in its code. Which identity fits when supported?",
+    "prompt": "What is a managed identity?",
     "choices": [
       {
+        "id": "a",
+        "text": "A guest user from a partner organization",
+        "rationale": "That is a B2B guest."
+      },
+      {
         "id": "b",
-        "text": "A shared librarian account",
-        "rationale": "Sharing a user identity increases privilege and weakens auditing."
+        "text": "A service principal whose credentials Azure manages",
+        "rationale": "Managed identities remove the need to handle secrets."
       },
       {
         "id": "c",
-        "text": "An unauthenticated public endpoint",
-        "rationale": "Public access removes the intended identity check."
+        "text": "A personal device registered with Entra ID",
+        "rationale": "That is a device identity."
       },
       {
+        "id": "d",
+        "text": "An on-premises domain controller",
+        "rationale": "That is part of AD DS."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-identities-q2",
+    "objectiveIds": [
+      "sc-900.2.1.3"
+    ],
+    "type": "single",
+    "prompt": "An organization wants users authenticated in the cloud even if on-premises servers are down, using the same password as on premises. Which method fits?",
+    "choices": [
+      {
         "id": "a",
-        "text": "A managed identity with appropriate access",
-        "rationale": "It can obtain tokens and can be assigned scoped permissions without an application-stored password."
+        "text": "Password hash synchronization",
+        "rationale": "Entra ID authenticates using the synchronized hash."
+      },
+      {
+        "id": "b",
+        "text": "Pass-through authentication",
+        "rationale": "PTA requires on-premises agents to validate passwords."
+      },
+      {
+        "id": "c",
+        "text": "Federation with AD FS",
+        "rationale": "Federation depends on the on-premises federation servers."
+      },
+      {
+        "id": "d",
+        "text": "Creating separate cloud-only passwords",
+        "rationale": "That would not provide the same password."
       }
     ],
     "correctIds": [
@@ -30,6 +79,177 @@
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-identities-q3",
+    "objectiveIds": [
+      "sc-900.2.1.2"
+    ],
+    "type": "single",
+    "prompt": "A personal phone is registered so its owner can access company email. What type of device identity is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Microsoft Entra joined",
+        "rationale": "Joined devices are organization-owned."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft Entra registered",
+        "rationale": "Registration suits personal (BYOD) devices."
+      },
+      {
+        "id": "c",
+        "text": "Hybrid Microsoft Entra joined",
+        "rationale": "Hybrid join requires on-premises domain join."
+      },
+      {
+        "id": "d",
+        "text": "Managed identity",
+        "rationale": "That is a workload identity."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-identities-q4",
+    "objectiveIds": [
+      "sc-900.2.1.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are workload identities? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A service principal for a registered application",
+        "rationale": "Service principals represent apps."
+      },
+      {
+        "id": "b",
+        "text": "A managed identity assigned to a web app",
+        "rationale": "Managed identities are workload identities."
+      },
+      {
+        "id": "c",
+        "text": "A guest user from a supplier",
+        "rationale": "Guests are human identities."
+      },
+      {
+        "id": "d",
+        "text": "A security group of librarians",
+        "rationale": "Groups collect identities but are not workload identities."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-identities-q5",
+    "objectiveIds": [
+      "sc-900.2.1.1"
+    ],
+    "type": "single",
+    "prompt": "What is a Microsoft Entra tenant?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A physical server rack",
+        "rationale": "Tenants are logical."
+      },
+      {
+        "id": "b",
+        "text": "A dedicated instance of Entra ID for one organization",
+        "rationale": "Each organization's directory is isolated in its tenant."
+      },
+      {
+        "id": "c",
+        "text": "A firewall rule set",
+        "rationale": "Not related."
+      },
+      {
+        "id": "d",
+        "text": "An Azure region",
+        "rationale": "Regions are geographic."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-identities-q6",
+    "objectiveIds": [
+      "sc-900.2.1.3"
+    ],
+    "type": "boolean",
+    "prompt": "Microsoft Entra Connect synchronizes users from on-premises Active Directory to Entra ID.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Connect Sync (or Cloud Sync) provides hybrid identity synchronization."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Synchronization is exactly what Entra Connect does."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whatis",
         "accessed": "2026-12-09"
       }
     ]

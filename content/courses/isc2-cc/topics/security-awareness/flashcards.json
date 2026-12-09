@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-awareness-recall",
+    "id": "security-awareness-card1",
     "conceptId": "security-awareness",
-    "prompt": "What makes reporting culture effective?",
-    "answer": "Clear reporting routes, leadership support, timely feedback, and safe follow-through when people raise concerns."
+    "prompt": "What is the difference between awareness, training, and education?",
+    "answer": "Awareness helps everyone recognize issues; training builds role-specific skills; education builds deep expertise."
+  },
+  {
+    "id": "security-awareness-card2",
+    "conceptId": "security-awareness",
+    "prompt": "What is pretexting?",
+    "answer": "Inventing a believable story to persuade someone to give access or information."
+  },
+  {
+    "id": "security-awareness-card3",
+    "conceptId": "security-awareness",
+    "prompt": "How should a sensitive request be verified?",
+    "answer": "Through a known, independent channel such as the directory phone number, not contact details in the message."
+  },
+  {
+    "id": "security-awareness-card4",
+    "conceptId": "security-awareness",
+    "prompt": "Why is an unexpected MFA prompt important?",
+    "answer": "It may mean someone has your password and is trying to sign in; deny and report it."
+  },
+  {
+    "id": "security-awareness-card5",
+    "conceptId": "security-awareness",
+    "prompt": "Name a good behavioral metric for awareness.",
+    "answer": "Phishing reporting rate or time to report, rather than training completion."
   }
 ]

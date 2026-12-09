@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">RPO, RTO and MTD on a timeline, with 3-2-1 backups</title>
+  <desc id="d">The last good backup comes before the disaster; that gap is the RPO. Service is restored after the disaster; that gap is the RTO, which must be shorter than the MTD. A 3-2-1 box shows three copies, two media, one off-site and one offline or immutable.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <path d="M40 120 H680" stroke="#35215d" stroke-width="4"/>
+    <circle cx="150" cy="120" r="12" fill="#2e7d5b"/>
+    <text x="150" y="90" font-size="14" font-weight="bold">Last good backup</text>
+    <path d="M320 92 L332 120 L308 120 Z" fill="#b23b3b"/>
+    <circle cx="320" cy="120" r="12" fill="#b23b3b"/>
+    <text x="320" y="78" font-size="14" font-weight="bold" fill="#b23b3b">Disaster</text>
+    <circle cx="520" cy="120" r="12" fill="#2f5d9e"/>
+    <text x="520" y="90" font-size="14" font-weight="bold">Service restored</text>
+    <path d="M150 150 H320" stroke="#b8661a" stroke-width="3"/><path d="M150 142 V158 M320 142 V158" stroke="#b8661a" stroke-width="3"/>
+    <text x="235" y="176" font-size="15" font-weight="bold" fill="#b8661a">RPO</text>
+    <text x="235" y="194" font-size="12">data you can lose</text>
+    <path d="M320 150 H520" stroke="#2f5d9e" stroke-width="3"/><path d="M320 142 V158 M520 142 V158" stroke="#2f5d9e" stroke-width="3"/>
+    <text x="420" y="176" font-size="15" font-weight="bold" fill="#2f5d9e">RTO</text>
+    <text x="420" y="194" font-size="12">time to restore</text>
+    <path d="M320 215 H640" stroke="#35215d" stroke-width="2" stroke-dasharray="7 5"/><path d="M320 207 V223 M640 207 V223" stroke="#35215d" stroke-width="2"/>
+    <text x="480" y="240" font-size="14" font-weight="bold">MTD: maximum tolerable downtime (RTO must be shorter)</text>
+    <rect x="60" y="270" width="600" height="110" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="296" font-size="15" font-weight="bold">Backup rule 3-2-1, plus one offline or immutable copy</text>
+    <g font-size="14">
+      <rect x="80" y="310" width="130" height="54" rx="10" fill="#dbe6f6"/><text x="145" y="333" font-weight="bold">3 copies</text><text x="145" y="352" font-size="12">of the data</text>
+      <rect x="225" y="310" width="130" height="54" rx="10" fill="#d8efe3"/><text x="290" y="333" font-weight="bold">2 media</text><text x="290" y="352" font-size="12">disk, cloud, tape</text>
+      <rect x="370" y="310" width="130" height="54" rx="10" fill="#fbe7cf"/><text x="435" y="333" font-weight="bold">1 off-site</text><text x="435" y="352" font-size="12">different location</text>
+      <rect x="515" y="310" width="130" height="54" rx="10" fill="#f9d9d9"/><text x="580" y="333" font-weight="bold">1 offline</text><text x="580" y="352" font-size="12">or immutable</text>
+    </g>
+  </g>
+</svg>

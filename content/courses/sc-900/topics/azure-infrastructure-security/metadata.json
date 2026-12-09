@@ -11,8 +11,8 @@
     "sc-900.3.1.6",
     "sc-900.3.1.7"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 9,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -20,7 +20,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+      "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/overview",
       "accessed": "2026-12-09"
     }
   ]

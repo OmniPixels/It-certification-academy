@@ -1,8 +1,32 @@
 [
   {
-    "id": "governance-documents-recall",
+    "id": "governance-documents-card1",
     "conceptId": "governance-documents",
-    "prompt": "How do policies and standards differ?",
-    "answer": "Policy sets direction. A standard translates that direction into specific, measurable requirements."
+    "prompt": "What does a policy do?",
+    "answer": "States high-level, mandatory management direction and intent."
+  },
+  {
+    "id": "governance-documents-card2",
+    "conceptId": "governance-documents",
+    "prompt": "How do standards differ from procedures?",
+    "answer": "Standards set specific mandatory requirements; procedures give the steps to meet them."
+  },
+  {
+    "id": "governance-documents-card3",
+    "conceptId": "governance-documents",
+    "prompt": "Which governance document is optional?",
+    "answer": "Guidelines."
+  },
+  {
+    "id": "governance-documents-card4",
+    "conceptId": "governance-documents",
+    "prompt": "What is a regulation?",
+    "answer": "A rule issued by a government agency under the authority of a law."
+  },
+  {
+    "id": "governance-documents-card5",
+    "conceptId": "governance-documents",
+    "prompt": "What should a policy exception record include?",
+    "answer": "The reason, compensating controls, approver, and expiry date."
   }
 ]

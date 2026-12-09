@@ -1,35 +1,262 @@
 [
   {
-    "id": "azure-management-check",
+    "id": "azure-management-q1",
     "objectiveIds": [
-      "az-900.3.3.4"
+      "az-900.3.3.2"
     ],
     "type": "single",
-    "prompt": "What is the best fit for repeatedly creating the same Azure resource configuration from source-controlled files?",
+    "prompt": "What is Azure Cloud Shell?",
     "choices": [
       {
-        "id": "c",
-        "text": "Azure Service Health",
-        "rationale": "Service Health communicates provider incidents and maintenance."
-      },
-      {
         "id": "a",
-        "text": "An ARM template or Bicep deployment",
-        "rationale": "Declarative IaC describes the desired state for repeatable deployment through ARM."
+        "text": "A desktop application that must be installed on every PC",
+        "rationale": "Cloud Shell runs in the browser."
       },
       {
         "id": "b",
-        "text": "A screenshot of the portal",
-        "rationale": "A screenshot can document selections but does not enact them."
+        "text": "A browser-based Bash or PowerShell shell",
+        "rationale": "It is authenticated and has tools preinstalled."
+      },
+      {
+        "id": "c",
+        "text": "A backup service for shells",
+        "rationale": "It is not a backup service."
+      },
+      {
+        "id": "d",
+        "text": "A type of virtual network",
+        "rationale": "It is a management tool."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-management-q2",
+    "objectiveIds": [
+      "az-900.3.3.3"
+    ],
+    "type": "single",
+    "prompt": "The library wants to apply Azure Policy and Defender for Cloud to file servers that remain in its branches. What should it use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Data Box",
+        "rationale": "Data Box transfers data offline."
+      },
+      {
+        "id": "b",
+        "text": "Azure Arc",
+        "rationale": "Arc extends Azure management to resources outside Azure."
+      },
+      {
+        "id": "c",
+        "text": "ExpressRoute",
+        "rationale": "ExpressRoute provides private connectivity, not management."
+      },
+      {
+        "id": "d",
+        "text": "A resource lock",
+        "rationale": "Locks prevent deletion or change."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-management-q3",
+    "objectiveIds": [
+      "az-900.3.3.5"
+    ],
+    "type": "single",
+    "prompt": "What does it mean that ARM templates are idempotent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can only be deployed once",
+        "rationale": "They can be deployed many times."
+      },
+      {
+        "id": "b",
+        "text": "Repeated deployments give the same result",
+        "rationale": "Idempotent deployments don't create duplicates."
+      },
+      {
+        "id": "c",
+        "text": "They run only on Linux",
+        "rationale": "Templates are platform-independent."
+      },
+      {
+        "id": "d",
+        "text": "They must list every single deployment step in exact order",
+        "rationale": "That describes imperative scripts."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-management-q4",
+    "objectiveIds": [
+      "az-900.3.3.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which are benefits of infrastructure as code? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Repeatable environments",
+        "rationale": "The same code deploys identical environments."
+      },
+      {
+        "id": "b",
+        "text": "Version control and review of changes",
+        "rationale": "Templates can live in source control."
+      },
+      {
+        "id": "c",
+        "text": "Fewer manual configuration mistakes",
+        "rationale": "Automation reduces human error and drift."
+      },
+      {
+        "id": "d",
+        "text": "No need for any permissions",
+        "rationale": "Deployments still require authorization."
+      },
+      {
+        "id": "e",
+        "text": "Free Azure resources",
+        "rationale": "IaC does not change pricing."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-management-q5",
+    "objectiveIds": [
+      "az-900.3.3.1",
+      "az-900.3.3.5"
+    ],
+    "type": "single",
+    "prompt": "A change is made in the Azure portal, and the same change is made by an Azure CLI script. Which service processes both?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure DNS",
+        "rationale": "DNS resolves names."
+      },
+      {
+        "id": "b",
+        "text": "Azure Resource Manager",
+        "rationale": "All management requests go through ARM."
+      },
+      {
+        "id": "c",
+        "text": "Azure Advisor",
+        "rationale": "Advisor gives recommendations."
+      },
+      {
+        "id": "d",
+        "text": "Azure Service Health",
+        "rationale": "Service Health reports platform issues."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-management-q6",
+    "objectiveIds": [
+      "az-900.3.3.5"
+    ],
+    "type": "boolean",
+    "prompt": "Bicep files are compiled into ARM templates.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Bicep is a simpler language that transpiles to ARM JSON."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Bicep compiles to ARM templates."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,35 +1,255 @@
 [
   {
-    "id": "data-security-check",
+    "id": "data-security-q1",
     "objectiveIds": [
       "5.1"
     ],
     "type": "single",
-    "prompt": "An approved recipient needs aggregate statistics and does not need individual patron identifiers. What best reduces exposure before sharing?",
+    "prompt": "Which tool best confirms that a downloaded file has not changed?",
     "choices": [
       {
-        "id": "c",
-        "text": "Compute a checksum of the full export and share it unchanged",
-        "rationale": "A checksum can help detect changes and does not reduce disclosure."
-      },
-      {
         "id": "a",
-        "text": "Remove or appropriately mask unnecessary identifying fields",
-        "rationale": "The recipient gets the needed data while the disclosure of direct identifiers is reduced."
+        "text": "Symmetric encryption",
+        "rationale": "Encryption protects confidentiality, not integrity on its own."
       },
       {
         "id": "b",
-        "text": "Encrypt the full export in transit but send every field",
-        "rationale": "Transport encryption protects against some interception and still delivers unnecessary identifiers."
+        "text": "A hash compared with a trusted value",
+        "rationale": "Matching digests show the file is unchanged."
+      },
+      {
+        "id": "c",
+        "text": "Data masking",
+        "rationale": "Masking hides values in records."
+      },
+      {
+        "id": "d",
+        "text": "A legal hold",
+        "rationale": "A legal hold suspends deletion."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "data-security-q2",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "single",
+    "prompt": "Alice wants anyone to verify that a policy document really came from her. What should she use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Her public key to encrypt the document",
+        "rationale": "Encrypting with a public key gives confidentiality to the key owner, not proof of origin."
+      },
+      {
+        "id": "b",
+        "text": "A digital signature with her private key",
+        "rationale": "Anyone with her public key can verify the signature."
+      },
+      {
+        "id": "c",
+        "text": "A shared symmetric key sent to every reader by email",
+        "rationale": "Shared keys do not prove which holder signed."
+      },
+      {
+        "id": "d",
+        "text": "A plain hash posted next to the file",
+        "rationale": "Anyone could alter the file and post a new hash."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "data-security-q3",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "single",
+    "prompt": "Old laptops holding restricted patron data will be sent for recycling. What should happen first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delete the files and then empty the recycle bin first",
+        "rationale": "Deleted data can often be recovered."
+      },
+      {
+        "id": "b",
+        "text": "Reinstall the operating system",
+        "rationale": "Reinstalling may leave old data recoverable."
+      },
+      {
+        "id": "c",
+        "text": "Sanitize them with an approved method",
+        "rationale": "Approved sanitization with verification makes recovery infeasible."
+      },
+      {
+        "id": "d",
+        "text": "Remove the labels from the cases",
+        "rationale": "Labels do not affect stored data."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "data-security-q4",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about cryptography are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Symmetric encryption uses the same key to encrypt and decrypt",
+        "rationale": "One shared key is the defining feature."
+      },
+      {
+        "id": "b",
+        "text": "Hashes cannot be decrypted back to the input",
+        "rationale": "Hashing is one-way."
+      },
+      {
+        "id": "c",
+        "text": "Asymmetric encryption is faster than symmetric for bulk data",
+        "rationale": "Asymmetric operations are much slower."
+      },
+      {
+        "id": "d",
+        "text": "A plain hash proves who created a file",
+        "rationale": "Anyone can compute a hash; signatures prove origin."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "data-security-q5",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "single",
+    "prompt": "Who normally decides a dataset's classification?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The help desk",
+        "rationale": "The help desk supports users but does not own data."
+      },
+      {
+        "id": "b",
+        "text": "The data owner",
+        "rationale": "Owners are accountable for classification and access decisions."
+      },
+      {
+        "id": "c",
+        "text": "Any user who opens it",
+        "rationale": "Users follow labels; they do not set them."
+      },
+      {
+        "id": "d",
+        "text": "The backup software",
+        "rationale": "Tools apply labels but do not decide them."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "data-security-q6",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "boolean",
+    "prompt": "Using HTTPS to send a confidential transcript to a public AI service keeps the service from seeing the text.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "TLS protects the connection, but the receiving service decrypts the text."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Encryption in transit ends at the destination, which receives the content."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
         "accessed": "2026-12-09"
       }
     ]

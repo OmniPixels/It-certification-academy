@@ -1,8 +1,32 @@
 [
   {
-    "id": "entra-sign-in-recall",
+    "id": "entra-sign-in-card1",
     "conceptId": "entra-sign-in",
-    "prompt": "How can passwordless and MFA overlap?",
-    "answer": "A passwordless method can use multiple factor categories, for example possession of a bound credential plus local verification, when the method and policy support it."
+    "prompt": "What are the three MFA factor categories?",
+    "answer": "Something you know, something you have, and something you are."
+  },
+  {
+    "id": "entra-sign-in-card2",
+    "conceptId": "entra-sign-in",
+    "prompt": "What are security defaults?",
+    "answer": "Free baseline settings that require MFA registration, MFA for admins, and block legacy authentication."
+  },
+  {
+    "id": "entra-sign-in-card3",
+    "conceptId": "entra-sign-in",
+    "prompt": "Name three passwordless methods.",
+    "answer": "Windows Hello for Business, Microsoft Authenticator, and FIDO2 security keys or passkeys."
+  },
+  {
+    "id": "entra-sign-in-card4",
+    "conceptId": "entra-sign-in",
+    "prompt": "What does Password Protection use?",
+    "answer": "A global banned password list and an optional custom banned list."
+  },
+  {
+    "id": "entra-sign-in-card5",
+    "conceptId": "entra-sign-in",
+    "prompt": "What is SSPR?",
+    "answer": "Self-service password reset, letting users reset passwords after verifying with registered methods."
   }
 ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "incident-compliance-recall",
+    "id": "incident-compliance-card1",
     "conceptId": "incident-compliance",
-    "prompt": "Who should determine the exact external reporting obligations for a suspected disclosure?",
-    "answer": "The designated incident and compliance or legal leads. The designated leads assess the facts against the applicable rules and coordinate reporting."
+    "prompt": "What is PII?",
+    "answer": "Personally identifiable information: data that identifies a person directly or in combination with other data."
+  },
+  {
+    "id": "incident-compliance-card2",
+    "conceptId": "incident-compliance",
+    "prompt": "What is GDPR's typical deadline for notifying the regulator of a qualifying breach?",
+    "answer": "Within 72 hours of becoming aware of it."
+  },
+  {
+    "id": "incident-compliance-card3",
+    "conceptId": "incident-compliance",
+    "prompt": "What does PCI DSS cover?",
+    "answer": "Security requirements for organizations that store, process, or transmit payment card data."
+  },
+  {
+    "id": "incident-compliance-card4",
+    "conceptId": "incident-compliance",
+    "prompt": "Who should speak to the media about an incident?",
+    "answer": "Only designated roles, usually communications with leadership and legal approval."
+  },
+  {
+    "id": "incident-compliance-card5",
+    "conceptId": "incident-compliance",
+    "prompt": "Why do early escalations matter for compliance?",
+    "answer": "Notification deadlines often begin when the organization becomes aware, so delays reduce the time available."
   }
 ]

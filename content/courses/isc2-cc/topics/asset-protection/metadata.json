@@ -1,12 +1,12 @@
 {
-  "title": "Asset lifecycle and controlled changes",
+  "title": "Asset, configuration and change management",
   "conceptId": "asset-protection",
   "prerequisites": [],
   "objectives": [
     "5.4"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -14,7 +14,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisecurity.org/controls",
       "accessed": "2026-12-09"
     }
   ]

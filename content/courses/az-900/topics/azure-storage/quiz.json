@@ -1,35 +1,261 @@
 [
   {
-    "id": "azure-storage-check",
+    "id": "azure-storage-q1",
     "objectiveIds": [
       "az-900.2.3.1"
     ],
     "type": "single",
-    "prompt": "Which service best matches a managed SMB file share for compatible clients?",
+    "prompt": "Which Azure Storage service is best for storing millions of images and backup files?",
     "choices": [
       {
         "id": "a",
-        "text": "Azure Files",
-        "rationale": "Azure Files supplies managed file shares and supports SMB in applicable configurations."
+        "text": "Blob Storage",
+        "rationale": "Blob storage holds massive amounts of unstructured data."
       },
       {
         "id": "b",
         "text": "Queue Storage",
-        "rationale": "Queues provide application message storage."
+        "rationale": "Queues hold messages between application components."
       },
       {
         "id": "c",
-        "text": "Blob Archive",
-        "rationale": "Archive is a blob access tier, not a managed file-share interface."
+        "text": "Table Storage",
+        "rationale": "Tables hold structured NoSQL data."
+      },
+      {
+        "id": "d",
+        "text": "Disk Storage",
+        "rationale": "Disks attach to virtual machines."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-storage-q2",
+    "objectiveIds": [
+      "az-900.2.3.2"
+    ],
+    "type": "single",
+    "prompt": "Compliance archives must be kept for seven years and are almost never read. Which tier has the lowest storage cost?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hot",
+        "rationale": "Hot has the highest storage cost."
+      },
+      {
+        "id": "b",
+        "text": "Cool",
+        "rationale": "Cool is cheaper than hot but not the cheapest."
+      },
+      {
+        "id": "c",
+        "text": "Archive",
+        "rationale": "Archive offers the lowest storage cost for rarely accessed data."
+      },
+      {
+        "id": "d",
+        "text": "Premium",
+        "rationale": "Premium is for low latency and costs more."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-storage-q3",
+    "objectiveIds": [
+      "az-900.2.3.3"
+    ],
+    "type": "single",
+    "prompt": "Data must survive the loss of an entire Azure region. Which is the minimum redundancy option that meets this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "LRS",
+        "rationale": "LRS keeps copies in one datacenter."
+      },
+      {
+        "id": "b",
+        "text": "ZRS",
+        "rationale": "ZRS spans zones within one region only."
+      },
+      {
+        "id": "c",
+        "text": "GRS",
+        "rationale": "GRS copies data to the paired region."
+      },
+      {
+        "id": "d",
+        "text": "No redundancy",
+        "rationale": "Azure Storage always keeps copies, but region loss needs geo-redundancy."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-storage-q4",
+    "objectiveIds": [
+      "az-900.2.3.6"
+    ],
+    "type": "single",
+    "prompt": "A library has 60 TB of scans and a slow internet connection. What is the most practical way to move them into Azure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Email the files",
+        "rationale": "Email cannot handle this volume."
+      },
+      {
+        "id": "b",
+        "text": "AzCopy over the slow link",
+        "rationale": "It would take a very long time."
+      },
+      {
+        "id": "c",
+        "text": "Azure Data Box",
+        "rationale": "A shipped physical device moves large volumes offline."
+      },
+      {
+        "id": "d",
+        "text": "Azure File Sync",
+        "rationale": "File Sync keeps shares in sync over the network."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-storage-q5",
+    "objectiveIds": [
+      "az-900.2.3.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which tools move or synchronize files with Azure Storage? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AzCopy",
+        "rationale": "A command-line copy tool."
+      },
+      {
+        "id": "b",
+        "text": "Azure Storage Explorer",
+        "rationale": "A graphical tool for managing and copying data."
+      },
+      {
+        "id": "c",
+        "text": "Azure File Sync",
+        "rationale": "Keeps on-premises file servers in sync with Azure Files."
+      },
+      {
+        "id": "d",
+        "text": "Azure Advisor",
+        "rationale": "Advisor gives recommendations."
+      },
+      {
+        "id": "e",
+        "text": "Azure Policy",
+        "rationale": "Policy enforces rules on resources."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-storage-q6",
+    "objectiveIds": [
+      "az-900.2.3.2"
+    ],
+    "type": "boolean",
+    "prompt": "Blobs in the archive tier can be read immediately without rehydration.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Archive data is offline until rehydrated."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "It must be rehydrated to an online tier first."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
         "accessed": "2026-12-09"
       }
     ]

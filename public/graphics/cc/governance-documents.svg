@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Hierarchy of governance documents</title>
+  <desc id="d">From the base: laws, regulations and contracts; frameworks; policy; standards; procedures; and guidelines at the top. Policies, standards and procedures are mandatory; guidelines are optional. Lower levels change more often.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <path d="M360 30 L410 80 H310 Z" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="72" font-size="12" font-weight="bold">Guidelines</text>
+    <path d="M305 85 H415 L460 135 H260 Z" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="360" y="116" font-size="14" font-weight="bold">Procedures</text>
+    <path d="M255 140 H465 L510 190 H210 Z" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="360" y="171" font-size="14" font-weight="bold">Standards and baselines</text>
+    <path d="M205 195 H515 L560 245 H160 Z" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="360" y="226" font-size="15" font-weight="bold">Policy</text>
+    <path d="M155 250 H565 L610 300 H110 Z" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="360" y="281" font-size="14" font-weight="bold">Frameworks (NIST CSF, ISO 27001)</text>
+    <path d="M105 305 H615 L660 360 H60 Z" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="360" y="338" font-size="15" font-weight="bold">Laws, regulations, contracts</text>
+    <g font-size="12" text-anchor="start">
+      <text x="470" y="62" fill="#5d566b">optional advice</text>
+      <text x="560" y="168" fill="#2e7d5b" font-weight="bold">mandatory</text>
+      <text x="560" y="184" fill="#2e7d5b">internal</text>
+      <text x="625" y="280" fill="#2f5d9e">organize</text>
+      <text x="625" y="296" fill="#2f5d9e">outcomes</text>
+      <text x="20" y="380" fill="#b8661a">external obligations</text>
+    </g>
+    <path d="M90 230 V70" stroke="#35215d" stroke-width="2"/><path d="M84 76 L90 64 L96 76Z" fill="#35215d"/>
+    <text x="70" y="150" font-size="12" transform="rotate(-90 70 150)">changes more often</text>
+  </g>
+</svg>

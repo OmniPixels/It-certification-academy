@@ -1,36 +1,262 @@
 [
   {
-    "id": "network-addressing-check",
+    "id": "network-addressing-q1",
     "objectiveIds": [
       "cisco-ccst.2.2"
     ],
     "type": "single",
-    "prompt": "What directly prevents guest devices from reaching a staff-only service across segments?",
+    "prompt": "A workstation shows the address 169.254.40.9 and no default gateway. What is the most likely cause?",
     "choices": [
       {
-        "id": "c",
-        "text": "A different MAC address on each device",
-        "rationale": "This does not address the evidence in the scenario. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
-      },
-      {
         "id": "a",
-        "text": "An enforced rule that denies guest-to-staff access",
-        "rationale": "Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+        "text": "It has a public address assigned by the ISP",
+        "rationale": "169.254.0.0/16 is reserved for link-local use, not public assignment."
       },
       {
         "id": "b",
-        "text": "A private IPv4 address on the guest device",
-        "rationale": "This does not meet the requirement in the scenario. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+        "text": "It could not reach a DHCP server",
+        "rationale": "Windows assigns an APIPA address in 169.254.0.0/16 when DHCP fails."
+      },
+      {
+        "id": "c",
+        "text": "It is using loopback to test itself",
+        "rationale": "Loopback addresses are in 127.0.0.0/8."
+      },
+      {
+        "id": "d",
+        "text": "It is behind carrier-grade NAT",
+        "rationale": "Carrier-grade NAT uses 100.64.0.0/10."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-addressing-q2",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which ranges are private addresses defined in RFC 1918? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10.0.0.0/8",
+        "rationale": "This is one of the three RFC 1918 private ranges."
+      },
+      {
+        "id": "b",
+        "text": "172.16.0.0/12",
+        "rationale": "This covers 172.16.0.0 through 172.31.255.255 and is private."
+      },
+      {
+        "id": "c",
+        "text": "192.168.0.0/16",
+        "rationale": "This is the private range common in home and small office networks."
+      },
+      {
+        "id": "d",
+        "text": "169.254.0.0/16",
+        "rationale": "This is link-local (APIPA), not RFC 1918 private space."
+      },
+      {
+        "id": "e",
+        "text": "127.0.0.0/8",
+        "rationale": "This range is reserved for loopback."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-addressing-q3",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "single",
+    "prompt": "Host A is 192.168.10.25/24 and host B is 192.168.11.40/24. How does traffic between them flow?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Directly, because both use private addresses",
+        "rationale": "Being private does not put them on the same subnet."
+      },
+      {
+        "id": "b",
+        "text": "Directly, because both use a /24 mask",
+        "rationale": "A matching mask length does not mean a matching network portion."
+      },
+      {
+        "id": "c",
+        "text": "Through a router, because their network portions differ",
+        "rationale": "With /24 the networks are 192.168.10.0 and 192.168.11.0, so a router must forward traffic."
+      },
+      {
+        "id": "d",
+        "text": "It cannot flow, because private subnets cannot communicate",
+        "rationale": "Private subnets communicate through internal routers routinely."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-addressing-q4",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "single",
+    "prompt": "A manager says, \"We use NAT, so we don't need a firewall.\" What is the best reply?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Correct, because NAT hides every internal address",
+        "rationale": "Port forwards expose internal services, and NAT never inspects the traffic it translates."
+      },
+      {
+        "id": "b",
+        "text": "NAT is not a firewall; it does not inspect or filter by policy",
+        "rationale": "NAT drops unsolicited inbound traffic only as a side effect and is not a security policy control."
+      },
+      {
+        "id": "c",
+        "text": "Correct, as long as IPv6 is also translated with NAT",
+        "rationale": "IPv6 usually does not use NAT, which makes firewalls even more important."
+      },
+      {
+        "id": "d",
+        "text": "NAT is only a problem for UDP traffic",
+        "rationale": "NAT limitations apply regardless of transport protocol."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-addressing-q5",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "single",
+    "prompt": "An organization says it does not use IPv6. Why should its firewall policy still cover IPv6?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "IPv6 traffic is always malicious",
+        "rationale": "IPv6 is a normal protocol; the issue is unmanaged exposure."
+      },
+      {
+        "id": "b",
+        "text": "Operating systems often enable IPv6 by default",
+        "rationale": "Hosts may communicate over IPv6 even if no one planned it, bypassing IPv4-only rules."
+      },
+      {
+        "id": "c",
+        "text": "IPv6 addresses are shorter and easier to scan",
+        "rationale": "IPv6 addresses are 128 bits, much longer than IPv4."
+      },
+      {
+        "id": "d",
+        "text": "IPv6 always uses NAT, which needs firewall support",
+        "rationale": "IPv6 normally does not use NAT."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-addressing-q6",
+    "objectiveIds": [
+      "cisco-ccst.2.2"
+    ],
+    "type": "boolean",
+    "prompt": "A firewall should drop inbound packets from the internet that claim a private or loopback source address.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Such packets cannot legitimately arrive from the internet, so they are spoofed."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Private and loopback sources arriving from the internet indicate spoofing and should be dropped."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc1918",
+        "accessed": "2026-12-09"
       }
     ]
   }

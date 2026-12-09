@@ -1,8 +1,32 @@
 [
   {
-    "id": "entra-governance-recall",
+    "id": "entra-governance-card1",
     "conceptId": "entra-governance",
-    "prompt": "How do user risk and sign-in risk differ?",
-    "answer": "User risk concerns possible compromise of the identity. Sign-in risk concerns the likelihood that a specific authentication is unauthorized."
+    "prompt": "What does Entra ID Governance ensure?",
+    "answer": "The right people have the right access to the right resources at the right time."
+  },
+  {
+    "id": "entra-governance-card2",
+    "conceptId": "entra-governance",
+    "prompt": "What is an access package?",
+    "answer": "A bundle of groups, apps, and sites with request, approval, and expiry policies."
+  },
+  {
+    "id": "entra-governance-card3",
+    "conceptId": "entra-governance",
+    "prompt": "What do access reviews do?",
+    "answer": "Periodically confirm users still need access, with optional automatic removal."
+  },
+  {
+    "id": "entra-governance-card4",
+    "conceptId": "entra-governance",
+    "prompt": "What are PIM's key features?",
+    "answer": "Just-in-time and time-bound access, approval, MFA, justification, notifications, reviews, and audit history."
+  },
+  {
+    "id": "entra-governance-card5",
+    "conceptId": "entra-governance",
+    "prompt": "Sign-in risk versus user risk?",
+    "answer": "Sign-in risk: a sign-in may not be the owner. User risk: the account itself may be compromised."
   }
 ]

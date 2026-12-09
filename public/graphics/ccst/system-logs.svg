@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Central log collection and correlation</title>
+  <desc id="d">Windows, Linux, firewall and Cisco logs flow with NTP-synchronized time into a SIEM, which builds a timeline: many failed logons, a successful logon, a new admin account, and an outbound connection.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="13">
+      <rect x="20" y="40" width="160" height="56" rx="10" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="100" y="64" font-weight="bold">Windows</text><text x="100" y="83" font-size="12">Event Viewer</text>
+      <rect x="20" y="120" width="160" height="56" rx="10" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="100" y="144" font-weight="bold">Linux</text><text x="100" y="163" font-size="12">/var/log, journalctl</text>
+      <rect x="20" y="200" width="160" height="56" rx="10" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+      <text x="100" y="224" font-weight="bold">Firewall</text><text x="100" y="243" font-size="12">allow / deny logs</text>
+      <rect x="20" y="280" width="160" height="56" rx="10" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="100" y="304" font-weight="bold">Cisco devices</text><text x="100" y="323" font-size="12">syslog levels 0–7</text>
+    </g>
+    <path d="M180 68 L250 175 M180 148 L250 185 M180 228 L250 195 M180 308 L250 205" stroke="#9879d2" stroke-width="3" fill="none"/>
+    <rect x="250" y="150" width="130" height="80" rx="14" fill="#35215d"/>
+    <text x="315" y="185" font-size="18" font-weight="bold" fill="#ffffff">SIEM</text>
+    <text x="315" y="207" font-size="12" fill="#ffffff">store · search · alert</text>
+    <text x="315" y="262" font-size="12" font-weight="bold">NTP: all clocks agree</text>
+    <path d="M380 190 H410" stroke="#35215d" stroke-width="3"/>
+    <rect x="410" y="30" width="290" height="340" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="555" y="58" font-size="15" font-weight="bold">Correlated timeline</text>
+    <path d="M440 80 V350" stroke="#9879d2" stroke-width="3"/>
+    <g text-anchor="start" font-size="13">
+      <circle cx="440" cy="100" r="7" fill="#b8661a"/><text x="456" y="96" font-weight="bold">02:10  4625 × 340</text><text x="456" y="114" font-size="12">failed logons, one source IP</text>
+      <circle cx="440" cy="170" r="7" fill="#b23b3b"/><text x="456" y="166" font-weight="bold">02:14  4624 + 4672</text><text x="456" y="184" font-size="12">svc_backup succeeds, privileged</text>
+      <circle cx="440" cy="240" r="7" fill="#b23b3b"/><text x="456" y="236" font-weight="bold">02:15  4720 + 4732</text><text x="456" y="254" font-size="12">new account added to admins</text>
+      <circle cx="440" cy="310" r="7" fill="#b23b3b"/><text x="456" y="306" font-weight="bold">02:16  firewall allow</text><text x="456" y="324" font-size="12">outbound to unknown address</text>
+    </g>
+  </g>
+</svg>

@@ -1,8 +1,32 @@
 [
   {
-    "id": "access-management-recall",
+    "id": "access-management-card1",
     "conceptId": "access-management",
-    "prompt": "Which AAA function decides whether a verified staff member may change records?",
-    "answer": "Authorization. Authorization determines permitted actions after identity is established."
+    "prompt": "What does each A in AAA stand for?",
+    "answer": "Authentication (who are you), authorization (what may you do), and accounting (what did you do)."
+  },
+  {
+    "id": "access-management-card2",
+    "conceptId": "access-management",
+    "prompt": "Name the three main authentication factor types.",
+    "answer": "Something you know, something you have, and something you are."
+  },
+  {
+    "id": "access-management-card3",
+    "conceptId": "access-management",
+    "prompt": "What is least privilege?",
+    "answer": "Granting only the access needed for a task, for only as long as it is needed."
+  },
+  {
+    "id": "access-management-card4",
+    "conceptId": "access-management",
+    "prompt": "How do RADIUS and TACACS+ differ in transport and encryption?",
+    "answer": "RADIUS uses UDP and encrypts only the password; TACACS+ uses TCP 49 and encrypts the whole message body."
+  },
+  {
+    "id": "access-management-card5",
+    "conceptId": "access-management",
+    "prompt": "What is privilege creep?",
+    "answer": "The buildup of unneeded access when permissions are not removed after job changes."
   }
 ]

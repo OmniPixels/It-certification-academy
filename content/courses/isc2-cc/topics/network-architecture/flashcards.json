@@ -1,8 +1,32 @@
 [
   {
-    "id": "network-architecture-recall",
+    "id": "network-architecture-card1",
     "conceptId": "network-architecture",
-    "prompt": "What principle does Zero Trust apply to office network location?",
-    "answer": "Being on the office network does not independently establish trust. Evaluate each access request using relevant signals and policy."
+    "prompt": "What is lateral movement?",
+    "answer": "An attacker spreading from one compromised system to others inside the network."
+  },
+  {
+    "id": "network-architecture-card2",
+    "conceptId": "network-architecture",
+    "prompt": "What is a DMZ?",
+    "answer": "A screened subnet for internet-facing services, separated from internal networks by firewall rules."
+  },
+  {
+    "id": "network-architecture-card3",
+    "conceptId": "network-architecture",
+    "prompt": "Do VLANs alone provide security?",
+    "answer": "No. They separate traffic; routed policy between them enforces control."
+  },
+  {
+    "id": "network-architecture-card4",
+    "conceptId": "network-architecture",
+    "prompt": "What are core Zero Trust principles?",
+    "answer": "Verify explicitly, use least privilege, and assume breach."
+  },
+  {
+    "id": "network-architecture-card5",
+    "conceptId": "network-architecture",
+    "prompt": "What does network access control (NAC) do?",
+    "answer": "Checks devices as they connect and places them in the right or a quarantine segment."
   }
 ]

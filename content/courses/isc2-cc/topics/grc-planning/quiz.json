@@ -1,35 +1,261 @@
 [
   {
-    "id": "grc-planning-check",
+    "id": "grc-planning-q1",
     "objectiveIds": [
       "2.1"
     ],
     "type": "single",
-    "prompt": "What should a GRC team use to record a service risk, responsible owner, treatment, and review date?",
+    "prompt": "Which part of GRC checks whether laws, contracts, and policies are being met?",
     "choices": [
       {
+        "id": "a",
+        "text": "Governance",
+        "rationale": "Governance sets direction and accountability."
+      },
+      {
         "id": "b",
-        "text": "A network diagram",
-        "rationale": "A diagram shows architecture or traffic and does not capture formal ownership of a risk decision."
+        "text": "Risk management",
+        "rationale": "Risk management identifies and treats uncertainty."
       },
       {
         "id": "c",
-        "text": "A software license key",
-        "rationale": "A license key enables software and is not a record of GRC decisions."
+        "text": "Compliance",
+        "rationale": "Compliance verifies that applicable obligations are met and keeps evidence."
       },
       {
-        "id": "a",
-        "text": "A risk register",
-        "rationale": "A risk register keeps the scenario and decisions traceable over time."
+        "id": "d",
+        "text": "Incident response",
+        "rationale": "Incident response handles security events."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "grc-planning-q2",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "single",
+    "prompt": "A framework assessment shows where the organization is today and where leadership wants to be. What should come next?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Buy every product the framework mentions",
+        "rationale": "Frameworks describe outcomes, not mandatory products."
+      },
+      {
+        "id": "b",
+        "text": "Prioritize the gaps into a roadmap",
+        "rationale": "The difference between current and target profiles drives prioritized work."
+      },
+      {
+        "id": "c",
+        "text": "Declare the organization compliant",
+        "rationale": "A target profile is a goal, not evidence of achievement."
+      },
+      {
+        "id": "d",
+        "text": "Discard the current profile",
+        "rationale": "The current profile is needed to measure progress."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "grc-planning-q3",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "single",
+    "prompt": "Who is accountable for deciding how a specific risk is treated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The auditor",
+        "rationale": "Auditors assess, but do not own, risk decisions."
+      },
+      {
+        "id": "b",
+        "text": "The risk owner",
+        "rationale": "The risk owner makes and is accountable for the treatment decision."
+      },
+      {
+        "id": "c",
+        "text": "Any technician who notices it",
+        "rationale": "Technicians report risks but usually lack authority to accept them."
+      },
+      {
+        "id": "d",
+        "text": "The control vendor",
+        "rationale": "Vendors supply tools but do not own the organization's risks."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "grc-planning-q4",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which records should a GRC program keep linked? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Risk register",
+        "rationale": "It records risks, owners, and decisions."
+      },
+      {
+        "id": "b",
+        "text": "Control inventory",
+        "rationale": "It links safeguards to risks and obligations."
+      },
+      {
+        "id": "c",
+        "text": "Evidence tracker",
+        "rationale": "It records what evidence is needed, from whom, and when it expires."
+      },
+      {
+        "id": "d",
+        "text": "Staff lunch schedule",
+        "rationale": "This has no role in GRC."
+      },
+      {
+        "id": "e",
+        "text": "Personal passwords of administrators",
+        "rationale": "Credentials must never be stored in GRC records."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "grc-planning-q5",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "single",
+    "prompt": "An organization passes its compliance audit. What can it conclude?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is now fully secure against all current and future threats",
+        "rationale": "Compliance shows obligations were met, not that all risks are treated."
+      },
+      {
+        "id": "b",
+        "text": "It met the audited obligations at that time",
+        "rationale": "An audit gives assurance about specific requirements at a point in time."
+      },
+      {
+        "id": "c",
+        "text": "It no longer needs a risk register",
+        "rationale": "Risk management continues regardless of audit results."
+      },
+      {
+        "id": "d",
+        "text": "Its framework profile is now complete",
+        "rationale": "Profiles are revisited as the organization changes."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "grc-planning-q6",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "boolean",
+    "prompt": "One well-designed control can provide evidence for several different obligations.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Mapping one control to many obligations reduces duplicated effort."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "\"Test once, comply many\" is a common GRC practice."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.nist.gov/cyberframework",
         "accessed": "2026-12-09"
       }
     ]

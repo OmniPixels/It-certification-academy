@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">ISC2 canons and due care versus due diligence</title>
+  <desc id="d">Four canons in priority order from top: protect society and infrastructure; act honorably, honestly, justly, responsibly and legally; serve principals diligently and competently; advance and protect the profession. A side panel compares due diligence, knowing, with due care, doing.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d">
+    <text x="240" y="40" font-size="16" font-weight="bold" text-anchor="middle">ISC2 canons, highest priority first</text>
+    <g font-size="14">
+      <rect x="30" y="58" width="420" height="62" rx="10" fill="#35215d"/>
+      <text x="48" y="84" font-weight="bold" fill="#ffffff">1  Protect society, the common good,</text>
+      <text x="48" y="104" fill="#ffffff">public trust, and the infrastructure</text>
+      <rect x="60" y="130" width="390" height="62" rx="10" fill="#5c37a7"/>
+      <text x="78" y="156" font-weight="bold" fill="#ffffff">2  Act honorably, honestly, justly,</text>
+      <text x="78" y="176" fill="#ffffff">responsibly, and legally</text>
+      <rect x="90" y="202" width="360" height="62" rx="10" fill="#9879d2"/>
+      <text x="108" y="228" font-weight="bold" fill="#ffffff">3  Provide diligent and competent</text>
+      <text x="108" y="248" fill="#ffffff">service to principals</text>
+      <rect x="120" y="274" width="330" height="62" rx="10" fill="#dfd6fa"/>
+      <text x="138" y="300" font-weight="bold">4  Advance and protect</text>
+      <text x="138" y="320">the profession</text>
+    </g>
+    <text x="240" y="370" font-size="13" text-anchor="middle" fill="#5d566b">When canons conflict, the earlier canon usually wins</text>
+    <g text-anchor="middle">
+      <rect x="480" y="58" width="220" height="130" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="590" y="86" font-size="16" font-weight="bold">Due diligence</text>
+      <text x="590" y="110" font-size="14">"knowing"</text>
+      <text x="590" y="136" font-size="13">investigate, verify,</text>
+      <text x="590" y="156" font-size="13">monitor the facts</text>
+      <rect x="480" y="206" width="220" height="130" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="590" y="234" font-size="16" font-weight="bold">Due care</text>
+      <text x="590" y="258" font-size="14">"doing"</text>
+      <text x="590" y="284" font-size="13">take reasonable</text>
+      <text x="590" y="304" font-size="13">protective action</text>
+    </g>
+  </g>
+</svg>

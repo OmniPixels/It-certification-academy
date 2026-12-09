@@ -56,6 +56,14 @@ If the contractor cannot prove control of the enrolled key, investigate the auth
 
 When studying, describe the evidence being checked and the action being requested separately. A facial scan on a phone might unlock a credential used during authentication. A purchase limit assigned to a role is an authorization rule. If both are present, identify which step the question asks about.
 
+## Key takeaways
+
+- Identification claims an account, authentication proves control of an authenticator, and authorization decides what that identity may do.
+- Strong authentication combines factors from different categories: something you know, have, or are.
+- An application still needs its own access decision after an identity provider confirms a sign-in.
+- Ending access may require removing roles, disabling the account, and expiring active sessions or tokens.
+- Diagnose sign-in failures and access-denied errors separately, because they have different causes.
+
 ## References
 
 - [NIST SP 800-63B-4, Authentication and Authenticator Management](https://pages.nist.gov/800-63-4/sp800-63b.html), accessed December 9, 2026.

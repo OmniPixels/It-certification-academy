@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-identity-recall",
+    "id": "azure-identity-card1",
     "conceptId": "azure-identity",
-    "prompt": "Why can a user satisfy Conditional Access yet still receive an access-denied error from a resource?",
-    "answer": "The sign-in conditions and resource authorization are separate checks."
+    "prompt": "What is Microsoft Entra ID?",
+    "answer": "Microsoft's cloud identity and access management service for sign-in and access to apps."
+  },
+  {
+    "id": "azure-identity-card2",
+    "conceptId": "azure-identity",
+    "prompt": "What is Conditional Access?",
+    "answer": "A policy engine that uses signals like user, location, device, and risk to allow, require MFA, or block."
+  },
+  {
+    "id": "azure-identity-card3",
+    "conceptId": "azure-identity",
+    "prompt": "What are the Azure RBAC elements?",
+    "answer": "A security principal, a role definition, and a scope."
+  },
+  {
+    "id": "azure-identity-card4",
+    "conceptId": "azure-identity",
+    "prompt": "List the defense-in-depth layers from outside in.",
+    "answer": "Physical, identity and access, perimeter, network, compute, application, data."
+  },
+  {
+    "id": "azure-identity-card5",
+    "conceptId": "azure-identity",
+    "prompt": "What does Microsoft Defender for Cloud provide?",
+    "answer": "Security posture assessment with a secure score, recommendations, and threat protection."
   }
 ]

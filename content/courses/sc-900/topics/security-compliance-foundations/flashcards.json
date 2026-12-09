@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-compliance-foundations-recall",
+    "id": "security-compliance-foundations-card1",
     "conceptId": "security-compliance-foundations",
-    "prompt": "What are the three guiding Zero Trust principles in Microsoft’s model?",
-    "answer": "Verify explicitly, use least privilege access, and assume breach."
+    "prompt": "What does the customer always own in shared responsibility?",
+    "answer": "Information and data, devices, and accounts and identities."
+  },
+  {
+    "id": "security-compliance-foundations-card2",
+    "conceptId": "security-compliance-foundations",
+    "prompt": "List the defense-in-depth layers.",
+    "answer": "Physical, identity and access, perimeter, network, compute, application, data."
+  },
+  {
+    "id": "security-compliance-foundations-card3",
+    "conceptId": "security-compliance-foundations",
+    "prompt": "What are the three Zero Trust principles?",
+    "answer": "Verify explicitly, use least-privileged access, and assume breach."
+  },
+  {
+    "id": "security-compliance-foundations-card4",
+    "conceptId": "security-compliance-foundations",
+    "prompt": "Encryption versus hashing?",
+    "answer": "Encryption is reversible with a key; hashing is one-way and produces a fixed-length digest."
+  },
+  {
+    "id": "security-compliance-foundations-card5",
+    "conceptId": "security-compliance-foundations",
+    "prompt": "What do governance, risk, and compliance mean?",
+    "answer": "Governance directs and controls; risk management handles threats; compliance meets laws and regulations."
   }
 ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "event-monitoring-recall",
+    "id": "event-monitoring-card1",
     "conceptId": "event-monitoring",
-    "prompt": "Which action is appropriate when a correlated alert meets the escalation threshold?",
-    "answer": "Open the incident record and notify the on-call responder with supporting evidence. Escalation preserves context and gets the case to someone authorized to respond."
+    "prompt": "Define event, alert, and incident.",
+    "answer": "Event: any occurrence. Alert: a notification of a possible problem. Incident: a confirmed or suspected violation needing response."
+  },
+  {
+    "id": "event-monitoring-card2",
+    "conceptId": "event-monitoring",
+    "prompt": "What does a SIEM do?",
+    "answer": "Collects and correlates logs from many sources and raises alerts based on rules."
+  },
+  {
+    "id": "event-monitoring-card3",
+    "conceptId": "event-monitoring",
+    "prompt": "What is a benign true positive?",
+    "answer": "A correct detection of activity that turns out to be authorized, such as an approved scan."
+  },
+  {
+    "id": "event-monitoring-card4",
+    "conceptId": "event-monitoring",
+    "prompt": "What should an escalation include?",
+    "answer": "Timestamps and alert ID, affected hosts, users and IPs, what was checked, actions taken, and severity assessment."
+  },
+  {
+    "id": "event-monitoring-card5",
+    "conceptId": "event-monitoring",
+    "prompt": "What is out-of-band communication?",
+    "answer": "Using a separate channel, such as a phone call, when normal channels like email may be compromised."
   }
 ]

@@ -1,26 +1,75 @@
 [
   {
-    "id": "risk-management-check",
+    "id": "risk-management-q1",
     "objectiveIds": [
       "1.2"
     ],
     "type": "single",
-    "prompt": "Who should explicitly accept remaining exposure after a tablet mitigation?",
+    "prompt": "A loaned tablet has no automatic screen lock. In risk terms, what is the missing lock?",
     "choices": [
       {
         "id": "a",
-        "text": "The designated risk owner",
-        "rationale": "This role has authority to accept risk within policy and is accountable for the decision."
+        "text": "A threat",
+        "rationale": "A threat is a potential cause of harm, such as someone picking up the tablet."
       },
       {
         "id": "b",
-        "text": "The first technician who notices the risk",
-        "rationale": "Identifying a risk does not confer the authority to accept it."
+        "text": "A vulnerability",
+        "rationale": "The missing lock is a weakness that a threat could exploit."
       },
       {
         "id": "c",
-        "text": "The insurer",
-        "rationale": "Insurance can transfer selected financial consequences. The organization still owns its business exposure."
+        "text": "An impact",
+        "rationale": "The impact is the harm that results, such as exposure of preferences."
+      },
+      {
+        "id": "d",
+        "text": "A risk response",
+        "rationale": "A response is the decision about how to treat a risk."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-management-q2",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "single",
+    "prompt": "The library stops storing patron preferences on tablets entirely. Which risk response is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Avoid",
+        "rationale": "Discontinuing the activity removes the risk scenario."
+      },
+      {
+        "id": "b",
+        "text": "Mitigate",
+        "rationale": "Mitigation keeps the activity but adds controls."
+      },
+      {
+        "id": "c",
+        "text": "Transfer",
+        "rationale": "Transfer shifts financial impact to another party."
+      },
+      {
+        "id": "d",
+        "text": "Accept",
+        "rationale": "Acceptance keeps the activity and the risk unchanged."
       }
     ],
     "correctIds": [
@@ -30,6 +79,177 @@
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-management-q3",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "single",
+    "prompt": "A vendor contract covers breach costs for the library's hosted catalog. What remains true?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The library has no further responsibility for patron data",
+        "rationale": "Contracts share costs but do not remove accountability."
+      },
+      {
+        "id": "b",
+        "text": "The risk has been eliminated",
+        "rationale": "Transfer changes who pays, not whether an incident can happen."
+      },
+      {
+        "id": "c",
+        "text": "The library remains accountable to its patrons",
+        "rationale": "Legal and reputational consequences still fall on the library."
+      },
+      {
+        "id": "d",
+        "text": "The vendor becomes the library's risk owner",
+        "rationale": "Risk ownership stays within the organization."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-management-q4",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "single",
+    "prompt": "What is residual risk?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The risk before any controls are considered",
+        "rationale": "That is inherent risk."
+      },
+      {
+        "id": "b",
+        "text": "The risk that an organization chooses to ignore",
+        "rationale": "Ignoring a risk is not a recognized response."
+      },
+      {
+        "id": "c",
+        "text": "The risk that remains after controls operate",
+        "rationale": "Residual risk is what is left once controls are in place."
+      },
+      {
+        "id": "d",
+        "text": "A risk that has already caused an incident",
+        "rationale": "Residual risk is about remaining exposure, not past events."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-management-q5",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about risk acceptance are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It should be made by someone with authority to accept that risk",
+        "rationale": "Acceptance belongs to the appropriate risk owner."
+      },
+      {
+        "id": "b",
+        "text": "It should be documented with a review date",
+        "rationale": "Documented acceptance can be revisited when conditions change."
+      },
+      {
+        "id": "c",
+        "text": "Any staff member can accept a risk if they are busy",
+        "rationale": "Acceptance requires the right authority."
+      },
+      {
+        "id": "d",
+        "text": "Accepted risks never need to be reviewed again",
+        "rationale": "Conditions change, so accepted risks need periodic review."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-management-q6",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "boolean",
+    "prompt": "Risk tolerance describes acceptable variation around a specific objective, such as maximum downtime.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Tolerance applies appetite to specific measurable objectives."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is how tolerance differs from the broader risk appetite."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
         "accessed": "2026-12-09"
       }
     ]

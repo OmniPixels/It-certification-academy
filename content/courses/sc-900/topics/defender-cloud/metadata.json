@@ -8,8 +8,8 @@
     "sc-900.3.2.3",
     "sc-900.3.2.4"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -18,6 +18,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-security-controls",
       "accessed": "2026-12-09"
     }
   ]

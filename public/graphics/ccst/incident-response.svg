@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Incident response lifecycle</title>
+  <desc id="d">Preparation leads to detection and analysis, then containment, eradication and recovery, then post-incident lessons learned, which feed back into preparation. A loop returns from containment to analysis as new evidence appears.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="13">
+      <rect x="30" y="60" width="200" height="120" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="130" y="90" font-size="17" font-weight="bold">1 Preparation</text>
+      <text x="130" y="116">plan, team, playbooks</text>
+      <text x="130" y="136">contacts, tools</text>
+      <text x="130" y="156">exercises</text>
+      <rect x="490" y="60" width="200" height="120" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="590" y="90" font-size="17" font-weight="bold">2 Detection</text>
+      <text x="590" y="110" font-size="17" font-weight="bold">and analysis</text>
+      <text x="590" y="136">confirm, scope, severity</text>
+      <text x="590" y="156">timeline, evidence</text>
+      <rect x="490" y="230" width="200" height="140" rx="14" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+      <text x="590" y="258" font-size="16" font-weight="bold">3 Contain,</text>
+      <text x="590" y="278" font-size="16" font-weight="bold">eradicate, recover</text>
+      <text x="590" y="304">isolate, block, disable</text>
+      <text x="590" y="324">remove cause everywhere</text>
+      <text x="590" y="344">restore, monitor</text>
+      <rect x="30" y="230" width="200" height="140" rx="14" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="130" y="262" font-size="17" font-weight="bold">4 Post-incident</text>
+      <text x="130" y="290">blameless review</text>
+      <text x="130" y="310">report, root cause</text>
+      <text x="130" y="330">track improvements</text>
+    </g>
+    <g stroke="#35215d" stroke-width="3" fill="#35215d">
+      <path d="M230 120 H480"/><path d="M478 113 L490 120 L478 127Z"/>
+      <path d="M590 180 V220"/><path d="M583 218 L590 230 L597 218Z"/>
+      <path d="M490 300 H242"/><path d="M244 293 L232 300 L244 307Z"/>
+      <path d="M130 230 V192"/><path d="M123 194 L130 182 L137 194Z"/>
+    </g>
+    <path d="M660 230 C 700 210, 700 200, 660 182" stroke="#b23b3b" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+    <text x="360" y="110" font-size="12">incident occurs</text>
+    <text x="360" y="290" font-size="12">close incident</text>
+    <text x="360" y="200" font-size="14" font-weight="bold">Document every action with timestamps</text>
+    <text x="360" y="220" font-size="12" fill="#5d566b">new evidence can send you back to analysis</text>
+  </g>
+</svg>

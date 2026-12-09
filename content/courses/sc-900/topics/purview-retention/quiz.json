@@ -1,35 +1,261 @@
 [
   {
-    "id": "purview-retention-check",
+    "id": "purview-retention-q1",
+    "objectiveIds": [
+      "sc-900.4.3.6"
+    ],
+    "type": "single",
+    "prompt": "What is the key difference between a retention policy and a retention label?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Policies are only for email",
+        "rationale": "Policies cover many locations."
+      },
+      {
+        "id": "b",
+        "text": "Policies apply to locations; labels apply to items",
+        "rationale": "Policies are container-level; labels are item-level."
+      },
+      {
+        "id": "c",
+        "text": "Labels cannot delete content",
+        "rationale": "Labels can delete after the retention period."
+      },
+      {
+        "id": "d",
+        "text": "Policies can mark items as records",
+        "rationale": "Only labels can mark records."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-retention-q2",
     "objectiveIds": [
       "sc-900.4.3.5"
     ],
     "type": "single",
-    "prompt": "What should a team use when specific board minutes require item-level record behavior?",
+    "prompt": "Financial records must be reviewed by the finance manager before they are permanently deleted. Which capability fits?",
     "choices": [
       {
         "id": "a",
-        "text": "A retention label configured for the applicable record requirements",
-        "rationale": "An item-level retention label can apply appropriate records behavior."
+        "text": "A retention policy on all mailboxes",
+        "rationale": "Policies don't support disposition review."
       },
       {
         "id": "b",
-        "text": "A sensitivity label alone",
-        "rationale": "Sensitivity labels address classification and protection, not all retention behavior."
+        "text": "A retention label with disposition review",
+        "rationale": "Labels can trigger review before deletion."
       },
       {
         "id": "c",
-        "text": "A network security group",
-        "rationale": "An NSG restricts network traffic and does not govern record disposition."
+        "text": "A sensitivity label with encryption",
+        "rationale": "Sensitivity labels protect, not retain."
+      },
+      {
+        "id": "d",
+        "text": "A DLP policy tip",
+        "rationale": "DLP prevents sharing."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-retention-q3",
+    "objectiveIds": [
+      "sc-900.4.3.5"
+    ],
+    "type": "single",
+    "prompt": "Which is the strictest type of record in Purview?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A standard document",
+        "rationale": "Not a record."
+      },
+      {
+        "id": "b",
+        "text": "A regulatory record",
+        "rationale": "Its label can't be removed, even by admins."
+      },
+      {
+        "id": "c",
+        "text": "A draft",
+        "rationale": "Drafts are not records."
+      },
+      {
+        "id": "d",
+        "text": "A shared link",
+        "rationale": "Not a record type."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-retention-q4",
+    "objectiveIds": [
+      "sc-900.4.3.6"
+    ],
+    "type": "multiple",
+    "prompt": "How can retention labels be applied? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Manually by users through a published label policy",
+        "rationale": "Users choose labels in apps."
+      },
+      {
+        "id": "b",
+        "text": "Automatically by an auto-apply policy",
+        "rationale": "Based on SITs, keywords, or classifiers."
+      },
+      {
+        "id": "c",
+        "text": "As a default label for a SharePoint library",
+        "rationale": "Items inherit the default label."
+      },
+      {
+        "id": "d",
+        "text": "By the Service Trust Portal",
+        "rationale": "The STP provides documents, not labels."
+      },
+      {
+        "id": "e",
+        "text": "By Azure Bastion",
+        "rationale": "Bastion provides VM access."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-retention-q5",
+    "objectiveIds": [
+      "sc-900.4.3.6"
+    ],
+    "type": "single",
+    "prompt": "One setting says delete after 2 years, another says retain for 7 years, for the same item. What happens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The item is deleted after 2 years",
+        "rationale": "Retention wins over deletion."
+      },
+      {
+        "id": "b",
+        "text": "The item is kept for 7 years",
+        "rationale": "Retention wins and the longest retention period applies."
+      },
+      {
+        "id": "c",
+        "text": "The item is deleted immediately",
+        "rationale": "Not how retention works."
+      },
+      {
+        "id": "d",
+        "text": "Both settings are ignored",
+        "rationale": "Purview resolves conflicts using principles of retention."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-retention-q6",
+    "objectiveIds": [
+      "sc-900.4.3.6"
+    ],
+    "type": "boolean",
+    "prompt": "An item can have only one retention label at a time.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Only one retention label can be applied to an item."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Purview allows one retention label per item."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/retention",
         "accessed": "2026-12-09"
       }
     ]

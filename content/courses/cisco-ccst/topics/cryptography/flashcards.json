@@ -1,8 +1,32 @@
 [
   {
-    "id": "cryptography-recall",
+    "id": "cryptography-card1",
     "conceptId": "cryptography",
-    "prompt": "Which evidence best verifies both the release bytes and their publisher?",
-    "answer": "A valid signature checked against a trusted publisher key. A trusted signature binds verification of the data to a signer."
+    "prompt": "What is the main difference between symmetric and asymmetric encryption?",
+    "answer": "Symmetric uses one shared key and is fast; asymmetric uses a public and private key pair and is slower."
+  },
+  {
+    "id": "cryptography-card2",
+    "conceptId": "cryptography",
+    "prompt": "Name three properties of a good hash function.",
+    "answer": "One-way, deterministic, and collision resistant."
+  },
+  {
+    "id": "cryptography-card3",
+    "conceptId": "cryptography",
+    "prompt": "What does a digital certificate do?",
+    "answer": "It binds a public key to an identity and is signed by a trusted certificate authority."
+  },
+  {
+    "id": "cryptography-card4",
+    "conceptId": "cryptography",
+    "prompt": "What three things does a browser check about a website certificate?",
+    "answer": "A valid chain to a trusted CA, a name that matches the site, and that it has not expired or been revoked."
+  },
+  {
+    "id": "cryptography-card5",
+    "conceptId": "cryptography",
+    "prompt": "Give one protection each for data at rest and in transit.",
+    "answer": "At rest: full-disk encryption such as BitLocker. In transit: TLS, SSH, or a VPN."
   }
 ]

@@ -8,12 +8,20 @@
     "az-900.1.3.3",
     "az-900.1.3.4"
   ],
-  "minutes": 9,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-iaas",
       "accessed": "2026-12-09"
     }
   ]

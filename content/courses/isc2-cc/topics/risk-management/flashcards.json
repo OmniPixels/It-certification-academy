@@ -1,8 +1,32 @@
 [
   {
-    "id": "risk-management-recall",
+    "id": "risk-management-card1",
     "conceptId": "risk-management",
-    "prompt": "What is residual risk?",
-    "answer": "The exposure that remains after the relevant controls are applied."
+    "prompt": "Define risk.",
+    "answer": "The potential for a threat to exploit a vulnerability and harm an asset, weighed by likelihood and impact."
+  },
+  {
+    "id": "risk-management-card2",
+    "conceptId": "risk-management",
+    "prompt": "List the steps of the risk management lifecycle.",
+    "answer": "Frame, identify, assess, respond, and monitor, then repeat."
+  },
+  {
+    "id": "risk-management-card3",
+    "conceptId": "risk-management",
+    "prompt": "What are the four risk responses?",
+    "answer": "Avoid, mitigate, transfer, and accept."
+  },
+  {
+    "id": "risk-management-card4",
+    "conceptId": "risk-management",
+    "prompt": "What is the difference between inherent and residual risk?",
+    "answer": "Inherent risk exists before controls; residual risk remains after controls operate."
+  },
+  {
+    "id": "risk-management-card5",
+    "conceptId": "risk-management",
+    "prompt": "What is risk appetite?",
+    "answer": "The broad amount and type of risk an organization is willing to pursue to meet its objectives."
   }
 ]

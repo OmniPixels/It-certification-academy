@@ -3,10 +3,18 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { LectureBlock } from "@/lib/types";
 import type { Question } from "@/lib/schema";
-import type { SpeechSettings } from "@/lib/progress";
+import { attemptLimit, type SpeechSettings } from "@/lib/progress";
 import { useProgress } from "./progress-provider";
 
-const normalize = (text: string) => text.replace(/\bCIA\b/g, "C I A").replace(/\bISC2\b/g, "I S C squared");
+/** Fisher-Yates shuffle. Runs only in the browser after hydration so server and client markup match. */
+function shuffled<T>(items: T[]) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
 type SpeechStatus = "idle" | "playing" | "paused";
 
 function Diagram({ source, description }: { source: string; description: string }) {
@@ -28,13 +36,20 @@ function Quiz({ questions, href }: { questions: Question[]; href: string }) {
   const { save } = useProgress();
   const [answers, setAnswers] = useState<Record<string, string[]>>({});
   const [checked, setChecked] = useState<string[]>([]);
+  const [order, setOrder] = useState<Record<string, string[]>>({});
+  const reshuffle = useCallback(() => setOrder(Object.fromEntries(questions.map(q => [q.id, shuffled(q.choices.map(c => c.id))]))), [questions]);
+  useEffect(() => {
+    const timer = window.setTimeout(reshuffle, 0);
+    return () => window.clearTimeout(timer);
+  }, [reshuffle]);
+  const choicesFor = (q: Question) => order[q.id]?.map(id => q.choices.find(choice => choice.id === id)!) ?? q.choices;
   const correct = (q: Question, picks: string[] = []) => picks.length === q.correctIds.length && picks.every(id => q.correctIds.includes(id));
   if (!questions.length) return null;
   return <section className="assessment">
     <h2>Knowledge check</h2>
     {questions.map(q => <fieldset key={q.id}>
       <legend>{q.prompt}</legend>
-      {q.choices.map(choice => <label key={choice.id}>
+      {choicesFor(q).map(choice => <label key={choice.id}>
         <input type={q.type === "multiple" ? "checkbox" : "radio"} name={q.id} checked={answers[q.id]?.includes(choice.id) ?? false}
           disabled={checked.includes(q.id)} onChange={event => {
             const picked = event.target.checked;
@@ -45,17 +60,23 @@ function Quiz({ questions, href }: { questions: Question[]; href: string }) {
       </label>)}
       {checked.includes(q.id) ? <div className="feedback" role="status">
         <strong>{correct(q, answers[q.id]) ? "Correct" : "Review the explanation"}</strong>
-        <ul>{q.choices.map(choice => <li key={choice.id}>{q.correctIds.includes(choice.id) && <strong>Correct choice. </strong>}{choice.rationale}</li>)}</ul>
+        <ul>{choicesFor(q).map(choice => <li key={choice.id}>{q.correctIds.includes(choice.id) && <strong>Correct choice. </strong>}{choice.rationale}</li>)}</ul>
       </div> : <button className="button" disabled={!answers[q.id]?.length} onClick={() => {
         const next = [...checked, q.id];
         setChecked(next);
         if (next.length === questions.length) {
-          const score = questions.filter(item => correct(item, answers[item.id])).length;
-          save(old => ({ ...old, quiz: { ...old.quiz, [href]: { score, total: questions.length, at: new Date().toISOString() } } }));
+          const missed = questions.filter(item => !correct(item, answers[item.id]));
+          const attempt = { score: questions.length - missed.length, total: questions.length, at: new Date().toISOString(),
+            missed: [...new Set(missed.flatMap(item => item.objectiveIds))] };
+          save(old => ({
+            ...old,
+            quiz: { ...old.quiz, [href]: { score: attempt.score, total: attempt.total, at: attempt.at } },
+            attempts: { ...old.attempts, [href]: [...(old.attempts?.[href] ?? []), attempt].slice(-attemptLimit) },
+          }));
         }
       }}>Check answer</button>}
     </fieldset>)}
-    {checked.length === questions.length && <p role="status">{questions.filter(q => correct(q, answers[q.id])).length} of {questions.length} correct. <button className="text-action" onClick={() => { setAnswers({}); setChecked([]); }}>Try again</button></p>}
+    {checked.length === questions.length && <p role="status">{questions.filter(q => correct(q, answers[q.id])).length} of {questions.length} correct. <button className="text-action" onClick={() => { setAnswers({}); setChecked([]); reshuffle(); }}>Try again</button></p>}
   </section>;
 }
 
@@ -122,7 +143,7 @@ export function Lecture({ blocks, href }: { blocks: LectureBlock[]; href: string
         return;
       }
       const part = segments[next];
-      const line = new SpeechSynthesisUtterance(normalize(part.speech));
+      const line = new SpeechSynthesisUtterance(part.speech);
       const options = settings.current;
       const available = api.getVoices();
       line.lang = "en";

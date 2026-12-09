@@ -1,8 +1,32 @@
 [
   {
-    "id": "packet-paths-recall",
+    "id": "packet-paths-card1",
     "conceptId": "packet-paths",
-    "prompt": "What differs between an IP address and a transport port?",
-    "answer": "An IP address is used to address and route traffic to an endpoint. A port identifies a transport endpoint for a service."
+    "prompt": "List the OSI layers from 1 to 7.",
+    "answer": "Physical, data link, network, transport, session, presentation, application."
+  },
+  {
+    "id": "packet-paths-card2",
+    "conceptId": "packet-paths",
+    "prompt": "What are the four TCP/IP layers?",
+    "answer": "Link, internet, transport, and application."
+  },
+  {
+    "id": "packet-paths-card3",
+    "conceptId": "packet-paths",
+    "prompt": "What is encapsulation?",
+    "answer": "Wrapping data with each layer's header as it moves down the stack: segment, packet, frame, bits."
+  },
+  {
+    "id": "packet-paths-card4",
+    "conceptId": "packet-paths",
+    "prompt": "What is the TCP three-way handshake?",
+    "answer": "SYN, SYN-ACK, ACK."
+  },
+  {
+    "id": "packet-paths-card5",
+    "conceptId": "packet-paths",
+    "prompt": "What does a VPN not protect?",
+    "answer": "The endpoint itself and what the user is authorized to do; it only protects traffic within the tunnel."
   }
 ]

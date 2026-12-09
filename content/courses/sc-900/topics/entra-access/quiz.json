@@ -1,35 +1,261 @@
 [
   {
-    "id": "entra-access-check",
+    "id": "entra-access-q1",
     "objectiveIds": [
-      "sc-900.2.3.2"
+      "sc-900.2.3.1"
     ],
     "type": "single",
-    "prompt": "A staff account needs to manage user records in Microsoft Entra ID. Which authorization should an administrator evaluate first?",
+    "prompt": "When is a Conditional Access policy evaluated?",
     "choices": [
       {
         "id": "a",
-        "text": "An appropriate Entra directory role",
-        "rationale": "Directory roles govern administrative actions on directory objects."
+        "text": "Before the user types their username",
+        "rationale": "Policies need sign-in signals first."
       },
       {
         "id": "b",
-        "text": "A VM Contributor role on an Azure resource group",
-        "rationale": "That Azure resource role concerns compute resources rather than user directory records."
+        "text": "After first-factor authentication",
+        "rationale": "Policies are evaluated once the first factor is complete."
       },
       {
         "id": "c",
-        "text": "A geographic exclusion in Conditional Access",
-        "rationale": "A sign-in policy exclusion does not grant directory administration."
+        "text": "Only once a year",
+        "rationale": "Policies apply at each relevant sign-in."
+      },
+      {
+        "id": "d",
+        "text": "Only when the user logs out",
+        "rationale": "Not when signing out."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-access-q2",
+    "objectiveIds": [
+      "sc-900.2.3.1"
+    ],
+    "type": "single",
+    "prompt": "The library wants staff to open the HR app only from devices managed and marked compliant by Intune. Which grant control fits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Block all access",
+        "rationale": "That would prevent legitimate use."
+      },
+      {
+        "id": "b",
+        "text": "Require a compliant device",
+        "rationale": "The grant control checks device compliance."
+      },
+      {
+        "id": "c",
+        "text": "Require terms of use",
+        "rationale": "That records acceptance, not device state."
+      },
+      {
+        "id": "d",
+        "text": "Require a password change",
+        "rationale": "That is for risky users."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-access-q3",
+    "objectiveIds": [
+      "sc-900.2.3.2"
+    ],
+    "type": "single",
+    "prompt": "A help desk worker only needs to reset passwords for regular users. Which role follows least privilege?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Global Administrator",
+        "rationale": "Far more access than needed."
+      },
+      {
+        "id": "b",
+        "text": "Billing Administrator",
+        "rationale": "That manages purchases, not passwords."
+      },
+      {
+        "id": "c",
+        "text": "Helpdesk Administrator",
+        "rationale": "It allows resetting non-admin passwords."
+      },
+      {
+        "id": "d",
+        "text": "Owner on the subscription",
+        "rationale": "That is an Azure role for resources."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-access-q4",
+    "objectiveIds": [
+      "sc-900.2.3.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which are signals Conditional Access can evaluate? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Named location or IP range",
+        "rationale": "Location is a common condition."
+      },
+      {
+        "id": "b",
+        "text": "Device platform or compliance",
+        "rationale": "Device state is a signal."
+      },
+      {
+        "id": "c",
+        "text": "Sign-in risk from ID Protection",
+        "rationale": "Risk levels can drive policies."
+      },
+      {
+        "id": "d",
+        "text": "The user's favorite color",
+        "rationale": "Not a signal."
+      },
+      {
+        "id": "e",
+        "text": "The number of files in OneDrive",
+        "rationale": "Not a Conditional Access condition."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-access-q5",
+    "objectiveIds": [
+      "sc-900.2.3.2"
+    ],
+    "type": "single",
+    "prompt": "What do Microsoft Entra roles primarily control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Access to Azure virtual machines",
+        "rationale": "That is Azure RBAC."
+      },
+      {
+        "id": "b",
+        "text": "Access to directory resources like users and apps",
+        "rationale": "Entra roles manage Entra ID resources."
+      },
+      {
+        "id": "c",
+        "text": "Physical access to datacenters",
+        "rationale": "Not an identity role function."
+      },
+      {
+        "id": "d",
+        "text": "Storage account replication",
+        "rationale": "That is a storage setting."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-access-q6",
+    "objectiveIds": [
+      "sc-900.2.3.1"
+    ],
+    "type": "boolean",
+    "prompt": "Conditional Access policies can be tested in report-only mode before they are enforced.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Report-only mode shows impact without blocking users."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Report-only mode exists for safe testing."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
         "accessed": "2026-12-09"
       }
     ]

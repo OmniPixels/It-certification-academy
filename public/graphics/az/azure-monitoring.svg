@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Azure Advisor, Service Health and Azure Monitor</title>
+  <desc id="d">Advisor's five recommendation categories; Service Health's three layers from Azure status to Resource Health; Azure Monitor collecting metrics and logs into Log Analytics, used by alerts with action groups, Application Insights and dashboards.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="20" width="200" height="200" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="120" y="46" font-size="15" font-weight="bold">Azure Advisor</text>
+    <text x="120" y="66" font-size="11">"how could it be better?"</text>
+    <g font-size="12"><text x="120" y="96">Reliability</text><text x="120" y="120">Security</text><text x="120" y="144">Performance</text><text x="120" y="168">Operational excellence</text><text x="120" y="192">Cost</text></g>
+    <rect x="20" y="236" width="200" height="146" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="120" y="262" font-size="15" font-weight="bold">Service Health</text>
+    <text x="120" y="280" font-size="11">"is Azure the problem?"</text>
+    <rect x="35" y="290" width="170" height="26" rx="6" fill="#dbe6f6"/><text x="120" y="308" font-size="12">Azure status (global)</text>
+    <rect x="50" y="320" width="140" height="26" rx="6" fill="#b9cdee"/><text x="120" y="338" font-size="12">Service Health (yours)</text>
+    <rect x="65" y="350" width="110" height="26" rx="6" fill="#2f5d9e"/><text x="120" y="368" font-size="12" fill="#ffffff">Resource Health</text>
+    <rect x="240" y="20" width="460" height="362" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+    <text x="470" y="46" font-size="15" font-weight="bold">Azure Monitor</text>
+    <text x="470" y="66" font-size="11">"what is happening now?"</text>
+    <g font-size="11">
+      <rect x="258" y="80" width="78" height="40" rx="6" fill="#fbe7cf"/><text x="297" y="104">apps</text>
+      <rect x="344" y="80" width="78" height="40" rx="6" fill="#fbe7cf"/><text x="383" y="104">OS</text>
+      <rect x="430" y="80" width="78" height="40" rx="6" fill="#fbe7cf"/><text x="469" y="104">resources</text>
+      <rect x="516" y="80" width="78" height="40" rx="6" fill="#fbe7cf"/><text x="555" y="104">subscription</text>
+      <rect x="602" y="80" width="78" height="40" rx="6" fill="#fbe7cf"/><text x="641" y="104">tenant</text>
+    </g>
+    <path d="M470 120 V140" stroke="#35215d" stroke-width="3"/>
+    <rect x="290" y="140" width="160" height="50" rx="8" fill="#dfd6fa"/><text x="370" y="162" font-size="13" font-weight="bold">Metrics</text><text x="370" y="180" font-size="11">numbers over time</text>
+    <rect x="490" y="140" width="160" height="50" rx="8" fill="#dfd6fa"/><text x="570" y="162" font-size="13" font-weight="bold">Logs</text><text x="570" y="180" font-size="11">Log Analytics (KQL)</text>
+    <g stroke="#35215d" stroke-width="2"><path d="M370 190 V214 M570 190 V214 M300 214 H640 M300 214 V230 M470 214 V230 M640 214 V230"/></g>
+    <g font-size="12">
+      <rect x="250" y="230" width="140" height="80" rx="10" fill="#f9d9d9"/><text x="320" y="256" font-weight="bold">Alerts</text><text x="320" y="276">metric, log, activity</text><text x="320" y="294">→ action groups</text>
+      <rect x="400" y="230" width="140" height="80" rx="10" fill="#d8efe3"/><text x="470" y="256" font-weight="bold">App Insights</text><text x="470" y="276">requests, failures,</text><text x="470" y="294">availability tests</text>
+      <rect x="550" y="230" width="140" height="80" rx="10" fill="#dbe6f6"/><text x="620" y="256" font-weight="bold">Dashboards</text><text x="620" y="276">workbooks,</text><text x="620" y="294">charts</text>
+    </g>
+    <text x="470" y="340" font-size="12">email · SMS · webhook · Function · Logic App</text>
+    <text x="470" y="362" font-size="12">Azure, on-premises, and other clouds</text>
+  </g>
+</svg>

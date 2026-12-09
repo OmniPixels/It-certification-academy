@@ -1,8 +1,32 @@
 [
   {
-    "id": "network-defenses-recall",
+    "id": "network-defenses-card1",
     "conceptId": "network-defenses",
-    "prompt": "How do IDS and IPS generally differ?",
-    "answer": "An IDS detects and reports. An IPS is positioned and configured to intervene in traffic."
+    "prompt": "How does a stateful firewall differ from a packet filter?",
+    "answer": "It tracks connections and allows expected replies; a packet filter judges each packet alone."
+  },
+  {
+    "id": "network-defenses-card2",
+    "conceptId": "network-defenses",
+    "prompt": "What is the difference between IDS and IPS?",
+    "answer": "IDS monitors and alerts; IPS sits inline and can block."
+  },
+  {
+    "id": "network-defenses-card3",
+    "conceptId": "network-defenses",
+    "prompt": "What is an on-path attack?",
+    "answer": "An attacker intercepts or alters traffic between two parties; defend with encryption and certificate validation."
+  },
+  {
+    "id": "network-defenses-card4",
+    "conceptId": "network-defenses",
+    "prompt": "How should IoT and ICS devices be protected?",
+    "answer": "Inventory, change defaults, segment, restrict access, monitor, and coordinate updates with operations owners."
+  },
+  {
+    "id": "network-defenses-card5",
+    "conceptId": "network-defenses",
+    "prompt": "What does a WAF protect against?",
+    "answer": "Web application attacks such as SQL injection and cross-site scripting."
   }
 ]

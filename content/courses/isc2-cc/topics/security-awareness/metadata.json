@@ -5,12 +5,20 @@
   "objectives": [
     "2.3"
   ],
-  "minutes": 9,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world",
       "accessed": "2026-12-09"
     }
   ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "controls-recall",
+    "id": "controls-card1",
     "conceptId": "controls",
-    "prompt": "What difference do control mechanism and control function capture?",
-    "answer": "Mechanism describes how a control operates. Function describes the effect it is intended to have."
+    "prompt": "What are the three control types by mechanism?",
+    "answer": "Technical (logical), administrative (managerial), and physical."
+  },
+  {
+    "id": "controls-card2",
+    "conceptId": "controls",
+    "prompt": "What are the main control functions?",
+    "answer": "Preventive, detective, corrective, plus deterrent, recovery, directive, and compensating."
+  },
+  {
+    "id": "controls-card3",
+    "conceptId": "controls",
+    "prompt": "Give one example each of preventive, detective, and corrective controls.",
+    "answer": "MFA (preventive), audit log review (detective), restoring from backup (corrective)."
+  },
+  {
+    "id": "controls-card4",
+    "conceptId": "controls",
+    "prompt": "What is a compensating control?",
+    "answer": "An alternative safeguard used when the preferred control is impractical, approved and time-limited."
+  },
+  {
+    "id": "controls-card5",
+    "conceptId": "controls",
+    "prompt": "How do you classify a badge reader?",
+    "answer": "Physical by mechanism, preventive by function."
   }
 ]

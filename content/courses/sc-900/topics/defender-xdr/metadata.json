@@ -12,8 +12,8 @@
     "sc-900.3.4.7",
     "sc-900.3.4.8"
   ],
-  "minutes": 13,
-  "version": 1,
+  "minutes": 9,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -22,6 +22,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint",
       "accessed": "2026-12-09"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "title": "Insider risk, eDiscovery and Audit",
+  "title": "Insider risk, eDiscovery and Audit in Purview",
   "conceptId": "purview-investigation",
   "prerequisites": [],
   "objectives": [
@@ -7,8 +7,8 @@
     "sc-900.4.4.2",
     "sc-900.4.4.3"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -16,7 +16,15 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/purview/ediscovery",
+      "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/edisc",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/audit-solutions-overview",
       "accessed": "2026-12-09"
     }
   ]

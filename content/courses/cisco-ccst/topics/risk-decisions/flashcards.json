@@ -1,8 +1,32 @@
 [
   {
-    "id": "risk-decisions-recall",
+    "id": "risk-decisions-card1",
     "conceptId": "risk-decisions",
-    "prompt": "Who should accept a remaining business risk after controls are assessed?",
-    "answer": "The designated risk owner with authority for the affected service. Acceptance is an accountable business decision made at the proper authority level."
+    "prompt": "How is single loss expectancy calculated?",
+    "answer": "SLE = asset value × exposure factor."
+  },
+  {
+    "id": "risk-decisions-card2",
+    "conceptId": "risk-decisions",
+    "prompt": "How is annualized loss expectancy calculated?",
+    "answer": "ALE = SLE × annualized rate of occurrence."
+  },
+  {
+    "id": "risk-decisions-card3",
+    "conceptId": "risk-decisions",
+    "prompt": "Name the four risk treatments.",
+    "answer": "Avoid, mitigate, transfer, and accept."
+  },
+  {
+    "id": "risk-decisions-card4",
+    "conceptId": "risk-decisions",
+    "prompt": "What is risk appetite?",
+    "answer": "The overall amount of risk leadership is willing to take in pursuit of its objectives."
+  },
+  {
+    "id": "risk-decisions-card5",
+    "conceptId": "risk-decisions",
+    "prompt": "What is residual risk?",
+    "answer": "The risk remaining after controls have been applied."
   }
 ]

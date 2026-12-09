@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-infrastructure-security-recall",
+    "id": "azure-infrastructure-security-card1",
     "conceptId": "azure-infrastructure-security",
-    "prompt": "How do NSGs and WAF differ?",
-    "answer": "An NSG applies network traffic rules. WAF evaluates supported HTTP traffic at the web application layer."
+    "prompt": "What does Azure DDoS Protection do?",
+    "answer": "Detects and mitigates distributed denial-of-service attacks before they reach your service."
+  },
+  {
+    "id": "azure-infrastructure-security-card2",
+    "conceptId": "azure-infrastructure-security",
+    "prompt": "What is Azure Firewall?",
+    "answer": "A managed, stateful, highly available firewall as a service with threat-intelligence filtering."
+  },
+  {
+    "id": "azure-infrastructure-security-card3",
+    "conceptId": "azure-infrastructure-security",
+    "prompt": "What does a WAF protect against?",
+    "answer": "Web exploits such as SQL injection and cross-site scripting, using OWASP rules."
+  },
+  {
+    "id": "azure-infrastructure-security-card4",
+    "conceptId": "azure-infrastructure-security",
+    "prompt": "What is Azure Bastion?",
+    "answer": "A managed service for RDP and SSH to VMs over TLS without public IPs."
+  },
+  {
+    "id": "azure-infrastructure-security-card5",
+    "conceptId": "azure-infrastructure-security",
+    "prompt": "What does Azure Key Vault store?",
+    "answer": "Secrets, encryption keys, and certificates."
   }
 ]

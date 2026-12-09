@@ -8,7 +8,7 @@ import rehypeStringify from "rehype-stringify";
 import { toString } from "mdast-util-to-string";
 import { visit } from "unist-util-visit";
 import type { Root } from "mdast";
-import { flashcards, metadata, questions, syllabus } from "./schema";
+import { catalog as catalogSchema, flashcards, metadata, pronunciations as pronunciationSchema, questions, syllabus } from "./schema";
 import type { Course, Topic } from "./schema";
 import type { LectureBlock, LectureSegment, TopicRef } from "./types";
 
@@ -17,8 +17,16 @@ const publicRoot = resolve(process.cwd(), "public");
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const read = (path: string) => readFileSync(resolve(root, path), "utf8");
 const json = (path: string): unknown => JSON.parse(read(path));
-const ids = ["isc2-cc", "az-900", "sc-900", "cisco-ccst"];
-export const courses = ids.map(id => syllabus.parse(json(`courses/${id}/syllabus.json`)));
+const catalog = catalogSchema.parse(json("catalog.json"));
+export const courses = catalog.courses.map(id => syllabus.parse(json(`courses/${id}/syllabus.json`)));
+const pronunciations = Object.entries(pronunciationSchema.parse(json("shared/pronunciations.json")))
+  .sort(([a], [b]) => b.length - a.length)
+  .map(([term, spoken]) => [new RegExp(`(?<![\\w-])${term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w-])`, "g"), spoken] as const);
+
+/** Rewrites acronyms for speech only; the visible lecture text is unchanged. */
+export function toSpeech(text: string) {
+  return pronunciations.reduce((spoken, [pattern, replacement]) => spoken.replace(pattern, replacement), text);
+}
 export const getCourse = (id: string) => courses.find(course => course.id === id);
 const markdown = unified().use(remarkParse).use(remarkGfm);
 const html = unified().use(remarkRehype).use(rehypeStringify);
@@ -62,18 +70,23 @@ export function compileLecture(text: string, id: string): LectureSegment[] {
     if (node.type === "code" && node.lang === "mermaid") {
       const description = node.value.match(/^\s*accDescr:\s*(.+)$/m)?.[1];
       if (!description) throw new Error(`Mermaid diagram needs accDescr in ${id}`);
-      return [{ id: segmentId, html: "", speech: description, mermaid: node.value }];
+      return [{ id: segmentId, html: "", text: description, speech: toSpeech(description), mermaid: node.value }];
     }
     if (node.type === "heading" && node.depth < 6) node.depth += 1;
     const fragment: Root = { type: "root", children: [node] };
-    const speech = node.type === "table"
+    const text = node.type === "table"
       ? node.children.map(row => row.children.map(cell => toString(cell)).join(". ")).join(". ")
       : node.type === "list"
         ? node.children.map(item => toString(item)).join(". ")
         : node.type === "paragraph"
           ? node.children.map(child => toString(child)).join("")
           : toString(node);
-    return [{ id: segmentId, html: html.stringify(html.runSync(fragment)), speech }];
+    if (node.type === "paragraph" && node.children.length === 1 && node.children[0].type === "image") {
+      // Diagrams shrink to phone width; give readers a way to open them full size and zoom.
+      const { url } = node.children[0];
+      node.children.push({ type: "break" }, { type: "link", url, children: [{ type: "text", value: "Open diagram full size" }] });
+    }
+    return [{ id: segmentId, html: html.stringify(html.runSync(fragment)), text, speech: toSpeech(text) }];
   });
 }
 
@@ -101,9 +114,13 @@ export function getBlock(id: string): LectureBlock {
   }
   const extension = `${dir}/extension.md`;
   const hasExtension = owner !== "shared" && existsSync(resolve(root, extension));
-  const segments = compileLecture(read(hasExtension ? extension : `${dir}/lecture.md`), `${id}-v${info.version}`);
+  const source = read(hasExtension ? extension : `${dir}/lecture.md`);
+  const segments = compileLecture(source, `${id}-v${info.version}`);
   if (!segments.length) throw new Error(`Empty lecture ${id}`);
-  const block = { id, version: info.version, metadata: info, segments, questions: quiz, flashcards: cards };
+  const block: LectureBlock = {
+    id, version: info.version, metadata: info, segments, questions: quiz, flashcards: cards,
+    kind: hasExtension ? "extension" : "lecture", source,
+  };
   blocks.set(id, block);
   return block;
 }

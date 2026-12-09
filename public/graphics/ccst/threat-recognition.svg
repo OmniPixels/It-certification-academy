@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Common threat categories</title>
+  <desc id="d">Threats branch into malware, social engineering, network attacks, and password and account attacks, each with examples. Threat actors include criminals, nation-states, hacktivists, and insiders.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="280" y="18" width="160" height="44" rx="10" fill="#35215d"/>
+    <text x="360" y="47" font-size="19" font-weight="bold" fill="#ffffff">Threats</text>
+    <path d="M360 62 V80 M95 80 H625 M95 80 V100 M272 80 V100 M448 80 V100 M625 80 V100" stroke="#9879d2" stroke-width="3" fill="none"/>
+    <rect x="15" y="100" width="160" height="200" rx="12" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="95" y="128" font-size="17" font-weight="bold">Malware</text>
+    <text x="95" y="156" font-size="14">Virus · Worm</text>
+    <text x="95" y="180" font-size="14">Trojan</text>
+    <text x="95" y="204" font-size="14">Ransomware</text>
+    <text x="95" y="228" font-size="14">Spyware · Rootkit</text>
+    <text x="95" y="252" font-size="14">Botnet</text>
+    <text x="95" y="276" font-size="14">Fileless</text>
+    <rect x="192" y="100" width="160" height="200" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="272" y="128" font-size="17" font-weight="bold">Social</text>
+    <text x="272" y="148" font-size="17" font-weight="bold">engineering</text>
+    <text x="272" y="176" font-size="14">Phishing · Spear</text>
+    <text x="272" y="200" font-size="14">Vishing · Smishing</text>
+    <text x="272" y="224" font-size="14">BEC · Pretexting</text>
+    <text x="272" y="248" font-size="14">Tailgating</text>
+    <text x="272" y="272" font-size="14">Baiting</text>
+    <rect x="368" y="100" width="160" height="200" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="448" y="128" font-size="17" font-weight="bold">Network</text>
+    <text x="448" y="156" font-size="14">DoS · DDoS</text>
+    <text x="448" y="180" font-size="14">On-path</text>
+    <text x="448" y="204" font-size="14">Spoofing</text>
+    <text x="448" y="228" font-size="14">DNS poisoning</text>
+    <text x="448" y="252" font-size="14">Port scanning</text>
+    <rect x="545" y="100" width="160" height="200" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="625" y="128" font-size="17" font-weight="bold">Password and</text>
+    <text x="625" y="148" font-size="17" font-weight="bold">account</text>
+    <text x="625" y="176" font-size="14">Brute force</text>
+    <text x="625" y="200" font-size="14">Dictionary</text>
+    <text x="625" y="224" font-size="14">Spraying</text>
+    <text x="625" y="248" font-size="14">Credential stuffing</text>
+    <text x="625" y="272" font-size="14">Session hijacking</text>
+    <rect x="60" y="322" width="600" height="58" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="346" font-size="15" font-weight="bold">Threat actors</text>
+    <text x="360" y="368" font-size="14">Cybercriminals · Nation-states (APTs) · Hacktivists · Insiders · Script kiddies</text>
+  </g>
+</svg>

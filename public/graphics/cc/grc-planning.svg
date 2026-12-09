@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Governance, risk and compliance working together</title>
+  <desc id="d">Three overlapping circles: governance sets direction, risk treats uncertainty, compliance verifies obligations. Shared records sit in the overlap. Below, a roadmap moves from current profile to target profile.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <circle cx="290" cy="130" r="105" fill="#dbe6f6" fill-opacity="0.85" stroke="#2f5d9e" stroke-width="2"/>
+    <circle cx="430" cy="130" r="105" fill="#fbe7cf" fill-opacity="0.85" stroke="#b8661a" stroke-width="2"/>
+    <circle cx="360" cy="230" r="105" fill="#d8efe3" fill-opacity="0.85" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="250" y="90" font-size="16" font-weight="bold">Governance</text>
+    <text x="250" y="112" font-size="12">direction, roles,</text>
+    <text x="250" y="128" font-size="12">policy, appetite</text>
+    <text x="470" y="90" font-size="16" font-weight="bold">Risk</text>
+    <text x="470" y="112" font-size="12">identify, assess,</text>
+    <text x="470" y="128" font-size="12">treat, monitor</text>
+    <text x="360" y="290" font-size="16" font-weight="bold">Compliance</text>
+    <text x="360" y="310" font-size="12">obligations, testing,</text>
+    <text x="360" y="326" font-size="12">evidence</text>
+    <rect x="300" y="160" width="120" height="60" rx="8" fill="#ffffff" stroke="#35215d"/>
+    <text x="360" y="180" font-size="11" font-weight="bold">Shared records</text>
+    <text x="360" y="196" font-size="10">risk register</text>
+    <text x="360" y="210" font-size="10">controls · evidence</text>
+    <rect x="20" y="350" width="150" height="36" rx="8" fill="#ffffff" stroke="#9879d2"/>
+    <text x="95" y="373" font-size="13" font-weight="bold">Current profile</text>
+    <path d="M170 368 H540" stroke="#35215d" stroke-width="3"/><path d="M538 362 L550 368 L538 374Z"/>
+    <text x="360" y="360" font-size="12">gaps → prioritized roadmap with owners</text>
+    <rect x="550" y="350" width="150" height="36" rx="8" fill="#ffffff" stroke="#9879d2"/>
+    <text x="625" y="373" font-size="13" font-weight="bold">Target profile</text>
+  </g>
+</svg>

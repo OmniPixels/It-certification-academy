@@ -8,8 +8,8 @@
     "sc-900.2.4.3",
     "sc-900.2.4.4"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -17,7 +17,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection",
       "accessed": "2026-12-09"
     }
   ]

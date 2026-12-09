@@ -1,36 +1,256 @@
 [
   {
-    "id": "network-infrastructure-check",
+    "id": "network-infrastructure-q1",
     "objectiveIds": [
       "cisco-ccst.2.3"
     ],
     "type": "single",
-    "prompt": "Which tool detects suspicious traffic without necessarily blocking it?",
+    "prompt": "Which device watches a mirrored copy of traffic and alerts, but cannot block traffic by itself?",
     "choices": [
       {
         "id": "a",
-        "text": "An intrusion detection system",
-        "rationale": "Detection supplies a signal. Prevention adds enforcement."
+        "text": "IDS",
+        "rationale": "An intrusion detection system analyzes a copy of traffic and raises alerts."
       },
       {
         "id": "b",
-        "text": "An inline prevention rule",
-        "rationale": "This does not meet the requirement in the scenario. Detection supplies a signal. Prevention adds enforcement."
+        "text": "IPS",
+        "rationale": "An IPS sits inline and can block traffic."
       },
       {
         "id": "c",
-        "text": "A storage backup",
-        "rationale": "This does not address the evidence in the scenario. Detection supplies a signal. Prevention adds enforcement."
+        "text": "Stateful firewall",
+        "rationale": "A firewall enforces policy and blocks traffic that violates it."
+      },
+      {
+        "id": "d",
+        "text": "Load balancer",
+        "rationale": "A load balancer distributes traffic across servers."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-infrastructure-q2",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "single",
+    "prompt": "Security cameras and office PCs share one VLAN. What change best limits the spread of malware from a compromised camera?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Give the cameras static IP addresses on the same VLAN",
+        "rationale": "Static addressing does not filter traffic between devices."
+      },
+      {
+        "id": "b",
+        "text": "Move cameras to their own VLAN and filter traffic between VLANs",
+        "rationale": "Separate VLANs with filtering prevent the camera from freely reaching office systems."
+      },
+      {
+        "id": "c",
+        "text": "Install a stronger edge firewall",
+        "rationale": "The edge firewall does not inspect traffic between devices inside the same VLAN."
+      },
+      {
+        "id": "d",
+        "text": "Disable logging on the cameras to reduce noise",
+        "rationale": "Removing logs reduces visibility and does nothing to contain an attack."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-infrastructure-q3",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "single",
+    "prompt": "A new attack has no known signature. Which detection method is more likely to notice it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Signature-based detection",
+        "rationale": "Signatures match known patterns, so a new attack has nothing to match."
+      },
+      {
+        "id": "b",
+        "text": "Anomaly-based detection",
+        "rationale": "Behavioral detection flags deviations from normal, which can reveal attacks without signatures."
+      },
+      {
+        "id": "c",
+        "text": "Stateless packet filtering",
+        "rationale": "Packet filtering applies fixed rules and does not detect attacks."
+      },
+      {
+        "id": "d",
+        "text": "NAT",
+        "rationale": "NAT translates addresses and does not detect attacks."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-infrastructure-q4",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "single",
+    "prompt": "Which statement best describes Zero Trust?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Trust every device on the internal network, and inspect only internet traffic",
+        "rationale": "This describes the traditional perimeter model that Zero Trust replaces."
+      },
+      {
+        "id": "b",
+        "text": "Buy a single Zero Trust appliance and place it at the edge",
+        "rationale": "Zero Trust is a strategy built from several controls, not one product."
+      },
+      {
+        "id": "c",
+        "text": "Verify every request using identity, device health, and policy, regardless of location",
+        "rationale": "Zero Trust removes implicit trust based on network location."
+      },
+      {
+        "id": "d",
+        "text": "Block all traffic so no access is ever granted",
+        "rationale": "Zero Trust grants least-privilege access after verification; it does not block everything."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-infrastructure-q5",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which are risks of placing an IPS inline? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A false positive can block legitimate traffic",
+        "rationale": "Inline blocking acts on mistakes as well as real attacks."
+      },
+      {
+        "id": "b",
+        "text": "A failure of the device can interrupt service",
+        "rationale": "Traffic passes through the IPS, so an outage can stop the traffic."
+      },
+      {
+        "id": "c",
+        "text": "It cannot see traffic that passes through it",
+        "rationale": "Being inline means it sees all the traffic it is placed in."
+      },
+      {
+        "id": "d",
+        "text": "It can only alert and never block",
+        "rationale": "That describes an IDS."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-infrastructure-q6",
+    "objectiveIds": [
+      "cisco-ccst.2.3"
+    ],
+    "type": "boolean",
+    "prompt": "VLANs alone, with unrestricted routing between them, provide strong security separation.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "If traffic routes freely between VLANs, the separation adds little protection."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "VLANs need filtering, such as ACLs or a firewall, between them to enforce separation."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

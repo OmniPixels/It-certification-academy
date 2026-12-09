@@ -1,35 +1,261 @@
 [
   {
-    "id": "security-compliance-foundations-check",
+    "id": "security-compliance-foundations-q1",
     "objectiveIds": [
       "sc-900.1.1.1"
     ],
     "type": "single",
-    "prompt": "A staff member publishes a confidential file through an unrestricted link in a SaaS tenant. Who is generally responsible for setting the tenant’s sharing policy?",
+    "prompt": "Under the shared responsibility model, which is always the customer's responsibility, even in SaaS?",
     "choices": [
       {
+        "id": "a",
+        "text": "Physical hosts",
+        "rationale": "The provider always owns physical hosts."
+      },
+      {
         "id": "b",
-        "text": "The provider’s datacenter operations staff",
-        "rationale": "Datacenter staff protect the platform and do not ordinarily define a tenant's sharing policy."
+        "text": "Operating system patching",
+        "rationale": "In SaaS, the provider patches the OS."
       },
       {
         "id": "c",
-        "text": "The local Wi-Fi provider",
-        "rationale": "Connectivity does not determine permissions inside the application."
+        "text": "Accounts and identities",
+        "rationale": "Accounts, identities, data, and devices always stay with the customer."
       },
       {
-        "id": "a",
-        "text": "The customer organization",
-        "rationale": "The customer governs access to its data and configures sharing controls available in the tenant."
+        "id": "d",
+        "text": "Physical network",
+        "rationale": "The provider always owns the physical network."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-compliance-foundations-q2",
+    "objectiveIds": [
+      "sc-900.1.1.3"
+    ],
+    "type": "single",
+    "prompt": "Which is a Zero Trust guiding principle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Trust internal network traffic",
+        "rationale": "Zero Trust does not trust by location."
+      },
+      {
+        "id": "b",
+        "text": "Assume breach",
+        "rationale": "Zero Trust assumes attackers may already be present."
+      },
+      {
+        "id": "c",
+        "text": "Grant administrators permanent access",
+        "rationale": "Zero Trust uses just-in-time access."
+      },
+      {
+        "id": "d",
+        "text": "Rely on the perimeter firewall",
+        "rationale": "The perimeter alone is not trusted."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-compliance-foundations-q3",
+    "objectiveIds": [
+      "sc-900.1.1.4"
+    ],
+    "type": "single",
+    "prompt": "A system stores passwords so that even administrators cannot read the original passwords. What technique is used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Symmetric encryption",
+        "rationale": "Encryption can be reversed with the key."
+      },
+      {
+        "id": "b",
+        "text": "Salted hashing",
+        "rationale": "Hashing is one-way; salting defeats lookup tables."
+      },
+      {
+        "id": "c",
+        "text": "Asymmetric encryption",
+        "rationale": "Encrypted data can be decrypted with the private key."
+      },
+      {
+        "id": "d",
+        "text": "Data residency",
+        "rationale": "Residency concerns where data is stored."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-compliance-foundations-q4",
+    "objectiveIds": [
+      "sc-900.1.1.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are layers in the defense-in-depth model? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Identity and access",
+        "rationale": "Controls who can sign in."
+      },
+      {
+        "id": "b",
+        "text": "Perimeter",
+        "rationale": "DDoS protection and firewalls at the edge."
+      },
+      {
+        "id": "c",
+        "text": "Data",
+        "rationale": "Encryption and access control for the data itself."
+      },
+      {
+        "id": "d",
+        "text": "Marketing",
+        "rationale": "Not a security layer."
+      },
+      {
+        "id": "e",
+        "text": "Licensing",
+        "rationale": "Not a security layer."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-compliance-foundations-q5",
+    "objectiveIds": [
+      "sc-900.1.1.5"
+    ],
+    "type": "single",
+    "prompt": "A law requires citizens' data to be stored within the country. Which concept does this describe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hashing",
+        "rationale": "Hashing transforms data."
+      },
+      {
+        "id": "b",
+        "text": "Data residency",
+        "rationale": "Residency rules govern where data is physically stored."
+      },
+      {
+        "id": "c",
+        "text": "Defense in depth",
+        "rationale": "That is a layered security strategy."
+      },
+      {
+        "id": "d",
+        "text": "Least privilege",
+        "rationale": "That limits permissions."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-compliance-foundations-q6",
+    "objectiveIds": [
+      "sc-900.1.1.4"
+    ],
+    "type": "boolean",
+    "prompt": "Hashing is a reversible process if you have the right key.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Hashing has no key and cannot be reversed."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Hashing is one-way; encryption is reversible."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview",
         "accessed": "2026-12-09"
       }
     ]

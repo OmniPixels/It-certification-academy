@@ -1,36 +1,256 @@
 [
   {
-    "id": "incident-compliance-check",
+    "id": "incident-compliance-q1",
     "objectiveIds": [
       "cisco-ccst.5.3"
     ],
     "type": "single",
-    "prompt": "Who should determine the exact external reporting obligations for a suspected disclosure?",
+    "prompt": "A technician discovers a likely breach of customer personal data on Friday evening. Why should they escalate immediately rather than wait until Monday?",
     "choices": [
       {
         "id": "a",
-        "text": "The designated incident and compliance or legal leads",
-        "rationale": "The designated leads assess the facts against the applicable rules and coordinate reporting."
+        "text": "Weekend escalations are billed at a higher rate",
+        "rationale": "Cost is not the reason for urgency."
       },
       {
         "id": "b",
-        "text": "The first technician who saw the alert",
-        "rationale": "This does not meet the requirement in the scenario. The designated leads assess the facts against the applicable rules and coordinate reporting."
+        "text": "Notification deadlines may start at awareness",
+        "rationale": "Some laws, such as GDPR, set deadlines like 72 hours from awareness."
       },
       {
         "id": "c",
-        "text": "Any vendor that requests a copy of the evidence",
-        "rationale": "This does not address the evidence in the scenario. The designated leads assess the facts against the applicable rules and coordinate reporting."
+        "text": "The data will be automatically deleted on Monday",
+        "rationale": "Retention schedules are not the issue here."
+      },
+      {
+        "id": "d",
+        "text": "Regulators only accept reports filed on weekends",
+        "rationale": "Regulators accept reports at any time."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-compliance-q2",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "single",
+    "prompt": "Which requirement applies specifically to organizations that handle payment card data?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "HIPAA",
+        "rationale": "HIPAA covers health information in the United States."
+      },
+      {
+        "id": "b",
+        "text": "GDPR",
+        "rationale": "GDPR covers personal data of people in the EU and UK, not card data specifically."
+      },
+      {
+        "id": "c",
+        "text": "PCI DSS",
+        "rationale": "PCI DSS sets security and incident requirements for handling payment card data."
+      },
+      {
+        "id": "d",
+        "text": "ISO/IEC 27001",
+        "rationale": "ISO 27001 is a general management system standard, not card-specific."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-compliance-q3",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "single",
+    "prompt": "A reporter calls the help desk asking whether the company has been hacked. What should the technician do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Confirm the incident but say no data was taken",
+        "rationale": "Unconfirmed statements can be wrong and are not the technician's to make."
+      },
+      {
+        "id": "b",
+        "text": "Deny that anything has happened",
+        "rationale": "False statements damage trust and may create legal problems."
+      },
+      {
+        "id": "c",
+        "text": "Refer the reporter to the communications team",
+        "rationale": "Only designated roles make external statements about incidents."
+      },
+      {
+        "id": "d",
+        "text": "Ask the reporter what they already know and share details in return",
+        "rationale": "Sharing details outside approved channels breaches confidentiality."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-compliance-q4",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which are good incident communication practices? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Share details on a need-to-know basis",
+        "rationale": "Limiting distribution protects the investigation and sensitive data."
+      },
+      {
+        "id": "b",
+        "text": "Record facts with timestamps and label assumptions",
+        "rationale": "Clear records support decisions and later review."
+      },
+      {
+        "id": "c",
+        "text": "Post a general warning about the attack on personal social media",
+        "rationale": "Public posts can reveal details and are not authorized."
+      },
+      {
+        "id": "d",
+        "text": "Use the compromised email system to coordinate response",
+        "rationale": "An attacker may be reading it; use out-of-band channels."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-compliance-q5",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "single",
+    "prompt": "Who normally decides whether an incident legally requires notification?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The technician who first found it",
+        "rationale": "Technicians report facts; legal judgment belongs to counsel."
+      },
+      {
+        "id": "b",
+        "text": "The attacker, by choosing to publish the stolen data online",
+        "rationale": "Attackers' actions affect facts, not the legal decision."
+      },
+      {
+        "id": "c",
+        "text": "Legal counsel, with privacy and leadership",
+        "rationale": "They assess the data, facts, and applicable laws."
+      },
+      {
+        "id": "d",
+        "text": "The internet service provider",
+        "rationale": "ISPs do not determine their customers' notification duties."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incident-compliance-q6",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "boolean",
+    "prompt": "Every security incident must be reported to a government regulator.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Many incidents involve no reportable data or do not meet legal thresholds."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Notification depends on the data involved, the facts, and the applicable laws."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+        "accessed": "2026-12-09"
       }
     ]
   }

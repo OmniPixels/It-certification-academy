@@ -1,8 +1,32 @@
 [
   {
-    "id": "identity-perimeter-recall",
+    "id": "identity-perimeter-card1",
     "conceptId": "identity-perimeter",
-    "prompt": "What is the main role of an identity provider?",
-    "answer": "Authenticate identities and issue verifiable proof for services that trust it."
+    "prompt": "Why is identity the primary security perimeter?",
+    "answer": "Users, devices, apps, and data are everywhere, so every access request is controlled through identity."
+  },
+  {
+    "id": "identity-perimeter-card2",
+    "conceptId": "identity-perimeter",
+    "prompt": "What are the four pillars of identity?",
+    "answer": "Administration, authentication, authorization, and auditing."
+  },
+  {
+    "id": "identity-perimeter-card3",
+    "conceptId": "identity-perimeter",
+    "prompt": "What is an identity provider?",
+    "answer": "A service that manages identities and authenticates users, issuing tokens that apps trust."
+  },
+  {
+    "id": "identity-perimeter-card4",
+    "conceptId": "identity-perimeter",
+    "prompt": "What is AD DS?",
+    "answer": "Active Directory Domain Services, Microsoft's on-premises directory service for Windows domains."
+  },
+  {
+    "id": "identity-perimeter-card5",
+    "conceptId": "identity-perimeter",
+    "prompt": "What is federation?",
+    "answer": "Trust between identity providers so users can access services across organizations with their home accounts."
   }
 ]

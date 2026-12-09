@@ -5,12 +5,20 @@
   "objectives": [
     "4.1"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/77/r1/final",
       "accessed": "2026-12-09"
     }
   ]

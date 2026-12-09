@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.3.5"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/advanced-security-audit-policy-settings",
+      "accessed": "2026-12-09"
     }
   ]
 }

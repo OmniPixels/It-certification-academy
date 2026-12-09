@@ -10,5 +10,17 @@
     "conceptId": "authentication",
     "prompt": "What is authorization?",
     "answer": "Deciding whether a given identity may perform an action on a particular resource."
+  },
+  {
+    "id": "identification",
+    "conceptId": "authentication",
+    "prompt": "What is identification?",
+    "answer": "Claiming an identity, for example by entering a username."
+  },
+  {
+    "id": "factor-categories",
+    "conceptId": "authentication",
+    "prompt": "What are the three authentication factor categories?",
+    "answer": "Something you know, something you have, and something you are."
   }
 ]

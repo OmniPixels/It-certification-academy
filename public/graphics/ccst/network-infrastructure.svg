@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Layered network security architecture</title>
+  <desc id="d">Internet to edge firewall with IPS, a DMZ web server, an internal firewall, a core switch with staff, server, guest, IoT and management VLANs, and an IDS sending alerts to a SIEM.</desc>
+  <rect width="720" height="420" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="280" y="15" width="160" height="44" rx="22" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="360" y="43" font-size="16" font-weight="bold">Internet</text>
+    <path d="M360 59 V80" stroke="#35215d" stroke-width="3"/>
+    <rect x="260" y="80" width="200" height="48" rx="10" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="360" y="102" font-size="15" font-weight="bold">Edge firewall + IPS</text>
+    <text x="360" y="120" font-size="12">inline: can block</text>
+    <path d="M460 104 H530" stroke="#35215d" stroke-width="3"/>
+    <rect x="530" y="78" width="170" height="52" rx="10" fill="#fbe7cf" stroke="#b8661a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="615" y="100" font-size="15" font-weight="bold">DMZ</text>
+    <text x="615" y="119" font-size="12">public web server</text>
+    <path d="M360 128 V152" stroke="#35215d" stroke-width="3"/>
+    <rect x="270" y="152" width="180" height="40" rx="10" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="360" y="178" font-size="15" font-weight="bold">Internal firewall</text>
+    <path d="M360 192 V214" stroke="#35215d" stroke-width="3"/>
+    <rect x="285" y="214" width="150" height="40" rx="10" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="360" y="240" font-size="15" font-weight="bold">Core switch</text>
+    <path d="M360 254 V275 M80 275 H640 M80 275 V295 M220 275 V295 M360 275 V295 M500 275 V295 M640 275 V295" stroke="#9879d2" stroke-width="3" fill="none"/>
+    <g font-size="14">
+      <rect x="20" y="295" width="120" height="50" rx="10" fill="#ffffff" stroke="#9879d2"/><text x="80" y="317" font-weight="bold">Staff</text><text x="80" y="335" font-size="12">VLAN 10</text>
+      <rect x="160" y="295" width="120" height="50" rx="10" fill="#ffffff" stroke="#9879d2"/><text x="220" y="317" font-weight="bold">Servers</text><text x="220" y="335" font-size="12">VLAN 20</text>
+      <rect x="300" y="295" width="120" height="50" rx="10" fill="#ffffff" stroke="#9879d2"/><text x="360" y="317" font-weight="bold">Guest</text><text x="360" y="335" font-size="12">internet only</text>
+      <rect x="440" y="295" width="120" height="50" rx="10" fill="#ffffff" stroke="#9879d2"/><text x="500" y="317" font-weight="bold">IoT, cameras</text><text x="500" y="335" font-size="12">isolated</text>
+      <rect x="580" y="295" width="120" height="50" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="640" y="317" font-weight="bold">Management</text><text x="640" y="335" font-size="12">admin only</text>
+    </g>
+    <rect x="40" y="160" width="150" height="44" rx="10" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="115" y="180" font-size="14" font-weight="bold">IDS</text>
+    <text x="115" y="196" font-size="12">copy via SPAN port</text>
+    <path d="M285 234 C 230 234, 200 215, 190 195" stroke="#2f5d9e" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+    <rect x="40" y="80" width="150" height="44" rx="10" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="115" y="107" font-size="14" font-weight="bold">SIEM (alerts)</text>
+    <path d="M115 160 V124" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="360" y="385" font-size="13">Traffic between VLANs passes through filtering, so one infected segment is contained</text>
+  </g>
+</svg>

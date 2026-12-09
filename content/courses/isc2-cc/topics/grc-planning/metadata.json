@@ -5,8 +5,8 @@
   "objectives": [
     "2.1"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -15,6 +15,10 @@
     },
     {
       "url": "https://www.nist.gov/cyberframework",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
       "accessed": "2026-12-09"
     }
   ]

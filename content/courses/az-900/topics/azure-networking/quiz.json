@@ -1,26 +1,208 @@
 [
   {
-    "id": "azure-networking-check",
+    "id": "azure-networking-q1",
+    "objectiveIds": [
+      "az-900.2.2.5"
+    ],
+    "type": "single",
+    "prompt": "Which service connects an on-premises network to Azure over a private connection that does not use the public internet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure VPN Gateway",
+        "rationale": "VPN Gateway tunnels over the public internet."
+      },
+      {
+        "id": "b",
+        "text": "Azure ExpressRoute",
+        "rationale": "ExpressRoute uses a private connection through a provider."
+      },
+      {
+        "id": "c",
+        "text": "Azure DNS",
+        "rationale": "DNS resolves names; it does not connect networks."
+      },
+      {
+        "id": "d",
+        "text": "Virtual network peering",
+        "rationale": "Peering connects Azure VNets to each other."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-networking-q2",
     "objectiveIds": [
       "az-900.2.2.6"
     ],
     "type": "single",
-    "prompt": "Which Azure feature gives supported services a private IP address in a VNet?",
+    "prompt": "A storage account must be reachable only from the library's virtual network. What should be used?",
     "choices": [
       {
         "id": "a",
-        "text": "Private Endpoint",
-        "rationale": "Private Endpoint creates access through a private address in the virtual network."
+        "text": "A public endpoint with no restrictions",
+        "rationale": "That allows internet access."
       },
       {
         "id": "b",
-        "text": "ExpressRoute alone",
-        "rationale": "ExpressRoute supplies a private connectivity path and does not itself create a service private endpoint."
+        "text": "A private endpoint, with public access off",
+        "rationale": "The service gets a private IP in the VNet."
       },
       {
         "id": "c",
-        "text": "Azure DNS public zones",
-        "rationale": "A public zone hosts records visible via public DNS."
+        "text": "A second subscription",
+        "rationale": "Subscriptions do not provide private network access."
+      },
+      {
+        "id": "d",
+        "text": "An availability zone",
+        "rationale": "Zones provide resilience, not private access."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-networking-q3",
+    "objectiveIds": [
+      "az-900.2.2.5"
+    ],
+    "type": "single",
+    "prompt": "What does virtual network peering provide?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A connection to on-premises networks",
+        "rationale": "That is VPN Gateway or ExpressRoute."
+      },
+      {
+        "id": "b",
+        "text": "Private connectivity between VNets",
+        "rationale": "Peered VNets communicate over the Microsoft backbone."
+      },
+      {
+        "id": "c",
+        "text": "Domain name registration",
+        "rationale": "Azure DNS hosts records; it does not register domains."
+      },
+      {
+        "id": "d",
+        "text": "Encryption of stored data",
+        "rationale": "Storage encryption is separate."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-networking-q4",
+    "objectiveIds": [
+      "az-900.2.2.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about Azure virtual networks are true? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can be divided into subnets",
+        "rationale": "Subnets segment address space for different tiers."
+      },
+      {
+        "id": "b",
+        "text": "Network security groups can filter their traffic",
+        "rationale": "NSGs allow or deny traffic by rules."
+      },
+      {
+        "id": "c",
+        "text": "One VNet automatically spans every Azure region",
+        "rationale": "A VNet is scoped to one region."
+      },
+      {
+        "id": "d",
+        "text": "Resources in a VNet can never reach the internet",
+        "rationale": "Internet access can be allowed."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-networking-q5",
+    "objectiveIds": [
+      "az-900.2.2.5"
+    ],
+    "type": "single",
+    "prompt": "A branch office needs a quick, low-cost encrypted connection to Azure. Which is the best fit?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Site-to-site VPN Gateway",
+        "rationale": "It sets up quickly and encrypts traffic over the internet."
+      },
+      {
+        "id": "b",
+        "text": "ExpressRoute",
+        "rationale": "It provides private connectivity but costs more and takes longer."
+      },
+      {
+        "id": "c",
+        "text": "Azure DNS private zone",
+        "rationale": "DNS does not create connections."
+      },
+      {
+        "id": "d",
+        "text": "A public endpoint",
+        "rationale": "Endpoints expose services; they do not connect networks."
       }
     ],
     "correctIds": [
@@ -30,6 +212,44 @@
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-networking-q6",
+    "objectiveIds": [
+      "az-900.2.2.5"
+    ],
+    "type": "boolean",
+    "prompt": "Azure DNS can be used to buy and register new domain names.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Domains are bought from registrars; Azure DNS hosts their records."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Azure DNS hosts records but does not register domains."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
         "accessed": "2026-12-09"
       }
     ]

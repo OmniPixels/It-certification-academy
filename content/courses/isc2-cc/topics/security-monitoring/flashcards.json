@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-monitoring-recall",
+    "id": "security-monitoring-card1",
     "conceptId": "security-monitoring",
-    "prompt": "What questions guide triage?",
-    "answer": "Is the signal credible, what systems or data may be affected, and how quickly should the organization act?"
+    "prompt": "How do events, alerts, and incidents differ?",
+    "answer": "Events are occurrences; alerts flag events for attention; incidents involve actual or threatened harm or policy violation."
+  },
+  {
+    "id": "security-monitoring-card2",
+    "conceptId": "security-monitoring",
+    "prompt": "What does a SIEM do?",
+    "answer": "Centralizes logs, normalizes and correlates events, and generates alerts."
+  },
+  {
+    "id": "security-monitoring-card3",
+    "conceptId": "security-monitoring",
+    "prompt": "Why synchronize clocks?",
+    "answer": "So events from different systems can be put in the correct order during investigation."
+  },
+  {
+    "id": "security-monitoring-card4",
+    "conceptId": "security-monitoring",
+    "prompt": "What is a false positive?",
+    "answer": "Benign activity incorrectly flagged as malicious."
+  },
+  {
+    "id": "security-monitoring-card5",
+    "conceptId": "security-monitoring",
+    "prompt": "What is an indicator of compromise?",
+    "answer": "Evidence such as an IP address, domain, or file hash linked to malicious activity."
   }
 ]

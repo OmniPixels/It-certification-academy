@@ -1,35 +1,255 @@
 [
   {
-    "id": "controls-check",
+    "id": "controls-q1",
     "objectiveIds": [
       "1.4"
     ],
     "type": "single",
-    "prompt": "A supervisor reviews an export of role assignments every month. What is the primary mechanism of the supervisor’s review?",
+    "prompt": "A badge reader controls entry to the server room. What type of control is it by mechanism?",
     "choices": [
       {
-        "id": "c",
-        "text": "Technical",
-        "rationale": "The export is produced technically, but the review described is a human process."
-      },
-      {
         "id": "a",
-        "text": "Administrative",
-        "rationale": "The review is a process performed under an organizational rule, even though it uses data from software."
+        "text": "Technical, because it is electronic",
+        "rationale": "Classify by what the control protects; it controls physical entry."
       },
       {
         "id": "b",
+        "text": "Administrative, because badges are issued by HR",
+        "rationale": "Issuing rules are administrative, but the reader itself controls physical access."
+      },
+      {
+        "id": "c",
         "text": "Physical",
-        "rationale": "No physical boundary or asset is being secured by the review itself."
+        "rationale": "It restricts physical entry to a space."
+      },
+      {
+        "id": "d",
+        "text": "Directive",
+        "rationale": "Directive is a function, not a mechanism."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "controls-q2",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "single",
+    "prompt": "Which is a detective control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A firewall rule blocking inbound traffic",
+        "rationale": "That rule prevents traffic, so it is preventive."
+      },
+      {
+        "id": "b",
+        "text": "Reviewing CCTV footage of the entrance",
+        "rationale": "Reviewing footage identifies events that happened."
+      },
+      {
+        "id": "c",
+        "text": "Restoring a deleted file from backup",
+        "rationale": "Restoring is corrective or recovery."
+      },
+      {
+        "id": "d",
+        "text": "Requiring staff to sign an acceptable use policy",
+        "rationale": "This is a directive administrative control."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "controls-q3",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "single",
+    "prompt": "A legacy system cannot support MFA. The organization restricts it to managed terminals, monitors access, and sets an exception end date. What are these measures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Detective controls only",
+        "rationale": "Restricting terminals is preventive, so not all of them are detective."
+      },
+      {
+        "id": "b",
+        "text": "Deterrent controls",
+        "rationale": "The measures do more than discourage attackers."
+      },
+      {
+        "id": "c",
+        "text": "Compensating controls",
+        "rationale": "They provide alternative protection where the preferred control is not possible."
+      },
+      {
+        "id": "d",
+        "text": "Directive controls",
+        "rationale": "Directive controls tell people what to do; these are alternative safeguards."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "controls-q4",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which are administrative controls? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A quarterly review of user roles by supervisors",
+        "rationale": "Reviews are a managerial process."
+      },
+      {
+        "id": "b",
+        "text": "Mandatory security awareness training",
+        "rationale": "Training is an administrative control."
+      },
+      {
+        "id": "c",
+        "text": "Full-disk encryption on laptops",
+        "rationale": "Encryption is a technical control."
+      },
+      {
+        "id": "d",
+        "text": "A locked cabinet for backup tapes",
+        "rationale": "A lock is a physical control."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "controls-q5",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "single",
+    "prompt": "Why does the library combine a locked door, encryption, and access reviews?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To meet a rule that requires exactly three controls",
+        "rationale": "There is no such rule; the purpose is resilience."
+      },
+      {
+        "id": "b",
+        "text": "So one failed control doesn't leave data exposed",
+        "rationale": "Defense in depth layers different controls to catch failures."
+      },
+      {
+        "id": "c",
+        "text": "Because technical controls never work alone",
+        "rationale": "Technical controls do work, but no single control is enough."
+      },
+      {
+        "id": "d",
+        "text": "To reduce the number of policies needed",
+        "rationale": "Layering usually adds controls rather than removing policies."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "controls-q6",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "boolean",
+    "prompt": "A visible security camera can act as both a deterrent and a detective control.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Its visibility discourages attackers and its recordings detect events."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "One control can serve more than one function."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
         "accessed": "2026-12-09"
       }
     ]

@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.1.3"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8907",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -54,7 +54,7 @@
     "choices": [
       {
         "id": "1",
-        "text": "A password and a proof signed by an enrolled physical security key",
+        "text": "A password and a security key",
         "rationale": "The password is knowledge and the security key demonstrates possession."
       },
       {
@@ -64,7 +64,7 @@
       },
       {
         "id": "3",
-        "text": "A password and another password",
+        "text": "A password and a second, different password",
         "rationale": "Both proofs test knowledge."
       }
     ],
@@ -103,7 +103,7 @@
       },
       {
         "id": "2",
-        "text": "A second unique username for every loan",
+        "text": "A second unique username created separately for every loan request",
         "rationale": "Loan identifiers and account identities are distinct. A second username would not tell the application who is allowed to read the loan."
       }
     ],
@@ -122,6 +122,81 @@
       },
       {
         "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "authn-vs-authz-order",
+    "objectiveIds": [
+      "1.1",
+      "sc-900.1.2.3"
+    ],
+    "type": "single",
+    "prompt": "A user enters a username, then approves a sign-in on an authenticator app, then opens a report they have permission to read. Which step is authentication?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Entering the username",
+        "rationale": "Entering a username is identification: claiming an account."
+      },
+      {
+        "id": "2",
+        "text": "Approving the authenticator prompt",
+        "rationale": "Proving control of an enrolled authenticator is authentication."
+      },
+      {
+        "id": "3",
+        "text": "The system checking whether the report may be opened",
+        "rationale": "Checking permission to perform an action is authorization."
+      }
+    ],
+    "correctIds": [
+      "2"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "authz-after-authn",
+    "objectiveIds": [
+      "1.1",
+      "sc-900.1.2.3"
+    ],
+    "type": "boolean",
+    "prompt": "A successful sign-in means the user can perform every action in every application.",
+    "choices": [
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Authentication proves identity; each application still makes its own authorization decision."
+      },
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Signing in does not grant permissions; authorization rules decide what is allowed."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
         "accessed": "2026-12-09"
       }
     ]

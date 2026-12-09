@@ -1,35 +1,255 @@
 [
   {
-    "id": "network-defenses-check",
+    "id": "network-defenses-q1",
     "objectiveIds": [
       "4.1"
     ],
     "type": "single",
-    "prompt": "What is the best initial way to reduce the exposure of guest wireless users to internal printers and controllers?",
+    "prompt": "Which firewall type tracks connections and automatically allows expected reply traffic?",
     "choices": [
       {
         "id": "a",
-        "text": "Place guests in a dedicated network with restrictive boundary rules",
-        "rationale": "This limits routing and access between guest devices and internal services."
+        "text": "Stateless packet filter",
+        "rationale": "Stateless filters judge each packet alone and need explicit rules for replies."
       },
       {
         "id": "b",
-        "text": "Assign guests a familiar network name",
-        "rationale": "A network name is not an authorization or isolation control."
+        "text": "Stateful firewall",
+        "rationale": "Stateful firewalls track connections and allow matching return traffic."
       },
       {
         "id": "c",
-        "text": "Allow devices to pair by Bluetooth automatically",
-        "rationale": "Automatic pairing does not create a boundary between Wi-Fi networks."
+        "text": "Proxy server",
+        "rationale": "A proxy relays requests on behalf of clients; that is a different function."
+      },
+      {
+        "id": "d",
+        "text": "Web application firewall",
+        "rationale": "A WAF inspects web application traffic for attacks."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-defenses-q2",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "Thousands of compromised devices flood the library's website so patrons cannot reach it. What is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An on-path attack",
+        "rationale": "On-path attacks intercept traffic rather than overwhelming a service."
+      },
+      {
+        "id": "b",
+        "text": "A side-channel attack",
+        "rationale": "Side-channel attacks infer secrets from physical signals."
+      },
+      {
+        "id": "c",
+        "text": "A distributed denial-of-service attack",
+        "rationale": "Many sources overwhelming a service is DDoS."
+      },
+      {
+        "id": "d",
+        "text": "Spoofing",
+        "rationale": "Spoofing fakes an identity; it may be used in DDoS but does not describe the flood."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-defenses-q3",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "A heating controller cannot run endpoint protection software. What is the most appropriate protection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave it as is, because it is not a computer",
+        "rationale": "Connected controllers are networked computers and can be attacked."
+      },
+      {
+        "id": "b",
+        "text": "Segment it and restrict who can reach it",
+        "rationale": "Isolation and monitoring protect devices that cannot run agents."
+      },
+      {
+        "id": "c",
+        "text": "Install antivirus by force, even if it breaks the controller",
+        "rationale": "Breaking a safety-relevant system creates a bigger risk."
+      },
+      {
+        "id": "d",
+        "text": "Connect it directly to the internet for vendor support",
+        "rationale": "Direct internet exposure greatly increases risk."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-defenses-q4",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about IDS and IPS are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An IPS sits inline and can block traffic",
+        "rationale": "Inline placement lets an IPS drop malicious traffic."
+      },
+      {
+        "id": "b",
+        "text": "An IDS alerts without blocking traffic itself",
+        "rationale": "An IDS monitors a copy of traffic and raises alerts."
+      },
+      {
+        "id": "c",
+        "text": "An IDS always prevents attacks automatically",
+        "rationale": "Prevention requires inline placement, which an IDS lacks."
+      },
+      {
+        "id": "d",
+        "text": "Signature detection reliably catches brand-new attacks",
+        "rationale": "New attacks have no signatures yet."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-defenses-q5",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "Which Wi-Fi security option should never be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "WPA3-Personal",
+        "rationale": "WPA3 is the current recommended standard."
+      },
+      {
+        "id": "b",
+        "text": "WPA2 with AES",
+        "rationale": "WPA2-AES is still acceptable where WPA3 is unavailable."
+      },
+      {
+        "id": "c",
+        "text": "WEP",
+        "rationale": "WEP is broken and can be cracked quickly."
+      },
+      {
+        "id": "d",
+        "text": "WPA3-Enterprise",
+        "rationale": "WPA3-Enterprise is the strongest common option."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-defenses-q6",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "boolean",
+    "prompt": "A firewall can stop phishing emails that arrive over allowed ports and trick users into giving passwords.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Firewalls enforce traffic rules and cannot judge whether a permitted email is a lie."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Phishing uses allowed channels; awareness, email filtering, and MFA are needed."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
         "accessed": "2026-12-09"
       }
     ]

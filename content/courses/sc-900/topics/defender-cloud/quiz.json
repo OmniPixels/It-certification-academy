@@ -1,35 +1,261 @@
 [
   {
-    "id": "defender-cloud-check",
+    "id": "defender-cloud-q1",
     "objectiveIds": [
       "sc-900.3.2.2"
     ],
     "type": "single",
-    "prompt": "Which Defender for Cloud capability helps find configuration gaps and track recommendations across supported cloud resources?",
+    "prompt": "What does cloud security posture management (CSPM) do?",
     "choices": [
       {
-        "id": "c",
-        "text": "Single sign-on",
-        "rationale": "SSO reuses authentication and does not identify configuration gaps."
-      },
-      {
         "id": "a",
-        "text": "Cloud Security Posture Management",
-        "rationale": "CSPM assesses configurations, inventories exposure and tracks improvement opportunities."
+        "text": "Encrypts all network traffic between virtual networks",
+        "rationale": "Encryption is handled by other services."
       },
       {
         "id": "b",
-        "text": "A resource lock",
-        "rationale": "A lock restricts specific control-plane actions but does not assess cloud posture."
+        "text": "Assesses resources and recommends fixes",
+        "rationale": "CSPM continuously evaluates posture against standards."
+      },
+      {
+        "id": "c",
+        "text": "Replaces identity management",
+        "rationale": "Identity is managed by Entra ID."
+      },
+      {
+        "id": "d",
+        "text": "Backs up virtual machines",
+        "rationale": "Backup is a separate service."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-cloud-q2",
+    "objectiveIds": [
+      "sc-900.3.2.2"
+    ],
+    "type": "single",
+    "prompt": "A team fixes two of the three recommendations in a security control. What happens to the secure score for that control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It earns two-thirds of the control's maximum points",
+        "rationale": "Points are earned only when the control is fully remediated."
+      },
+      {
+        "id": "b",
+        "text": "It earns no points until all are fixed",
+        "rationale": "Controls award points only when every recommendation is remediated."
+      },
+      {
+        "id": "c",
+        "text": "It earns double points",
+        "rationale": "There is no bonus."
+      },
+      {
+        "id": "d",
+        "text": "The control is removed",
+        "rationale": "Controls remain until fixed."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-cloud-q3",
+    "objectiveIds": [
+      "sc-900.3.2.3"
+    ],
+    "type": "single",
+    "prompt": "Which standard does Defender for Cloud apply by default?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "PCI DSS for card payment data",
+        "rationale": "PCI DSS can be added but is not the default."
+      },
+      {
+        "id": "b",
+        "text": "ISO 27001",
+        "rationale": "ISO 27001 can be added."
+      },
+      {
+        "id": "c",
+        "text": "The Microsoft cloud security benchmark",
+        "rationale": "MCSB is the default standard."
+      },
+      {
+        "id": "d",
+        "text": "HIPAA",
+        "rationale": "HIPAA can be added for relevant organizations."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-cloud-q4",
+    "objectiveIds": [
+      "sc-900.3.2.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which are Defender for Cloud workload protection plans? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Defender for Servers",
+        "rationale": "Protects Windows and Linux machines."
+      },
+      {
+        "id": "b",
+        "text": "Defender for Storage",
+        "rationale": "Detects threats to storage accounts."
+      },
+      {
+        "id": "c",
+        "text": "Defender for Containers",
+        "rationale": "Protects container environments."
+      },
+      {
+        "id": "d",
+        "text": "Defender for Spreadsheets",
+        "rationale": "Not a Defender plan."
+      },
+      {
+        "id": "e",
+        "text": "Defender for Printers",
+        "rationale": "Not a Defender plan."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-cloud-q5",
+    "objectiveIds": [
+      "sc-900.3.2.1"
+    ],
+    "type": "single",
+    "prompt": "An organization wants one tool to assess posture across Azure, AWS, and on-premises servers. What should it use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Bastion",
+        "rationale": "Bastion provides VM access."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft Defender for Cloud",
+        "rationale": "It covers multi-cloud and hybrid resources."
+      },
+      {
+        "id": "c",
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault stores secrets."
+      },
+      {
+        "id": "d",
+        "text": "Network security groups on every subnet",
+        "rationale": "NSGs filter Azure network traffic."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "defender-cloud-q6",
+    "objectiveIds": [
+      "sc-900.3.2.2"
+    ],
+    "type": "boolean",
+    "prompt": "Foundational CSPM capabilities in Defender for Cloud are available at no additional cost.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Foundational CSPM, including secure score, is free."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Foundational CSPM is free; Defender CSPM and plans are paid."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
         "accessed": "2026-12-09"
       }
     ]

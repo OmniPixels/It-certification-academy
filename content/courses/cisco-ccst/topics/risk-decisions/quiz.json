@@ -1,36 +1,256 @@
 [
   {
-    "id": "risk-decisions-check",
+    "id": "risk-decisions-q1",
     "objectiveIds": [
       "cisco-ccst.4.3"
     ],
     "type": "single",
-    "prompt": "Who should accept a remaining business risk after controls are assessed?",
+    "prompt": "An asset is worth $50,000 and one incident would destroy 20% of its value. The incident is expected twice a year. What is the ALE?",
     "choices": [
       {
-        "id": "c",
-        "text": "The tool that assigned its severity",
-        "rationale": "This does not address the evidence in the scenario. Acceptance is an accountable business decision made at the proper authority level."
-      },
-      {
         "id": "a",
-        "text": "The designated risk owner with authority for the affected service",
-        "rationale": "Acceptance is an accountable business decision made at the proper authority level."
+        "text": "$10,000",
+        "rationale": "$10,000 is the single loss expectancy; it still needs multiplying by the ARO."
       },
       {
         "id": "b",
-        "text": "The first person to see the ticket",
-        "rationale": "This does not meet the requirement in the scenario. Acceptance is an accountable business decision made at the proper authority level."
+        "text": "$20,000",
+        "rationale": "SLE = $50,000 × 0.2 = $10,000, and ALE = $10,000 × 2 = $20,000."
+      },
+      {
+        "id": "c",
+        "text": "$100,000",
+        "rationale": "This multiplies the asset value by the ARO and ignores the exposure factor."
+      },
+      {
+        "id": "d",
+        "text": "$5,000",
+        "rationale": "This divides by the ARO instead of multiplying."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-decisions-q2",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "single",
+    "prompt": "A business buys cyber insurance to cover breach response costs. Which treatment is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Avoid",
+        "rationale": "Avoidance stops the risky activity entirely."
+      },
+      {
+        "id": "b",
+        "text": "Accept",
+        "rationale": "Acceptance tolerates the risk without shifting its costs."
+      },
+      {
+        "id": "c",
+        "text": "Transfer",
+        "rationale": "Insurance shifts some financial impact to another party."
+      },
+      {
+        "id": "d",
+        "text": "Mitigate",
+        "rationale": "Mitigation reduces likelihood or impact with controls."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-decisions-q3",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "single",
+    "prompt": "A control costs $12,000 per year and reduces ALE from $15,000 to $5,000. Is it cost-effective?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, because the residual ALE is not zero",
+        "rationale": "Few controls eliminate risk entirely; the comparison is cost versus reduction."
+      },
+      {
+        "id": "b",
+        "text": "No, because it saves $10,000 but costs $12,000",
+        "rationale": "The control costs more each year than the loss it removes."
+      },
+      {
+        "id": "c",
+        "text": "Yes, because any reduction in ALE is worthwhile",
+        "rationale": "A control can cost more than the risk it reduces."
+      },
+      {
+        "id": "d",
+        "text": "Yes, because $12,000 is less than the original $15,000",
+        "rationale": "The right comparison is the reduction of $10,000, not the original ALE."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-decisions-q4",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about risk acceptance are correct? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It should be documented and approved by someone with authority",
+        "rationale": "Acceptance is a formal decision, not an oversight."
+      },
+      {
+        "id": "b",
+        "text": "It should have a review date",
+        "rationale": "Risks change, so accepted risks need periodic review."
+      },
+      {
+        "id": "c",
+        "text": "It means the risk can be ignored until an incident happens",
+        "rationale": "Ignoring a risk is not acceptance."
+      },
+      {
+        "id": "d",
+        "text": "Any technician may accept any risk on the organization's behalf",
+        "rationale": "Acceptance belongs to the risk owner or management."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-decisions-q5",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "single",
+    "prompt": "What does a risk register record?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only those risks that have already caused a reported security incident",
+        "rationale": "Registers track potential risks, not just past incidents."
+      },
+      {
+        "id": "b",
+        "text": "Passwords for systems with high risk",
+        "rationale": "Credentials do not belong in a risk register."
+      },
+      {
+        "id": "c",
+        "text": "Each risk's score, owner, and treatment",
+        "rationale": "The register makes risk decisions trackable and auditable."
+      },
+      {
+        "id": "d",
+        "text": "The list of approved software",
+        "rationale": "That is a software inventory or allowlist."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "risk-decisions-q6",
+    "objectiveIds": [
+      "cisco-ccst.4.3"
+    ],
+    "type": "boolean",
+    "prompt": "Transferring a risk to an insurer also transfers the organization's responsibility to customers and regulators.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Financial impact may be shared, but accountability remains with the organization."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "The organization remains responsible even when costs are partly covered by another party."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Service Trust Portal and privacy principles</title>
+  <desc id="d">The Service Trust Portal offers certifications and standards, audit reports and white papers, industry and regional resources, organization resources and My Library. Microsoft's six privacy principles: control, transparency, security, strong legal protections, no content-based targeting, and benefits to you.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="20" width="350" height="362" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="195" y="48" font-size="15" font-weight="bold">Service Trust Portal</text>
+    <g font-size="12">
+      <rect x="38" y="64" width="314" height="56" rx="8" fill="#dbe6f6"/><text x="195" y="86" font-weight="bold">Certifications, regulations, standards</text><text x="195" y="106" font-size="11">ISO 27001 · ISO 27018 · SOC 1/2/3 · FedRAMP · GDPR</text>
+      <rect x="38" y="128" width="314" height="56" rx="8" fill="#dbe6f6"/><text x="195" y="150" font-weight="bold">Reports, white papers, artifacts</text><text x="195" y="170" font-size="11">independent audit reports, pen test summaries</text>
+      <rect x="38" y="192" width="152" height="56" rx="8" fill="#dbe6f6"/><text x="114" y="214" font-weight="bold">Industry and</text><text x="114" y="232" font-weight="bold">regional</text>
+      <rect x="200" y="192" width="152" height="56" rx="8" fill="#dbe6f6"/><text x="276" y="214" font-weight="bold">Resources for</text><text x="276" y="232" font-weight="bold">your organization</text>
+      <rect x="38" y="256" width="314" height="50" rx="8" fill="#fbe7cf"/><text x="195" y="278" font-weight="bold">My Library</text><text x="195" y="296" font-size="11">save documents · update notifications</text>
+    </g>
+    <text x="195" y="334" font-size="12">use for due diligence and auditor evidence</text>
+    <text x="195" y="356" font-size="11" fill="#5d566b">many documents require sign-in</text>
+    <rect x="390" y="20" width="310" height="362" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="545" y="48" font-size="15" font-weight="bold">Six privacy principles</text>
+    <g font-size="13" font-weight="bold">
+      <rect x="406" y="66" width="135" height="90" rx="10" fill="#d8efe3"/><text x="473" y="116">Control</text>
+      <rect x="549" y="66" width="135" height="90" rx="10" fill="#d8efe3"/><text x="616" y="116">Transparency</text>
+      <rect x="406" y="164" width="135" height="90" rx="10" fill="#d8efe3"/><text x="473" y="214">Security</text>
+      <rect x="549" y="164" width="135" height="90" rx="10" fill="#d8efe3"/><text x="616" y="204">Strong legal</text><text x="616" y="222">protections</text>
+      <rect x="406" y="262" width="135" height="90" rx="10" fill="#d8efe3"/><text x="473" y="302">No content-</text><text x="473" y="320">based targeting</text>
+      <rect x="549" y="262" width="135" height="90" rx="10" fill="#d8efe3"/><text x="616" y="302">Benefits</text><text x="616" y="320">to you</text>
+    </g>
+  </g>
+</svg>

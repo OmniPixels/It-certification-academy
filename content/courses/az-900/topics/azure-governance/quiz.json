@@ -1,35 +1,262 @@
 [
   {
-    "id": "azure-governance-check",
+    "id": "azure-governance-q1",
     "objectiveIds": [
       "az-900.3.2.2"
     ],
     "type": "single",
-    "prompt": "Which feature can deny some deployments in an unapproved Azure region?",
+    "prompt": "An organization must prevent anyone from creating resources outside two approved regions. What should it use?",
     "choices": [
       {
+        "id": "a",
+        "text": "A resource lock",
+        "rationale": "Locks prevent deletion or change, not creation in regions."
+      },
+      {
         "id": "b",
-        "text": "A delete lock",
-        "rationale": "A delete lock blocks deletion at its scope and does not enforce region selection."
+        "text": "Azure Policy with a Deny effect",
+        "rationale": "A Deny policy blocks noncompliant deployments."
       },
       {
         "id": "c",
-        "text": "Purview classification",
-        "rationale": "Classification describes or labels data and does not enforce the deployment region."
+        "text": "Azure RBAC Reader role",
+        "rationale": "Reader prevents all changes, not just unapproved regions."
       },
       {
-        "id": "a",
-        "text": "Azure Policy with an appropriate deny effect",
-        "rationale": "Policy can evaluate a configuration against organizational rules as requests are processed."
+        "id": "d",
+        "text": "Microsoft Purview",
+        "rationale": "Purview governs data, not deployment rules."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-governance-q2",
+    "objectiveIds": [
+      "az-900.3.2.3"
+    ],
+    "type": "single",
+    "prompt": "A Delete lock is applied to a database. What can authorized users still do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delete the database",
+        "rationale": "The lock blocks deletion."
+      },
+      {
+        "id": "b",
+        "text": "Read and modify it",
+        "rationale": "A Delete lock allows changes but not deletion."
+      },
+      {
+        "id": "c",
+        "text": "Nothing at all",
+        "rationale": "Reading and changing are still allowed."
+      },
+      {
+        "id": "d",
+        "text": "Only rename the subscription",
+        "rationale": "The lock applies to the database."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-governance-q3",
+    "objectiveIds": [
+      "az-900.3.2.1"
+    ],
+    "type": "single",
+    "prompt": "What is the main purpose of Microsoft Purview in Azure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Estimating resource costs",
+        "rationale": "That is the pricing calculator."
+      },
+      {
+        "id": "b",
+        "text": "Managing virtual network routes",
+        "rationale": "That is networking."
+      },
+      {
+        "id": "c",
+        "text": "Discovering and governing data",
+        "rationale": "Purview maps, classifies, and governs data across sources."
+      },
+      {
+        "id": "d",
+        "text": "Creating virtual machines",
+        "rationale": "That is compute."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-governance-q4",
+    "objectiveIds": [
+      "az-900.3.2.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are Azure Policy effects? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Deny",
+        "rationale": "Blocks a noncompliant request."
+      },
+      {
+        "id": "b",
+        "text": "Audit",
+        "rationale": "Allows the request and flags noncompliance."
+      },
+      {
+        "id": "c",
+        "text": "Modify",
+        "rationale": "Adds or changes properties such as tags."
+      },
+      {
+        "id": "d",
+        "text": "Encrypt",
+        "rationale": "Encryption is not a policy effect."
+      },
+      {
+        "id": "e",
+        "text": "Delete user",
+        "rationale": "Policy does not delete identities."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-governance-q5",
+    "objectiveIds": [
+      "az-900.3.2.2",
+      "az-900.3.2.3"
+    ],
+    "type": "single",
+    "prompt": "A subscription Owner tries to create a VM in a region blocked by a Deny policy. What happens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It succeeds because Owners have full access",
+        "rationale": "Policy applies regardless of role."
+      },
+      {
+        "id": "b",
+        "text": "The request is blocked by the policy",
+        "rationale": "Deny effects apply even to Owners."
+      },
+      {
+        "id": "c",
+        "text": "A Delete lock is added automatically",
+        "rationale": "Policy denials do not add locks."
+      },
+      {
+        "id": "d",
+        "text": "The VM is created in a different region automatically",
+        "rationale": "Azure does not relocate requests."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-governance-q6",
+    "objectiveIds": [
+      "az-900.3.2.3"
+    ],
+    "type": "boolean",
+    "prompt": "A ReadOnly lock prevents both modifying and deleting a resource.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "ReadOnly blocks changes and deletion."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "ReadOnly is the stricter lock type."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-networking-recall",
+    "id": "azure-networking-card1",
     "conceptId": "azure-networking",
-    "prompt": "What must be verified after adding a private endpoint?",
-    "answer": "Client DNS and network reachability, service access permissions, and whether public network access remains enabled."
+    "prompt": "What is an Azure virtual network?",
+    "answer": "A private network in Azure, scoped to one region, that can be divided into subnets."
+  },
+  {
+    "id": "azure-networking-card2",
+    "conceptId": "azure-networking",
+    "prompt": "What does peering do?",
+    "answer": "Connects two virtual networks privately over the Microsoft backbone."
+  },
+  {
+    "id": "azure-networking-card3",
+    "conceptId": "azure-networking",
+    "prompt": "VPN Gateway versus ExpressRoute?",
+    "answer": "VPN Gateway: encrypted tunnel over the internet. ExpressRoute: private connection via a provider."
+  },
+  {
+    "id": "azure-networking-card4",
+    "conceptId": "azure-networking",
+    "prompt": "What is a private endpoint?",
+    "answer": "A network interface with a private IP in your VNet that connects privately to an Azure service."
+  },
+  {
+    "id": "azure-networking-card5",
+    "conceptId": "azure-networking",
+    "prompt": "What does Azure DNS do?",
+    "answer": "Hosts public and private DNS zones for name resolution; it does not register domains."
   }
 ]

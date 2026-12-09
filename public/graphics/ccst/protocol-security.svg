@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" role="img" aria-labelledby="t d">
+  <title id="t">Insecure protocols and their secure replacements</title>
+  <desc id="d">Telnet 23 is replaced by SSH 22, HTTP 80 by HTTPS 443, FTP 20 and 21 by SFTP 22 or FTPS, SNMP v1 and v2c by SNMPv3, POP3 110 and IMAP 143 by 995 and 993, and LDAP 389 by LDAPS 636.</desc>
+  <rect width="700" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <text x="175" y="40" font-size="18" font-weight="bold" fill="#b23b3b">Cleartext (avoid)</text>
+    <text x="525" y="40" font-size="18" font-weight="bold" fill="#2e7d5b">Encrypted (use)</text>
+    <g font-size="16">
+      <rect x="60" y="58" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="86">Telnet · TCP 23</text>
+      <rect x="410" y="58" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="86">SSH · TCP 22</text>
+      <rect x="60" y="112" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="140">HTTP · TCP 80</text>
+      <rect x="410" y="112" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="140">HTTPS · TCP 443</text>
+      <rect x="60" y="166" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="194">FTP · TCP 20, 21</text>
+      <rect x="410" y="166" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="194">SFTP 22 · FTPS 990</text>
+      <rect x="60" y="220" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="248">SNMP v1/v2c · UDP 161</text>
+      <rect x="410" y="220" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="248">SNMPv3 · UDP 161</text>
+      <rect x="60" y="274" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="302">POP3 110 · IMAP 143</text>
+      <rect x="410" y="274" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="302">POP3S 995 · IMAPS 993</text>
+      <rect x="60" y="328" width="230" height="44" rx="10" fill="#f9d9d9" stroke="#b23b3b"/><text x="175" y="356">LDAP · TCP 389</text>
+      <rect x="410" y="328" width="230" height="44" rx="10" fill="#d8efe3" stroke="#2e7d5b"/><text x="525" y="356">LDAPS · TCP 636</text>
+    </g>
+    <g stroke="#9879d2" stroke-width="3">
+      <path d="M298 80 H398"/><path d="M298 134 H398"/><path d="M298 188 H398"/><path d="M298 242 H398"/><path d="M298 296 H398"/><path d="M298 350 H398"/>
+    </g>
+    <g fill="#9879d2">
+      <path d="M396 74 L408 80 L396 86Z"/><path d="M396 128 L408 134 L396 140Z"/><path d="M396 182 L408 188 L396 194Z"/><path d="M396 236 L408 242 L396 248Z"/><path d="M396 290 L408 296 L396 302Z"/><path d="M396 344 L408 350 L396 356Z"/>
+    </g>
+  </g>
+</svg>

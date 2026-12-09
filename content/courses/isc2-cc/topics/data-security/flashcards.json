@@ -1,8 +1,32 @@
 [
   {
-    "id": "data-security-recall",
+    "id": "data-security-card1",
     "conceptId": "data-security",
-    "prompt": "Why is hashing different from encryption?",
-    "answer": "Hashing computes a digest for comparison. Encryption protects content with a transformation intended to be reversible using appropriate key material."
+    "prompt": "What are the stages of the data lifecycle?",
+    "answer": "Create, store, use, share, archive, and destroy."
+  },
+  {
+    "id": "data-security-card2",
+    "conceptId": "data-security",
+    "prompt": "Compare symmetric and asymmetric encryption.",
+    "answer": "Symmetric uses one shared key and is fast; asymmetric uses public and private keys for key exchange and signatures."
+  },
+  {
+    "id": "data-security-card3",
+    "conceptId": "data-security",
+    "prompt": "What does a hash provide?",
+    "answer": "A fixed-size, one-way digest used to check integrity."
+  },
+  {
+    "id": "data-security-card4",
+    "conceptId": "data-security",
+    "prompt": "What are the three sanitization levels?",
+    "answer": "Clear, purge, and destroy."
+  },
+  {
+    "id": "data-security-card5",
+    "conceptId": "data-security",
+    "prompt": "What do digital signatures provide?",
+    "answer": "Integrity, authenticity, and non-repudiation."
   }
 ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "cloud-benefits-recall",
+    "id": "cloud-benefits-card1",
     "conceptId": "cloud-benefits",
-    "prompt": "How does elasticity relate to scalability?",
-    "answer": "Scalability is the capacity to handle more work. Elasticity adjusts provisioned capacity as demand changes."
+    "prompt": "What is high availability?",
+    "answer": "Keeping a service accessible for the maximum possible time despite component failures."
+  },
+  {
+    "id": "cloud-benefits-card2",
+    "conceptId": "cloud-benefits",
+    "prompt": "What is an SLA?",
+    "answer": "A service-level agreement stating Microsoft's uptime commitment and the credits if it is missed."
+  },
+  {
+    "id": "cloud-benefits-card3",
+    "conceptId": "cloud-benefits",
+    "prompt": "Vertical versus horizontal scaling?",
+    "answer": "Vertical changes the size of a resource; horizontal changes the number of instances."
+  },
+  {
+    "id": "cloud-benefits-card4",
+    "conceptId": "cloud-benefits",
+    "prompt": "What is elasticity?",
+    "answer": "Automatic scaling of resources up or down in response to demand."
+  },
+  {
+    "id": "cloud-benefits-card5",
+    "conceptId": "cloud-benefits",
+    "prompt": "What two kinds of predictability does the cloud offer?",
+    "answer": "Performance predictability and cost predictability."
   }
 ]

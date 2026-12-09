@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Library network defenses</title>
+  <desc id="d">Internet traffic passes a stateful firewall and inline IPS; an IDS gets a copy. Zones hold staff devices, WPA3 guest Wi-Fi, and an isolated IoT and building control segment. Callouts list DDoS, on-path and spoofing with defenses.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="30" width="130" height="50" rx="25" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="85" y="61" font-size="15" font-weight="bold">Internet</text>
+    <path d="M150 55 H190" stroke="#35215d" stroke-width="3"/>
+    <rect x="190" y="30" width="150" height="50" rx="10" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="265" y="52" font-size="14" font-weight="bold">Stateful firewall</text>
+    <text x="265" y="70" font-size="12">default deny</text>
+    <path d="M340 55 H370" stroke="#35215d" stroke-width="3"/>
+    <rect x="370" y="30" width="120" height="50" rx="10" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="430" y="52" font-size="14" font-weight="bold">IPS</text>
+    <text x="430" y="70" font-size="12">inline, blocks</text>
+    <rect x="530" y="30" width="170" height="50" rx="10" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="615" y="52" font-size="14" font-weight="bold">IDS</text>
+    <text x="615" y="70" font-size="12">copy of traffic, alerts</text>
+    <path d="M490 55 H530" stroke="#2f5d9e" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M430 80 V110 M110 110 H610 M110 110 V130 M360 110 V130 M610 110 V130" stroke="#9879d2" stroke-width="3" fill="none"/>
+    <g font-size="13">
+      <rect x="20" y="130" width="180" height="90" rx="12" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="110" y="160" font-size="15" font-weight="bold">Staff zone</text><text x="110" y="182">managed devices</text><text x="110" y="202">host firewalls</text>
+      <rect x="270" y="130" width="180" height="90" rx="12" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="360" y="160" font-size="15" font-weight="bold">Guest Wi-Fi</text><text x="360" y="182">WPA3, isolated</text><text x="360" y="202">internet only</text>
+      <rect x="520" y="130" width="180" height="90" rx="12" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="610" y="160" font-size="15" font-weight="bold">IoT / ICS zone</text><text x="610" y="182">cameras, HVAC, locks</text><text x="610" y="202">no default passwords</text>
+    </g>
+    <rect x="20" y="245" width="680" height="135" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="360" y="270" font-size="15" font-weight="bold">Common attacks and defenses</text>
+    <g font-size="13">
+      <rect x="40" y="285" width="200" height="80" rx="10" fill="#f9d9d9"/>
+      <text x="140" y="310" font-weight="bold">DDoS flood</text><text x="140" y="332">provider protection,</text><text x="140" y="350">rate limits, redundancy</text>
+      <rect x="260" y="285" width="200" height="80" rx="10" fill="#fbe7cf"/>
+      <text x="360" y="310" font-weight="bold">On-path</text><text x="360" y="332">TLS, VPN, certificate</text><text x="360" y="350">checks, secure Wi-Fi</text>
+      <rect x="480" y="285" width="200" height="80" rx="10" fill="#dbe6f6"/>
+      <text x="580" y="310" font-weight="bold">Spoofing</text><text x="580" y="332">ingress filtering,</text><text x="580" y="350">ARP and DHCP checks</text>
+    </g>
+  </g>
+</svg>

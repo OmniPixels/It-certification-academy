@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.2.1"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisa.gov/resources-tools/resources/secure-by-design",
+      "accessed": "2026-12-09"
     }
   ]
 }

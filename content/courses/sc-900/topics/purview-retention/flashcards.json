@@ -1,8 +1,32 @@
 [
   {
-    "id": "purview-retention-recall",
+    "id": "purview-retention-card1",
     "conceptId": "purview-retention",
-    "prompt": "How do broad retention policies and retention labels differ?",
-    "answer": "A policy typically applies across configured locations. A label attaches behavior to selected items."
+    "prompt": "What do retention settings do?",
+    "answer": "Retain content for a period, delete it after a period, or both."
+  },
+  {
+    "id": "purview-retention-card2",
+    "conceptId": "purview-retention",
+    "prompt": "Retention policy versus retention label?",
+    "answer": "Policies apply to whole locations; labels apply to individual items and can mark records."
+  },
+  {
+    "id": "purview-retention-card3",
+    "conceptId": "purview-retention",
+    "prompt": "What is an auto-apply label policy?",
+    "answer": "A policy that automatically applies retention labels based on content conditions."
+  },
+  {
+    "id": "purview-retention-card4",
+    "conceptId": "purview-retention",
+    "prompt": "What is a regulatory record?",
+    "answer": "The strictest record type; its label can't be removed and settings can't be relaxed."
+  },
+  {
+    "id": "purview-retention-card5",
+    "conceptId": "purview-retention",
+    "prompt": "What is disposition review?",
+    "answer": "A review at the end of retention where approvers decide to delete, extend, or relabel items."
   }
 ]

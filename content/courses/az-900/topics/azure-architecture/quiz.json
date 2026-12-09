@@ -1,35 +1,256 @@
 [
   {
-    "id": "azure-architecture-check",
+    "id": "azure-architecture-q1",
     "objectiveIds": [
-      "az-900.2.1.6"
+      "az-900.2.1.2"
     ],
     "type": "single",
-    "prompt": "What scope is designed to organize multiple Azure subscriptions under common governance?",
+    "prompt": "What is an availability zone?",
     "choices": [
       {
+        "id": "a",
+        "text": "A separate Azure account for each country",
+        "rationale": "Zones are physical locations, not accounts."
+      },
+      {
         "id": "b",
-        "text": "A resource group",
-        "rationale": "Resource groups exist inside subscriptions."
+        "text": "A physically separate location within a region",
+        "rationale": "Each zone has independent power, cooling, and networking."
       },
       {
         "id": "c",
-        "text": "An availability zone",
-        "rationale": "A zone is a physical resiliency boundary, not a governance container."
+        "text": "A group of subscriptions",
+        "rationale": "That describes a management group."
       },
       {
-        "id": "a",
-        "text": "A management group",
-        "rationale": "Management groups can group subscriptions and propagate governance."
+        "id": "d",
+        "text": "A logical container for resources",
+        "rationale": "That describes a resource group."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-architecture-q2",
+    "objectiveIds": [
+      "az-900.2.1.4"
+    ],
+    "type": "single",
+    "prompt": "A project team wants to delete every resource for a finished pilot at once. How should the resources have been organized?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Spread across several subscriptions",
+        "rationale": "That makes bulk deletion harder."
+      },
+      {
+        "id": "b",
+        "text": "Together in one resource group",
+        "rationale": "Deleting a resource group removes all its resources."
+      },
+      {
+        "id": "c",
+        "text": "In a region pair",
+        "rationale": "Region pairs concern disaster recovery."
+      },
+      {
+        "id": "d",
+        "text": "In the root management group",
+        "rationale": "Management groups contain subscriptions, not resources directly."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-architecture-q3",
+    "objectiveIds": [
+      "az-900.2.1.7"
+    ],
+    "type": "single",
+    "prompt": "What is the correct order of the Azure hierarchy from top to bottom?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Subscriptions, management groups, resources, resource groups",
+        "rationale": "Management groups sit above subscriptions."
+      },
+      {
+        "id": "b",
+        "text": "Resource groups, subscriptions, management groups, resources",
+        "rationale": "The order is reversed."
+      },
+      {
+        "id": "c",
+        "text": "Management groups, subscriptions, resource groups, resources",
+        "rationale": "Each level contains the one below."
+      },
+      {
+        "id": "d",
+        "text": "Resources, resource groups, subscriptions, management groups",
+        "rationale": "That is bottom to top."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-architecture-q4",
+    "objectiveIds": [
+      "az-900.2.1.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which statements about region pairs are true? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Platform updates roll out to one region of a pair at a time",
+        "rationale": "Staggering reduces the risk of both failing together."
+      },
+      {
+        "id": "b",
+        "text": "One region in each pair is prioritized for recovery in a broad outage",
+        "rationale": "Pairs support faster recovery."
+      },
+      {
+        "id": "c",
+        "text": "Paired regions are in the same datacenter",
+        "rationale": "Pairs are usually at least 300 miles apart."
+      },
+      {
+        "id": "d",
+        "text": "Every region in the world has a pair",
+        "rationale": "Some newer regions have no pair."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-architecture-q5",
+    "objectiveIds": [
+      "az-900.2.1.5",
+      "az-900.2.1.6"
+    ],
+    "type": "single",
+    "prompt": "An organization wants separate invoices for each department and one policy applied to all of them. What should it use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One resource group per department",
+        "rationale": "Resource groups are not billing boundaries."
+      },
+      {
+        "id": "b",
+        "text": "Departmental subscriptions under a management group",
+        "rationale": "Subscriptions separate billing; a management group policy is inherited."
+      },
+      {
+        "id": "c",
+        "text": "A sovereign region for each department",
+        "rationale": "Sovereign regions serve legal isolation needs."
+      },
+      {
+        "id": "d",
+        "text": "One availability zone per department",
+        "rationale": "Zones provide resilience, not billing separation."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-architecture-q6",
+    "objectiveIds": [
+      "az-900.2.1.4"
+    ],
+    "type": "boolean",
+    "prompt": "A resource can belong to more than one resource group at the same time.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Each resource belongs to exactly one resource group."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "A resource is in one resource group at a time, though it can be moved."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Azure management tools and Resource Manager</title>
+  <desc id="d">Portal, Cloud Shell, CLI and PowerShell, SDKs and APIs, and ARM or Bicep templates all send requests to Azure Resource Manager, which checks identity, RBAC and Policy before deploying resources. Azure Arc extends management to servers and clusters outside Azure.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="12">
+      <rect x="20" y="20" width="125" height="64" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/><text x="82" y="46" font-weight="bold">Azure portal</text><text x="82" y="66">web console</text>
+      <rect x="158" y="20" width="125" height="64" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/><text x="220" y="46" font-weight="bold">Cloud Shell</text><text x="220" y="66">Bash or PowerShell</text>
+      <rect x="296" y="20" width="125" height="64" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/><text x="358" y="46" font-weight="bold">CLI / PowerShell</text><text x="358" y="66">az · New-AzVM</text>
+      <rect x="434" y="20" width="125" height="64" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/><text x="496" y="46" font-weight="bold">SDKs, REST</text><text x="496" y="66">apps and tools</text>
+      <rect x="572" y="20" width="128" height="64" rx="10" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/><text x="636" y="46" font-weight="bold">IaC templates</text><text x="636" y="66">ARM JSON, Bicep</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2"><path d="M82 84 L300 130 M220 84 L320 130 M358 84 V130 M496 84 L400 130 M636 84 L420 130"/></g>
+    <rect x="200" y="130" width="320" height="86" rx="14" fill="#35215d"/>
+    <text x="360" y="160" font-size="16" font-weight="bold" fill="#ffffff">Azure Resource Manager</text>
+    <text x="360" y="184" font-size="12" fill="#ffffff">authenticate (Entra ID) → RBAC → Policy</text>
+    <text x="360" y="202" font-size="12" fill="#ffffff">declarative · idempotent · dependencies</text>
+    <path d="M360 216 V246" stroke="#35215d" stroke-width="3"/>
+    <g font-size="12">
+      <rect x="40" y="246" width="300" height="60" rx="10" fill="#dbe6f6"/><text x="190" y="272" font-weight="bold">Azure resources</text><text x="190" y="292">VMs · web apps · storage · databases</text>
+      <rect x="380" y="246" width="300" height="60" rx="10" fill="#d8efe3"/><text x="530" y="272" font-weight="bold">Azure Arc-enabled resources</text><text x="530" y="292">appear and are governed like Azure</text>
+    </g>
+    <path d="M360 230 L530 246" stroke="#2e7d5b" stroke-width="2"/>
+    <rect x="380" y="320" width="300" height="62" rx="10" fill="#ffffff" stroke="#2e7d5b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="530" y="346" font-size="12" font-weight="bold">On-premises · edge · other clouds</text>
+    <text x="530" y="366" font-size="12">servers · Kubernetes · SQL Server</text>
+    <path d="M530 306 V320" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="190" y="346" font-size="12">One control plane: a portal click</text>
+    <text x="190" y="366" font-size="12">and a script make the same request</text>
+  </g>
+</svg>

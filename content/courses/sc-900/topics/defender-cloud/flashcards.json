@@ -1,8 +1,32 @@
 [
   {
-    "id": "defender-cloud-recall",
+    "id": "defender-cloud-card1",
     "conceptId": "defender-cloud",
-    "prompt": "What is the difference between posture management and workload protection?",
-    "answer": "Posture management evaluates configuration and exposure. Workload protection adds defenses and detections for supported running resources."
+    "prompt": "What is Defender for Cloud?",
+    "answer": "A cloud-native application protection platform combining DevSecOps, CSPM, and workload protection."
+  },
+  {
+    "id": "defender-cloud-card2",
+    "conceptId": "defender-cloud",
+    "prompt": "What is CSPM?",
+    "answer": "Cloud security posture management: continuous assessment of resources against standards with recommendations."
+  },
+  {
+    "id": "defender-cloud-card3",
+    "conceptId": "defender-cloud",
+    "prompt": "How is the secure score earned?",
+    "answer": "Each security control earns its points only when all its recommendations are remediated."
+  },
+  {
+    "id": "defender-cloud-card4",
+    "conceptId": "defender-cloud",
+    "prompt": "What is the default standard in Defender for Cloud?",
+    "answer": "The Microsoft cloud security benchmark."
+  },
+  {
+    "id": "defender-cloud-card5",
+    "conceptId": "defender-cloud",
+    "prompt": "Name three Defender plans.",
+    "answer": "Defender for Servers, Storage, Databases, Containers, App Service, Key Vault."
   }
 ]

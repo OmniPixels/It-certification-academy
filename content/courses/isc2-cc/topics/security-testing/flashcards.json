@@ -1,8 +1,32 @@
 [
   {
-    "id": "security-testing-recall",
+    "id": "security-testing-card1",
     "conceptId": "security-testing",
-    "prompt": "What is the purpose of purple teaming?",
-    "answer": "Bring offensive simulation and defensive operations teams together to improve and validate monitoring and response."
+    "prompt": "How does a vulnerability scan differ from a penetration test?",
+    "answer": "A scan identifies suspected weaknesses; a pen test attempts exploitation to show impact."
+  },
+  {
+    "id": "security-testing-card2",
+    "conceptId": "security-testing",
+    "prompt": "What are CVE and CVSS?",
+    "answer": "CVE is an identifier for a known vulnerability; CVSS scores its technical severity from 0 to 10."
+  },
+  {
+    "id": "security-testing-card3",
+    "conceptId": "security-testing",
+    "prompt": "Compare SAST and DAST.",
+    "answer": "SAST inspects code without running it; DAST tests the running application."
+  },
+  {
+    "id": "security-testing-card4",
+    "conceptId": "security-testing",
+    "prompt": "What do red, blue, and purple teams do?",
+    "answer": "Red simulates attackers, blue defends, purple combines both to improve defenses."
+  },
+  {
+    "id": "security-testing-card5",
+    "conceptId": "security-testing",
+    "prompt": "What must exist before any security test?",
+    "answer": "Written authorization and rules of engagement defining scope and limits."
   }
 ]

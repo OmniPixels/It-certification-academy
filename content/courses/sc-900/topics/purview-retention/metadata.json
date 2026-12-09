@@ -6,8 +6,8 @@
     "sc-900.4.3.5",
     "sc-900.4.3.6"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -16,6 +16,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/purview/retention",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/records-management",
       "accessed": "2026-12-09"
     }
   ]

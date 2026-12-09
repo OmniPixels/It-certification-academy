@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.5.4"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 9,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks",
+      "accessed": "2026-12-09"
     }
   ]
 }

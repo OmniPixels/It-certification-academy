@@ -4,5 +4,17 @@
     "conceptId": "accountability",
     "prompt": "What does accounting add to AAA?",
     "answer": "Records of access activity and outcomes that support auditing and investigation."
+  },
+  {
+    "id": "non-repudiation",
+    "conceptId": "accountability",
+    "prompt": "What is non-repudiation?",
+    "answer": "Evidence strong enough that a person cannot credibly deny an action, such as a digital signature tied to an individual key."
+  },
+  {
+    "id": "shared-accounts",
+    "conceptId": "accountability",
+    "prompt": "Why do shared accounts weaken accountability?",
+    "answer": "Several people can act under one account, so records cannot show which individual acted."
   }
 ]

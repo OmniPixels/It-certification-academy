@@ -1,35 +1,261 @@
 [
   {
-    "id": "purview-information-protection-check",
+    "id": "purview-information-protection-q1",
+    "objectiveIds": [
+      "sc-900.4.3.1"
+    ],
+    "type": "single",
+    "prompt": "Which classification method uses machine learning to recognize content such as resumes or contracts?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sensitive information types",
+        "rationale": "These match patterns such as card numbers."
+      },
+      {
+        "id": "b",
+        "text": "Trainable classifiers",
+        "rationale": "They learn to recognize content by its nature."
+      },
+      {
+        "id": "c",
+        "text": "Exact data match",
+        "rationale": "EDM matches exact values from a database."
+      },
+      {
+        "id": "d",
+        "text": "Retention labels",
+        "rationale": "Retention labels govern how long content is kept."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-information-protection-q2",
     "objectiveIds": [
       "sc-900.4.3.2"
     ],
     "type": "single",
-    "prompt": "Which tool is best for reviewing relevant labeling and data-protection activity across supported locations?",
+    "prompt": "An administrator wants to see which users copied labeled files to USB drives in the last week. Which tool should they use?",
     "choices": [
       {
-        "id": "c",
-        "text": "Azure Advisor",
-        "rationale": "Advisor produces Azure resource recommendations rather than Purview labeling activity."
-      },
-      {
         "id": "a",
-        "text": "Activity explorer",
-        "rationale": "It presents activity events for supported Purview data-protection contexts."
+        "text": "Content explorer",
+        "rationale": "It shows where content is, not what was done with it."
       },
       {
         "id": "b",
-        "text": "Content explorer",
-        "rationale": "It primarily shows classified content and where it is found."
+        "text": "Activity explorer",
+        "rationale": "It shows actions on labeled content, such as copying to USB."
+      },
+      {
+        "id": "c",
+        "text": "Compliance Manager",
+        "rationale": "That tracks compliance controls."
+      },
+      {
+        "id": "d",
+        "text": "Service Trust Portal",
+        "rationale": "That provides Microsoft's compliance documents."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-information-protection-q3",
+    "objectiveIds": [
+      "sc-900.4.3.3"
+    ],
+    "type": "single",
+    "prompt": "What makes sensitivity label protection persistent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It only works inside SharePoint",
+        "rationale": "Labels travel with content beyond SharePoint."
+      },
+      {
+        "id": "b",
+        "text": "The label travels with the content",
+        "rationale": "Label metadata and encryption stay with the file or email."
+      },
+      {
+        "id": "c",
+        "text": "It expires after one day",
+        "rationale": "Labels do not expire on their own."
+      },
+      {
+        "id": "d",
+        "text": "It requires the file to stay on a single device",
+        "rationale": "Protection persists wherever the file goes."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-information-protection-q4",
+    "objectiveIds": [
+      "sc-900.4.3.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which locations can DLP policies protect? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exchange email",
+        "rationale": "Email is a DLP location."
+      },
+      {
+        "id": "b",
+        "text": "Teams chat and channel messages",
+        "rationale": "Teams is a DLP location."
+      },
+      {
+        "id": "c",
+        "text": "Windows and macOS devices",
+        "rationale": "Endpoint DLP protects devices."
+      },
+      {
+        "id": "d",
+        "text": "Physical paper files in a cabinet",
+        "rationale": "DLP protects digital content."
+      },
+      {
+        "id": "e",
+        "text": "Azure virtual network routes",
+        "rationale": "Not a DLP location."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-information-protection-q5",
+    "objectiveIds": [
+      "sc-900.4.3.3"
+    ],
+    "type": "single",
+    "prompt": "A label policy should make users explain why they lower a document's label from Confidential to General. Which setting fits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Default label",
+        "rationale": "That sets the starting label."
+      },
+      {
+        "id": "b",
+        "text": "Require justification to downgrade",
+        "rationale": "Users must explain removing or lowering a label."
+      },
+      {
+        "id": "c",
+        "text": "Auto-labeling",
+        "rationale": "That applies labels automatically."
+      },
+      {
+        "id": "d",
+        "text": "Content explorer roles",
+        "rationale": "Those control viewing access."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-information-protection-q6",
+    "objectiveIds": [
+      "sc-900.4.3.3"
+    ],
+    "type": "boolean",
+    "prompt": "Sensitivity labels can apply encryption to documents and emails.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Labels can encrypt content so only authorized users can open it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Encryption is a key label capability."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
         "accessed": "2026-12-09"
       }
     ]

@@ -1,8 +1,32 @@
 [
   {
-    "id": "endpoint-updates-recall",
+    "id": "endpoint-updates-card1",
     "conceptId": "endpoint-updates",
-    "prompt": "A deployment job reports success. What verifies that the update actually took effect?",
-    "answer": "Check the installed version and test a representative task after restart. Installation evidence and an operational check verify the update and resulting behavior."
+    "prompt": "List the six steps of patch management.",
+    "answer": "Inventory, monitor, assess and prioritize, test, deploy, and verify."
+  },
+  {
+    "id": "endpoint-updates-card2",
+    "conceptId": "endpoint-updates",
+    "prompt": "What is the CISA KEV catalog?",
+    "answer": "A list of vulnerabilities known to be actively exploited, used to prioritize patching."
+  },
+  {
+    "id": "endpoint-updates-card3",
+    "conceptId": "endpoint-updates",
+    "prompt": "What factors determine patch priority?",
+    "answer": "Active exploitation, internet exposure, asset value, and severity such as CVSS."
+  },
+  {
+    "id": "endpoint-updates-card4",
+    "conceptId": "endpoint-updates",
+    "prompt": "What should you do with an end-of-life system that cannot be replaced yet?",
+    "answer": "Isolate it, restrict access, remove internet access, monitor it, and document the accepted risk."
+  },
+  {
+    "id": "endpoint-updates-card5",
+    "conceptId": "endpoint-updates",
+    "prompt": "What is a zero-day?",
+    "answer": "A vulnerability exploited before a patch exists; use mitigations until a fix is released."
   }
 ]

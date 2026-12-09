@@ -11,8 +11,8 @@
     "az-900.2.1.6",
     "az-900.2.1.7"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -20,11 +20,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+      "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+      "url": "https://learn.microsoft.com/en-us/azure/governance/management-groups/overview",
       "accessed": "2026-12-09"
     }
   ]

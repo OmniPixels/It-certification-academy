@@ -1,8 +1,32 @@
 [
   {
-    "id": "cloud-computing-recall",
+    "id": "cloud-computing-card1",
     "conceptId": "cloud-computing",
-    "prompt": "What does consumption-based pricing measure?",
-    "answer": "Actual metered usage, such as requests, compute time, storage or other billable service activity."
+    "prompt": "What is cloud computing?",
+    "answer": "Delivery of computing services, such as servers, storage, and software, over the internet on demand."
+  },
+  {
+    "id": "cloud-computing-card2",
+    "conceptId": "cloud-computing",
+    "prompt": "What does the customer always own under shared responsibility?",
+    "answer": "Information and data, devices, and accounts and identities."
+  },
+  {
+    "id": "cloud-computing-card3",
+    "conceptId": "cloud-computing",
+    "prompt": "Compare public, private, and hybrid cloud.",
+    "answer": "Public is provider-run and shared; private serves one organization; hybrid connects both."
+  },
+  {
+    "id": "cloud-computing-card4",
+    "conceptId": "cloud-computing",
+    "prompt": "What is the difference between CapEx and OpEx?",
+    "answer": "CapEx is up-front spending on physical assets; OpEx is ongoing spending on services as used."
+  },
+  {
+    "id": "cloud-computing-card5",
+    "conceptId": "cloud-computing",
+    "prompt": "What is serverless?",
+    "answer": "Running code or logic without managing servers, typically billed per execution."
   }
 ]

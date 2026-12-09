@@ -10,8 +10,8 @@
     "az-900.2.3.5",
     "az-900.2.3.6"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 9,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -20,6 +20,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
       "accessed": "2026-12-09"
     }
   ]

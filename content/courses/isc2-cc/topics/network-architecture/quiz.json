@@ -1,35 +1,261 @@
 [
   {
-    "id": "network-architecture-check",
+    "id": "network-architecture-q1",
     "objectiveIds": [
       "4.2"
     ],
     "type": "single",
-    "prompt": "Two VLANs route freely to one another. What additional step best enforces their intended isolation?",
+    "prompt": "Where should a public-facing web server usually be placed?",
     "choices": [
       {
         "id": "a",
-        "text": "Apply restrictive inter-VLAN traffic rules and verify them",
-        "rationale": "Routing needs boundary policy that permits only approved flows."
+        "text": "In a DMZ (screened subnet)",
+        "rationale": "A DMZ separates internet-facing services from internal data."
       },
       {
         "id": "b",
-        "text": "Rename each VLAN",
-        "rationale": "Names help documentation and do not change routing behavior."
+        "text": "On the staff workstation network",
+        "rationale": "Staff networks should not host internet-facing services."
       },
       {
         "id": "c",
-        "text": "Move both groups onto an unmanaged switch in one network",
-        "rationale": "Combining them removes the intended logical boundary."
+        "text": "In the same segment as the restricted database",
+        "rationale": "A compromised web server would then reach the data directly."
+      },
+      {
+        "id": "d",
+        "text": "In the management zone",
+        "rationale": "Management zones hold admin interfaces only."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-architecture-q2",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "single",
+    "prompt": "A network team creates VLANs for kiosks and staff but routes freely between them. What is missing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Additional VLANs for every individual department",
+        "rationale": "More VLANs without policy add no protection."
+      },
+      {
+        "id": "b",
+        "text": "Routed policy between the VLANs",
+        "rationale": "VLANs separate broadcast domains; a firewall or ACL must control routed flows."
+      },
+      {
+        "id": "c",
+        "text": "Faster switches",
+        "rationale": "Speed is unrelated to segmentation."
+      },
+      {
+        "id": "d",
+        "text": "A second internet connection",
+        "rationale": "Redundancy does not control internal flows."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-architecture-q3",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "single",
+    "prompt": "Which statement best describes Zero Trust?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Everything inside the firewall is trusted",
+        "rationale": "That is perimeter-based trust, which Zero Trust rejects."
+      },
+      {
+        "id": "b",
+        "text": "Verify every request, every time",
+        "rationale": "Zero Trust decides access per request and assumes breach."
+      },
+      {
+        "id": "c",
+        "text": "Remove all firewalls",
+        "rationale": "Zero Trust still uses enforcement points."
+      },
+      {
+        "id": "d",
+        "text": "Trust devices that connect over VPN",
+        "rationale": "A VPN connection alone does not establish trust."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-architecture-q4",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which measures limit lateral movement after one workstation is compromised? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Network segmentation with policy between zones",
+        "rationale": "Attackers cannot reach other zones freely."
+      },
+      {
+        "id": "b",
+        "text": "Micro-segmentation between workloads",
+        "rationale": "Fine-grained rules block movement within a zone."
+      },
+      {
+        "id": "c",
+        "text": "Admin access only through a jump host with MFA",
+        "rationale": "Stolen workstation credentials alone cannot reach admin interfaces."
+      },
+      {
+        "id": "d",
+        "text": "A flat network so monitoring is simpler",
+        "rationale": "Flat networks allow easy lateral movement."
+      },
+      {
+        "id": "e",
+        "text": "Shared local administrator passwords on all PCs",
+        "rationale": "Shared passwords make spreading easier."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-architecture-q5",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "single",
+    "prompt": "A device fails its health check when connecting to the staff network. What can network access control do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Grant full access and log a warning",
+        "rationale": "That ignores the failed check."
+      },
+      {
+        "id": "b",
+        "text": "Quarantine it until it is fixed",
+        "rationale": "NAC can isolate non-compliant devices until they meet policy."
+      },
+      {
+        "id": "c",
+        "text": "Delete the user's account",
+        "rationale": "NAC acts on the connection, not on identity records."
+      },
+      {
+        "id": "d",
+        "text": "Disable the switch for everyone",
+        "rationale": "That would cause an outage for all users."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "network-architecture-q6",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "boolean",
+    "prompt": "Zero Trust assumes an attacker may already be inside the network.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "\"Assume breach\" is a core Zero Trust principle."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Zero Trust explicitly assumes breach."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
         "accessed": "2026-12-09"
       }
     ]

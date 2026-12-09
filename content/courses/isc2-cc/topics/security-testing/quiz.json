@@ -1,35 +1,261 @@
 [
   {
-    "id": "security-testing-check",
+    "id": "security-testing-q1",
     "objectiveIds": [
       "5.5"
     ],
     "type": "single",
-    "prompt": "A team wants to find risky code constructs before an application runs. Which method fits?",
+    "prompt": "What does a penetration test do that a vulnerability scan does not?",
     "choices": [
       {
+        "id": "a",
+        "text": "Lists software versions on hosts",
+        "rationale": "Scanners already identify versions."
+      },
+      {
         "id": "b",
-        "text": "Dynamic application testing",
-        "rationale": "Dynamic testing observes a running application."
+        "text": "Attempts exploitation within limits",
+        "rationale": "Pen testers try to exploit weaknesses to show real impact."
       },
       {
         "id": "c",
-        "text": "A business continuity tabletop",
-        "rationale": "A tabletop tests decisions through discussion and does not analyze source code."
+        "text": "Runs without any authorization",
+        "rationale": "Both require authorization."
       },
       {
-        "id": "a",
-        "text": "Static analysis",
-        "rationale": "Static analysis examines code or other artifacts without running the application."
+        "id": "d",
+        "text": "Guarantees that no vulnerabilities remain",
+        "rationale": "No test can guarantee that."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-testing-q2",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "single",
+    "prompt": "Two flaws are found: CVSS 9.8 on an isolated lab PC, and CVSS 6.5 being actively exploited on the public website. Which is usually fixed first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The 9.8 flaw, because the score is higher",
+        "rationale": "Severity is one factor; exposure and exploitation matter too."
+      },
+      {
+        "id": "b",
+        "text": "The exploited flaw on the website",
+        "rationale": "Active exploitation and internet exposure raise its priority."
+      },
+      {
+        "id": "c",
+        "text": "Neither, until the next quarterly patch cycle",
+        "rationale": "Actively exploited, exposed flaws need prompt action."
+      },
+      {
+        "id": "d",
+        "text": "Whichever was found first",
+        "rationale": "Discovery order does not determine risk."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-testing-q3",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "single",
+    "prompt": "Which approach reviews source code without running the application?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Static analysis (SAST)",
+        "rationale": "Static analysis inspects code or artifacts without executing them."
+      },
+      {
+        "id": "b",
+        "text": "Dynamic analysis (DAST)",
+        "rationale": "DAST tests the running application."
+      },
+      {
+        "id": "c",
+        "text": "Penetration testing",
+        "rationale": "Pen testing attacks running systems."
+      },
+      {
+        "id": "d",
+        "text": "Red teaming",
+        "rationale": "Red teams simulate attackers against live defenses."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-testing-q4",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which belong in rules of engagement? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Systems in scope and testing times",
+        "rationale": "Scope prevents testing the wrong systems."
+      },
+      {
+        "id": "b",
+        "text": "Stop conditions and emergency contacts",
+        "rationale": "Testers need to halt safely if something goes wrong."
+      },
+      {
+        "id": "c",
+        "text": "How results will be handled and shared",
+        "rationale": "Findings are sensitive and need controlled distribution."
+      },
+      {
+        "id": "d",
+        "text": "Permission to test any partner network found",
+        "rationale": "Scope must be explicit; partners need their own authorization."
+      },
+      {
+        "id": "e",
+        "text": "A requirement to publish findings online",
+        "rationale": "Publishing findings could expose the organization."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-testing-q5",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "single",
+    "prompt": "An employee wants to scan the company network on a weekend \"to help.\" What is missing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A faster scanner",
+        "rationale": "The tool is not the issue."
+      },
+      {
+        "id": "b",
+        "text": "Written authorization and scope",
+        "rationale": "Testing without permission may be illegal and disruptive."
+      },
+      {
+        "id": "c",
+        "text": "A larger monitor",
+        "rationale": "Equipment is irrelevant."
+      },
+      {
+        "id": "d",
+        "text": "A red team uniform",
+        "rationale": "Appearance does not provide authorization."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-testing-q6",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "boolean",
+    "prompt": "A purple team combines red and blue perspectives to improve detection.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Purple teaming shares attacker and defender insights to measure and improve defenses."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is the definition of purple teaming."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
         "accessed": "2026-12-09"
       }
     ]

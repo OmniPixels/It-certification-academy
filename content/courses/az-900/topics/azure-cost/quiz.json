@@ -1,35 +1,255 @@
 [
   {
-    "id": "azure-cost-check",
+    "id": "azure-cost-q1",
     "objectiveIds": [
       "az-900.3.1.2"
     ],
     "type": "single",
-    "prompt": "Which tool is best for modeling Azure spend before deploying a planned service?",
+    "prompt": "A library wants to compare the cost of keeping its servers on premises with moving them to Azure. Which tool should it use?",
     "choices": [
       {
-        "id": "c",
-        "text": "Microsoft Purview",
-        "rationale": "Purview addresses data governance and compliance capabilities."
-      },
-      {
         "id": "a",
-        "text": "The Azure pricing calculator",
-        "rationale": "It estimates cost from planned services, configurations and consumption."
+        "text": "Pricing calculator",
+        "rationale": "It estimates Azure resource costs but does not compare with on-premises."
       },
       {
         "id": "b",
+        "text": "TCO calculator",
+        "rationale": "It compares on-premises costs with Azure."
+      },
+      {
+        "id": "c",
+        "text": "Azure Policy",
+        "rationale": "Policy governs resource rules."
+      },
+      {
+        "id": "d",
         "text": "Azure Service Health",
-        "rationale": "It reports relevant Azure service events and planned maintenance."
+        "rationale": "Service Health reports Azure incidents."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-cost-q2",
+    "objectiveIds": [
+      "az-900.3.1.3"
+    ],
+    "type": "single",
+    "prompt": "What happens by default when spending reaches a Cost Management budget?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All resources are deleted",
+        "rationale": "Budgets never delete resources."
+      },
+      {
+        "id": "b",
+        "text": "The subscription is disabled",
+        "rationale": "Budgets do not disable subscriptions by default."
+      },
+      {
+        "id": "c",
+        "text": "An alert is sent",
+        "rationale": "Budgets notify; stopping resources needs configured automation."
+      },
+      {
+        "id": "d",
+        "text": "Prices are automatically lowered",
+        "rationale": "Budgets do not change prices."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-cost-q3",
+    "objectiveIds": [
+      "az-900.3.1.1"
+    ],
+    "type": "single",
+    "prompt": "Which data transfer is generally free in Azure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Data coming into Azure",
+        "rationale": "Ingress is generally not charged."
+      },
+      {
+        "id": "b",
+        "text": "Data leaving Azure to the internet",
+        "rationale": "Egress is charged."
+      },
+      {
+        "id": "c",
+        "text": "Data moving between regions",
+        "rationale": "Inter-region transfer is charged."
+      },
+      {
+        "id": "d",
+        "text": "Data sent to another cloud provider",
+        "rationale": "That is egress and charged."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-cost-q4",
+    "objectiveIds": [
+      "az-900.3.1.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which are good uses of tags? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Grouping costs by department in cost analysis",
+        "rationale": "Tags allow cost reporting by any label."
+      },
+      {
+        "id": "b",
+        "text": "Identifying development resources to shut down at night",
+        "rationale": "Automation can target tagged resources."
+      },
+      {
+        "id": "c",
+        "text": "Encrypting data in storage accounts",
+        "rationale": "Tags are labels, not security controls."
+      },
+      {
+        "id": "d",
+        "text": "Replacing role-based access control",
+        "rationale": "Tags do not grant permissions."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-cost-q5",
+    "objectiveIds": [
+      "az-900.3.1.1"
+    ],
+    "type": "single",
+    "prompt": "After deleting a test VM, charges continue. What is a likely reason?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Deleted VMs are billed for a year",
+        "rationale": "Billing stops for the VM itself."
+      },
+      {
+        "id": "b",
+        "text": "Its disks or public IP were left behind",
+        "rationale": "Related resources can remain and keep billing."
+      },
+      {
+        "id": "c",
+        "text": "Tags always cost money",
+        "rationale": "Tags are free."
+      },
+      {
+        "id": "d",
+        "text": "The pricing calculator is still open",
+        "rationale": "Estimates do not generate charges."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-cost-q6",
+    "objectiveIds": [
+      "az-900.3.1.4"
+    ],
+    "type": "boolean",
+    "prompt": "Resources automatically inherit tags from their resource group.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Inheritance requires a policy or manual tagging."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Tags are not inherited unless a policy applies them."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
         "accessed": "2026-12-09"
       }
     ]

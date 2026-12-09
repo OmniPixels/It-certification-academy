@@ -1,36 +1,256 @@
 [
   {
-    "id": "endpoint-diagnostics-check",
+    "id": "endpoint-diagnostics-q1",
     "objectiveIds": [
       "cisco-ccst.3.2"
     ],
     "type": "single",
-    "prompt": "Which tool checks whether the name resolves to the expected IP address?",
+    "prompt": "A user can ping 8.8.8.8 but cannot open any website by name. Where is the problem most likely?",
     "choices": [
       {
         "id": "a",
-        "text": "Nslookup",
-        "rationale": "Nslookup tests DNS resolution directly."
+        "text": "The network cable",
+        "rationale": "A working ping to an external IP shows the physical link is fine."
       },
       {
         "id": "b",
-        "text": "An antivirus scan",
-        "rationale": "This does not meet the requirement in the scenario. Nslookup tests DNS resolution directly."
+        "text": "The default gateway",
+        "rationale": "Reaching an external IP means traffic is leaving through the gateway."
       },
       {
         "id": "c",
-        "text": "A file permissions listing",
-        "rationale": "This does not address the evidence in the scenario. Nslookup tests DNS resolution directly."
+        "text": "Name resolution (DNS)",
+        "rationale": "Routing works, so failing only by name points to DNS."
+      },
+      {
+        "id": "d",
+        "text": "The local TCP/IP stack",
+        "rationale": "The stack must be working for the external ping to succeed."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-diagnostics-q2",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "single",
+    "prompt": "Which Windows command shows active connections and listening ports along with the owning process ID?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ipconfig /all",
+        "rationale": "This shows adapter configuration, not connections."
+      },
+      {
+        "id": "b",
+        "text": "tracert",
+        "rationale": "This shows the router hops to a destination."
+      },
+      {
+        "id": "c",
+        "text": "netstat -ano",
+        "rationale": "The -a, -n, and -o options list all connections and listeners numerically with PIDs."
+      },
+      {
+        "id": "d",
+        "text": "nslookup",
+        "rationale": "This queries DNS records."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-diagnostics-q3",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "single",
+    "prompt": "Every PC uses internal DNS except one, whose DNS server is set manually to an unfamiliar public address. What should the technician suspect first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A normal ISP change that will fix itself",
+        "rationale": "An ISP change would not single out one PC's manual setting."
+      },
+      {
+        "id": "b",
+        "text": "Malware or unauthorized tampering with network settings",
+        "rationale": "Changing DNS to redirect traffic is a common malware technique."
+      },
+      {
+        "id": "c",
+        "text": "A failed DHCP lease",
+        "rationale": "A failed lease produces a 169.254 address, not a specific DNS server."
+      },
+      {
+        "id": "d",
+        "text": "A faulty network cable",
+        "rationale": "A cable fault would not change the DNS server setting."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-diagnostics-q4",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which netstat findings on a reception workstation deserve investigation? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A process listening on TCP 4444 that no one recognizes",
+        "rationale": "Workstations rarely need to listen on unusual ports, and 4444 is common in attack tools."
+      },
+      {
+        "id": "b",
+        "text": "An ESTABLISHED connection to the company file server on TCP 445",
+        "rationale": "Connections to known internal servers on expected ports are normal."
+      },
+      {
+        "id": "c",
+        "text": "Repeated connections from svchosts.exe to an overseas address",
+        "rationale": "A misspelled system process name making outbound connections is a red flag."
+      },
+      {
+        "id": "d",
+        "text": "A connection to the company proxy on its usual port",
+        "rationale": "Traffic to an approved proxy is expected."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-diagnostics-q5",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "single",
+    "prompt": "Which command checks the path and each router hop to a destination?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "arp -a",
+        "rationale": "This lists the local ARP cache."
+      },
+      {
+        "id": "b",
+        "text": "tracert or traceroute",
+        "rationale": "These list every hop toward the destination with timing."
+      },
+      {
+        "id": "c",
+        "text": "ipconfig /renew",
+        "rationale": "This requests a new DHCP lease."
+      },
+      {
+        "id": "d",
+        "text": "getmac",
+        "rationale": "This lists adapter MAC addresses."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-diagnostics-q6",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "boolean",
+    "prompt": "A failed ping always means the destination host is offline.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Many firewalls block ICMP, so a host can be up while ping fails."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "ICMP may be blocked; test the actual service port, for example with Test-NetConnection."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+        "accessed": "2026-12-09"
       }
     ]
   }

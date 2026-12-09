@@ -14,12 +14,12 @@
       },
       {
         "id": "2",
-        "text": "A successful sign-in with no activity details",
+        "text": "A successful sign-in event recorded with no details of later activity",
         "rationale": "The sign-in alone does not establish what the account did."
       },
       {
         "id": "3",
-        "text": "A list of roles allowed to write",
+        "text": "A list of roles that are allowed to write to library records",
         "rationale": "It shows who could change the record, not who made the request."
       }
     ],

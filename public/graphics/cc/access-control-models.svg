@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Four access control models</title>
+  <desc id="d">DAC: an owner shares a file. MAC: a label is compared with a clearance and users cannot override it. RBAC: users are assigned roles that carry permissions. ABAC: a policy engine evaluates user, resource, action and context attributes.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="13">
+      <rect x="20" y="20" width="330" height="170" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="185" y="48" font-size="17" font-weight="bold">DAC: owner decides</text>
+      <rect x="50" y="70" width="100" height="50" rx="8" fill="#dbe6f6"/><text x="100" y="100">File owner</text>
+      <path d="M150 95 H210" stroke="#2f5d9e" stroke-width="3"/><path d="M208 89 L218 95 L208 101Z" fill="#2f5d9e"/>
+      <text x="183" y="85" font-size="11">grants read</text>
+      <rect x="220" y="70" width="100" height="50" rx="8" fill="#dbe6f6"/><text x="270" y="100">Colleague</text>
+      <text x="185" y="160">flexible, risk of over-sharing</text>
+      <rect x="370" y="20" width="330" height="170" rx="14" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+      <text x="535" y="48" font-size="17" font-weight="bold">MAC: central labels</text>
+      <rect x="400" y="70" width="120" height="50" rx="8" fill="#f9d9d9"/><text x="460" y="92">Document</text><text x="460" y="110" font-weight="bold">Confidential</text>
+      <text x="535" y="100" font-size="16" font-weight="bold">vs</text>
+      <rect x="555" y="70" width="120" height="50" rx="8" fill="#f9d9d9"/><text x="615" y="92">User clearance</text><text x="615" y="110" font-weight="bold">Secret</text>
+      <text x="535" y="160">users cannot override policy</text>
+      <rect x="20" y="210" width="330" height="170" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="185" y="238" font-size="17" font-weight="bold">RBAC: roles carry rights</text>
+      <rect x="40" y="260" width="80" height="40" rx="8" fill="#d8efe3"/><text x="80" y="285">Users</text>
+      <path d="M120 280 H150" stroke="#2e7d5b" stroke-width="3"/>
+      <rect x="150" y="260" width="90" height="40" rx="8" fill="#d8efe3"/><text x="195" y="285">Role</text>
+      <path d="M240 280 H270" stroke="#2e7d5b" stroke-width="3"/>
+      <rect x="270" y="260" width="70" height="40" rx="8" fill="#d8efe3"/><text x="305" y="285">Rights</text>
+      <text x="185" y="340">e.g. circulation clerk,</text>
+      <text x="185" y="358">inventory worker</text>
+      <rect x="370" y="210" width="330" height="170" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="535" y="238" font-size="17" font-weight="bold">ABAC: attributes + policy</text>
+      <g font-size="12">
+        <rect x="390" y="256" width="135" height="28" rx="6" fill="#fbe7cf"/><text x="457" y="275">user: branch A</text>
+        <rect x="545" y="256" width="135" height="28" rx="6" fill="#fbe7cf"/><text x="612" y="275">resource: internal</text>
+        <rect x="390" y="292" width="135" height="28" rx="6" fill="#fbe7cf"/><text x="457" y="311">action: update</text>
+        <rect x="545" y="292" width="135" height="28" rx="6" fill="#fbe7cf"/><text x="612" y="311">device: compliant</text>
+      </g>
+      <text x="535" y="356" font-weight="bold">policy engine → allow or deny</text>
+    </g>
+  </g>
+</svg>

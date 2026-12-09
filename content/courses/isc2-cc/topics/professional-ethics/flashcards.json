@@ -1,8 +1,32 @@
 [
   {
-    "id": "professional-ethics-recall",
+    "id": "professional-ethics-card1",
     "conceptId": "professional-ethics",
-    "prompt": "How does due diligence support due care?",
-    "answer": "It supplies the investigation, verification, and ongoing review that inform reasonable protective action."
+    "prompt": "What are the four ISC2 canons in order?",
+    "answer": "Protect society and infrastructure; act honorably, honestly, justly, responsibly, and legally; serve principals diligently and competently; advance and protect the profession."
+  },
+  {
+    "id": "professional-ethics-card2",
+    "conceptId": "professional-ethics",
+    "prompt": "Which canon wins when canons conflict?",
+    "answer": "Generally the earlier canon in the list."
+  },
+  {
+    "id": "professional-ethics-card3",
+    "conceptId": "professional-ethics",
+    "prompt": "What is due diligence?",
+    "answer": "Sustained effort to investigate, verify, and monitor the facts that support protective decisions (\"knowing\")."
+  },
+  {
+    "id": "professional-ethics-card4",
+    "conceptId": "professional-ethics",
+    "prompt": "What is due care?",
+    "answer": "Taking reasonable protective action given foreseeable risk (\"doing\")."
+  },
+  {
+    "id": "professional-ethics-card5",
+    "conceptId": "professional-ethics",
+    "prompt": "Why does authorization matter ethically?",
+    "answer": "Security actions such as testing or accessing data are only appropriate when explicitly permitted and within scope."
   }
 ]

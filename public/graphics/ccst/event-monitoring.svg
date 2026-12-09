@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">From events to incidents</title>
+  <desc id="d">Millions of events are filtered by the SIEM into hundreds of alerts. Triage separates false positives from true positives, and a few incidents are escalated with a severity rating.</desc>
+  <rect width="720" height="420" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <path d="M40 40 H460 L380 140 H120 Z" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="250" y="72" font-size="17" font-weight="bold">Events: millions</text>
+    <text x="250" y="96" font-size="13">logs · endpoints · network · cloud</text>
+    <text x="250" y="122" font-size="12">collected by the SIEM</text>
+    <path d="M120 150 H380 L330 240 H170 Z" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="250" y="182" font-size="17" font-weight="bold">Alerts: hundreds</text>
+    <text x="250" y="206" font-size="13">rules and correlation</text>
+    <path d="M170 250 H330 L295 330 H205 Z" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="250" y="282" font-size="16" font-weight="bold">Incidents: few</text>
+    <text x="250" y="304" font-size="12">true positives</text>
+    <path d="M250 330 V362" stroke="#35215d" stroke-width="3"/><path d="M244 360 L250 372 L256 360Z"/>
+    <rect x="130" y="372" width="240" height="36" rx="10" fill="#35215d"/>
+    <text x="250" y="396" font-size="14" font-weight="bold" fill="#ffffff">Escalate with severity</text>
+    <path d="M330 195 C 400 195, 420 240, 440 260" stroke="#5d566b" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+    <text x="455" y="280" font-size="12" text-anchor="start">false positives closed,</text>
+    <text x="455" y="296" font-size="12" text-anchor="start">noisy rules tuned</text>
+    <rect x="490" y="40" width="210" height="210" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="595" y="66" font-size="15" font-weight="bold">Triage questions</text>
+    <g font-size="13" text-anchor="start">
+      <text x="506" y="96">1 What happened?</text>
+      <text x="506" y="124">2 Which asset and user?</text>
+      <text x="506" y="152">3 Is it real? Corroborate</text>
+      <text x="506" y="180">4 How severe?</text>
+      <text x="506" y="208">5 Still happening?</text>
+      <text x="506" y="236" font-size="12" fill="#5d566b">Unsure? Escalate.</text>
+    </g>
+  </g>
+</svg>

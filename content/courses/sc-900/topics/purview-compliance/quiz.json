@@ -1,35 +1,261 @@
 [
   {
-    "id": "purview-compliance-check",
+    "id": "purview-compliance-q1",
+    "objectiveIds": [
+      "sc-900.4.2.2"
+    ],
+    "type": "single",
+    "prompt": "In Compliance Manager, what is an assessment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A single firewall rule",
+        "rationale": "Not related."
+      },
+      {
+        "id": "b",
+        "text": "A grouping of controls from one standard or regulation",
+        "rationale": "Assessments are built from templates such as ISO 27001."
+      },
+      {
+        "id": "c",
+        "text": "A user's sign-in risk level",
+        "rationale": "That is ID Protection."
+      },
+      {
+        "id": "d",
+        "text": "A sensitivity label",
+        "rationale": "Labels classify content."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-compliance-q2",
     "objectiveIds": [
       "sc-900.4.2.3"
     ],
     "type": "single",
-    "prompt": "What does a higher compliance score directly indicate?",
+    "prompt": "Which improvement action type usually earns the most compliance score points?",
     "choices": [
       {
+        "id": "a",
+        "text": "Corrective and discretionary",
+        "rationale": "These earn the fewest points."
+      },
+      {
         "id": "b",
-        "text": "Legal certification for every regulation",
-        "rationale": "A compliance score does not establish legal status."
+        "text": "Detective and discretionary",
+        "rationale": "Lower than preventive mandatory."
       },
       {
         "id": "c",
-        "text": "Fewer successful network connections",
-        "rationale": "The score does not measure network traffic."
+        "text": "Preventive and mandatory",
+        "rationale": "These reduce risk most reliably."
       },
       {
-        "id": "a",
-        "text": "Progress on scored improvement actions within the relevant assessment context",
-        "rationale": "The score reflects the tool’s assessment and scoring model."
+        "id": "d",
+        "text": "Corrective and mandatory",
+        "rationale": "Preventive actions are weighted higher."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-compliance-q3",
+    "objectiveIds": [
+      "sc-900.4.2.2"
+    ],
+    "type": "single",
+    "prompt": "A Compliance Manager control for physical datacenter security is already marked complete. Why?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The customer completed it during setup",
+        "rationale": "Customers don't manage Microsoft's datacenters."
+      },
+      {
+        "id": "b",
+        "text": "It is a Microsoft-managed control",
+        "rationale": "Microsoft implements and tests controls for its own services."
+      },
+      {
+        "id": "c",
+        "text": "Controls complete automatically after 30 days",
+        "rationale": "There is no such rule."
+      },
+      {
+        "id": "d",
+        "text": "It was deleted from the assessment",
+        "rationale": "Completed controls remain."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-compliance-q4",
+    "objectiveIds": [
+      "sc-900.4.2.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are key elements of Compliance Manager? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Controls",
+        "rationale": "Requirements from regulations or standards."
+      },
+      {
+        "id": "b",
+        "text": "Assessments",
+        "rationale": "Groupings of controls for a standard."
+      },
+      {
+        "id": "c",
+        "text": "Improvement actions",
+        "rationale": "Guidance and tracking for meeting controls."
+      },
+      {
+        "id": "d",
+        "text": "Playbooks",
+        "rationale": "Playbooks belong to Microsoft Sentinel."
+      },
+      {
+        "id": "e",
+        "text": "Safe Links",
+        "rationale": "That is Defender for Office 365."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-compliance-q5",
+    "objectiveIds": [
+      "sc-900.4.2.3"
+    ],
+    "type": "single",
+    "prompt": "A board member asks whether a 100 percent compliance score guarantees GDPR compliance. What is the best answer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, Microsoft guarantees it",
+        "rationale": "Microsoft makes no such guarantee."
+      },
+      {
+        "id": "b",
+        "text": "No, it measures adopted risk-reducing controls",
+        "rationale": "The score helps prioritize and track, not certify compliance."
+      },
+      {
+        "id": "c",
+        "text": "Yes, if the score is above 90 percent",
+        "rationale": "No threshold guarantees compliance."
+      },
+      {
+        "id": "d",
+        "text": "No, because scores only cover Azure",
+        "rationale": "Scores cover Microsoft 365 and more."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "purview-compliance-q6",
+    "objectiveIds": [
+      "sc-900.4.2.1"
+    ],
+    "type": "boolean",
+    "prompt": "The Microsoft Purview portal brings data security, data governance, and risk and compliance solutions together.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "The portal is the unified place for Purview solutions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "These solutions are unified in the Purview portal."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager",
         "accessed": "2026-12-09"
       }
     ]

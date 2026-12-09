@@ -5,8 +5,8 @@
   "objectives": [
     "4.2"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -15,6 +15,10 @@
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.cisa.gov/zero-trust-maturity-model",
       "accessed": "2026-12-09"
     }
   ]

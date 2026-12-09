@@ -1,36 +1,256 @@
 [
   {
-    "id": "threat-recognition-check",
+    "id": "threat-recognition-q1",
     "objectiveIds": [
       "cisco-ccst.1.2"
     ],
     "type": "single",
-    "prompt": "A caller posing as support asks a worker to disclose a sign-in code. What is the best first action?",
+    "prompt": "Malware spreads across a network by exploiting a vulnerability, with no user opening a file. What type is it?",
     "choices": [
       {
+        "id": "a",
+        "text": "Worm",
+        "rationale": "A worm self-propagates across networks by exploiting vulnerabilities without user interaction."
+      },
+      {
         "id": "b",
-        "text": "Read the code to confirm the ticket",
-        "rationale": "This does not meet the requirement in the scenario. Independent verification avoids trusting the communication channel chosen by the caller."
+        "text": "Virus",
+        "rationale": "A virus needs a host file or program to be run or shared before it spreads."
       },
       {
         "id": "c",
-        "text": "Forward the code to the caller by text",
-        "rationale": "This does not address the evidence in the scenario. Independent verification avoids trusting the communication channel chosen by the caller."
+        "text": "Trojan",
+        "rationale": "A Trojan relies on a user installing software that looks legitimate."
       },
       {
-        "id": "a",
-        "text": "End the call and verify through the published help desk number",
-        "rationale": "Independent verification avoids trusting the communication channel chosen by the caller."
+        "id": "d",
+        "text": "Rootkit",
+        "rationale": "A rootkit hides malware and keeps privileged access; it is not defined by how it spreads."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-recognition-q2",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "single",
+    "prompt": "An attacker tries \"Winter2026!\" once against every account in a company, then waits an hour and tries another password. What is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Brute force",
+        "rationale": "Brute force tries many passwords against an account, which would quickly trigger lockouts."
+      },
+      {
+        "id": "b",
+        "text": "Credential stuffing",
+        "rationale": "Credential stuffing reuses specific username and password pairs from another breach."
+      },
+      {
+        "id": "c",
+        "text": "Password spraying",
+        "rationale": "Trying a few common passwords across many accounts, slowly, avoids per-account lockout limits."
+      },
+      {
+        "id": "d",
+        "text": "Session hijacking",
+        "rationale": "Session hijacking steals a token after a user has already signed in."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-recognition-q3",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "single",
+    "prompt": "A caller claims to be from the copier vendor and asks the receptionist to install remote-support software. Which technique is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tailgating",
+        "rationale": "Tailgating means physically following someone through a secured door."
+      },
+      {
+        "id": "b",
+        "text": "Smishing",
+        "rationale": "Smishing uses text messages, not phone calls."
+      },
+      {
+        "id": "c",
+        "text": "Pretexting delivered by phone",
+        "rationale": "The caller invents a believable story, a pretext, over the phone to gain access."
+      },
+      {
+        "id": "d",
+        "text": "DNS poisoning",
+        "rationale": "DNS poisoning alters name resolution records; it does not involve a phone call."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-recognition-q4",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which steps help the clerk respond safely to an urgent emailed payment request that appears to come from the director? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Call the director on a number from the staff directory",
+        "rationale": "Verifying through a separate known channel defeats impersonation."
+      },
+      {
+        "id": "b",
+        "text": "Reply to the email asking if it is genuine",
+        "rationale": "The attacker controls that mailbox and will simply confirm the request."
+      },
+      {
+        "id": "c",
+        "text": "Report the message to IT or security",
+        "rationale": "Reporting lets the team warn others and block the sender."
+      },
+      {
+        "id": "d",
+        "text": "Pay quickly but ask for a receipt",
+        "rationale": "Paying before verifying is exactly what business email compromise relies on."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-recognition-q5",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "single",
+    "prompt": "Which threat actor typically runs long, stealthy campaigns for espionage?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hacktivist",
+        "rationale": "Hacktivists usually want publicity for a cause, which conflicts with staying hidden."
+      },
+      {
+        "id": "b",
+        "text": "Script kiddie",
+        "rationale": "Script kiddies run ready-made tools and rarely sustain long campaigns."
+      },
+      {
+        "id": "c",
+        "text": "Nation-state group",
+        "rationale": "Nation-state groups often conduct advanced persistent threats focused on espionage or disruption."
+      },
+      {
+        "id": "d",
+        "text": "Opportunistic spammer",
+        "rationale": "Spammers favor volume over long-term stealthy access."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "threat-recognition-q6",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "boolean",
+    "prompt": "An attacker placed between a user and a website so they can read or alter traffic is performing an on-path attack.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "On-path attacks, formerly called man-in-the-middle, intercept or modify traffic between two parties."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "This is the definition of an on-path attack."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+        "accessed": "2026-12-09"
       }
     ]
   }

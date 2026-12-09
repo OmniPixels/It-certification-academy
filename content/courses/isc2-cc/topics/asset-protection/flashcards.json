@@ -1,8 +1,32 @@
 [
   {
-    "id": "asset-protection-recall",
+    "id": "asset-protection-card1",
     "conceptId": "asset-protection",
-    "prompt": "Why record end-of-support dates?",
-    "answer": "The organization can plan replacement or an approved mitigation before fixes and vendor assistance end."
+    "prompt": "What should an asset record contain?",
+    "answer": "Identifier, owner, location or tenant, sensitivity, version, and support status."
+  },
+  {
+    "id": "asset-protection-card2",
+    "conceptId": "asset-protection",
+    "prompt": "What is a configuration baseline?",
+    "answer": "The approved, documented configuration for a class of assets."
+  },
+  {
+    "id": "asset-protection-card3",
+    "conceptId": "asset-protection",
+    "prompt": "What is configuration drift?",
+    "answer": "When a system no longer matches its approved baseline."
+  },
+  {
+    "id": "asset-protection-card4",
+    "conceptId": "asset-protection",
+    "prompt": "What are the steps of change management?",
+    "answer": "Request, assess, approve, test, implement with rollback, and review."
+  },
+  {
+    "id": "asset-protection-card5",
+    "conceptId": "asset-protection",
+    "prompt": "What should happen when an asset is retired?",
+    "answer": "Revoke credentials, sanitize media, transfer records, remove jobs and monitoring, and update the inventory."
   }
 ]

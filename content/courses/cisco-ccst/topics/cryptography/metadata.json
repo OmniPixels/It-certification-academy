@@ -5,13 +5,21 @@
   "objectives": [
     "cisco-ccst.1.4"
   ],
-  "minutes": 5,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "accessed": "2026-12-09"
     }
   ]
 }

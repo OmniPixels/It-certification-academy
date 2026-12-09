@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Risk management lifecycle</title>
+  <desc id="d">Frame, identify, assess, respond and monitor, in a repeating cycle around a risk register entry with scenario, owner, response, residual risk and review date.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <circle cx="360" cy="205" r="140" fill="none" stroke="#9879d2" stroke-width="3" stroke-dasharray="10 6"/>
+    <rect x="265" y="145" width="190" height="120" rx="12" fill="#ffffff" stroke="#35215d" stroke-width="2"/>
+    <text x="360" y="170" font-size="14" font-weight="bold">Risk register entry</text>
+    <g font-size="12" text-anchor="start">
+      <text x="280" y="192">Scenario: lost tablet</text>
+      <text x="280" y="210">Owner: branch manager</text>
+      <text x="280" y="228">Response: mitigate</text>
+      <text x="280" y="246">Residual: low · review Jun</text>
+    </g>
+    <g font-size="14">
+      <rect x="280" y="20" width="160" height="54" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="360" y="43" font-weight="bold">1 Frame</text><text x="360" y="62" font-size="12">scope, criteria</text>
+      <rect x="520" y="105" width="180" height="54" rx="12" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="610" y="128" font-weight="bold">2 Identify</text><text x="610" y="147" font-size="12">assets, threats, weaknesses</text>
+      <rect x="500" y="280" width="200" height="60" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+      <text x="600" y="304" font-weight="bold">3 Assess</text><text x="600" y="324" font-size="12">likelihood × impact, rank</text>
+      <rect x="20" y="280" width="210" height="60" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="125" y="304" font-weight="bold">4 Respond</text><text x="125" y="324" font-size="12">avoid · mitigate · transfer · accept</text>
+      <rect x="20" y="105" width="180" height="54" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="110" y="128" font-weight="bold">5 Monitor</text><text x="110" y="147" font-size="12">indicators, review dates</text>
+    </g>
+    <text x="360" y="380" font-size="13">Inherent risk → controls → residual risk, compared with risk appetite</text>
+  </g>
+</svg>

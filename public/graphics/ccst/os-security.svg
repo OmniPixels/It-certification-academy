@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Endpoint hardening layers</title>
+  <desc id="d">A laptop in the center is surrounded by six hardening controls: remove unneeded software and services, least-privilege accounts, host firewall, full-disk encryption, endpoint protection, and a secure baseline with updates.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <circle cx="360" cy="200" r="150" fill="#dfd6fa" stroke="#9879d2" stroke-width="2" stroke-dasharray="8 6"/>
+    <circle cx="360" cy="200" r="70" fill="#ffffff" stroke="#35215d" stroke-width="3"/>
+    <rect x="320" y="175" width="80" height="48" rx="4" fill="#35215d"/>
+    <rect x="305" y="223" width="110" height="10" rx="3" fill="#35215d"/>
+    <text x="360" y="258" font-size="13" font-weight="bold">Endpoint</text>
+    <text x="360" y="44" font-size="13" fill="#5d566b">smaller attack surface</text>
+    <g font-size="14">
+      <rect x="20" y="40" width="200" height="60" rx="12" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+      <text x="120" y="66" font-weight="bold">Remove unneeded</text><text x="120" y="86">software and services</text>
+      <rect x="20" y="170" width="200" height="60" rx="12" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+      <text x="120" y="196" font-weight="bold">Least privilege</text><text x="120" y="216">standard user, UAC, sudo</text>
+      <rect x="20" y="300" width="200" height="60" rx="12" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+      <text x="120" y="326" font-weight="bold">Host firewall</text><text x="120" y="346">default deny inbound</text>
+      <rect x="500" y="40" width="200" height="60" rx="12" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+      <text x="600" y="66" font-weight="bold">Disk encryption</text><text x="600" y="86">BitLocker, FileVault, LUKS</text>
+      <rect x="500" y="170" width="200" height="60" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="600" y="196" font-weight="bold">Endpoint protection</text><text x="600" y="216">EDR, allowlisting</text>
+      <rect x="500" y="300" width="200" height="60" rx="12" fill="#ffffff" stroke="#35215d" stroke-width="2"/>
+      <text x="600" y="326" font-weight="bold">Baseline + updates</text><text x="600" y="346">CIS, Secure Boot</text>
+    </g>
+    <g stroke="#9879d2" stroke-width="3">
+      <path d="M220 80 L290 150"/><path d="M220 200 H288"/><path d="M220 320 L290 250"/>
+      <path d="M500 80 L430 150"/><path d="M500 200 H432"/><path d="M500 320 L430 250"/>
+    </g>
+  </g>
+</svg>

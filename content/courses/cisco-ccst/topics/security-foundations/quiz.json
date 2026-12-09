@@ -1,26 +1,119 @@
 [
   {
-    "id": "security-foundations-check",
+    "id": "security-foundations-q1",
     "objectiveIds": [
       "cisco-ccst.1.1"
     ],
     "type": "single",
-    "prompt": "Which action most directly improves service availability after a tablet fails?",
+    "prompt": "A misconfigured permission lets any domain account read scanned patient forms. In risk terms, what is the misconfigured permission?",
     "choices": [
       {
         "id": "a",
-        "text": "Keep a tested spare tablet",
-        "rationale": "A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+        "text": "The asset",
+        "rationale": "The asset is the patient data being protected, not the weakness that exposes it."
       },
       {
         "id": "b",
-        "text": "Encrypt its storage",
-        "rationale": "This does not meet the requirement in the scenario. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+        "text": "The vulnerability",
+        "rationale": "The broad permission is a weakness that a threat, such as malware under any account, could take advantage of."
       },
       {
         "id": "c",
-        "text": "Review who can export records",
-        "rationale": "This does not address the evidence in the scenario. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+        "text": "The threat",
+        "rationale": "A threat is the potential cause of harm, such as a curious visitor or malware, not the weakness itself."
+      },
+      {
+        "id": "d",
+        "text": "The residual risk",
+        "rationale": "Residual risk is what remains after controls are applied. Here no control has been applied yet."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-foundations-q2",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "single",
+    "prompt": "Ransomware steals copies of files and then encrypts the originals. Which security goals are affected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Availability only, because staff cannot open the files",
+        "rationale": "Losing access is real, but the attack also changed data and exposed it, so availability is not the only goal affected."
+      },
+      {
+        "id": "b",
+        "text": "Integrity and availability, but not confidentiality",
+        "rationale": "The data theft before encryption is a confidentiality breach, so this answer leaves one goal out."
+      },
+      {
+        "id": "c",
+        "text": "Confidentiality, integrity, and availability",
+        "rationale": "Theft exposes data, encryption alters it, and the encrypted files can no longer be used. All three goals are affected."
+      },
+      {
+        "id": "d",
+        "text": "Confidentiality only, because data left the network",
+        "rationale": "The encryption also changed files and blocked access, so integrity and availability are affected too."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-foundations-q3",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "single",
+    "prompt": "Two servers have the same missing patch. One is internet-facing and stores customer data; the other is an isolated training laptop. Why is the first a higher risk?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Its likelihood and impact are both higher",
+        "rationale": "Internet exposure raises likelihood, and customer data raises impact, so the combined risk is greater."
+      },
+      {
+        "id": "b",
+        "text": "The patch is more important on servers",
+        "rationale": "The patch is the same on both machines. Exposure and data value drive the difference in risk."
+      },
+      {
+        "id": "c",
+        "text": "Training laptops cannot have vulnerabilities",
+        "rationale": "Any system can have vulnerabilities. The isolated laptop simply offers less exposure and holds less valuable data."
+      },
+      {
+        "id": "d",
+        "text": "Risk depends only on the vulnerability severity score",
+        "rationale": "Severity describes the weakness, not the asset value or exposure, so it is only part of the risk."
       }
     ],
     "correctIds": [
@@ -30,7 +123,134 @@
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-foundations-q4",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "single",
+    "prompt": "While fixing a printer, a technician notices an unrelated server appears to allow anonymous logins. What is the most appropriate action?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Log in anonymously to confirm the problem is real",
+        "rationale": "Testing a system outside your assigned scope without authorization can violate policy and law."
+      },
+      {
+        "id": "b",
+        "text": "Ignore it, because it is outside the ticket",
+        "rationale": "Ethical practice includes reporting security concerns you discover, even when they are outside your current task."
+      },
+      {
+        "id": "c",
+        "text": "Record what was observed and report it to the system owner or security team",
+        "rationale": "Reporting lets an authorized person investigate without the technician exceeding their authorization."
+      },
+      {
+        "id": "d",
+        "text": "Disable the server immediately to protect the network",
+        "rationale": "Taking a production system offline without authority could cause an outage and destroy evidence."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-foundations-q5",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "multiple",
+    "prompt": "Which controls mainly reduce the impact of an incident rather than its likelihood? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tested offline backups",
+        "rationale": "Backups do not prevent an attack, but they let the organization recover, which reduces impact."
+      },
+      {
+        "id": "b",
+        "text": "Multifactor authentication",
+        "rationale": "MFA makes account takeover less likely; it mainly reduces likelihood."
+      },
+      {
+        "id": "c",
+        "text": "Encryption of a laptop's stored data",
+        "rationale": "If the laptop is lost, encryption limits what can be read, which reduces the impact of the loss."
+      },
+      {
+        "id": "d",
+        "text": "Monthly patching",
+        "rationale": "Patching removes vulnerabilities, which mainly lowers the likelihood of successful exploitation."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-foundations-q6",
+    "objectiveIds": [
+      "cisco-ccst.1.1"
+    ],
+    "type": "boolean",
+    "prompt": "Defense in depth means relying on one strong, well-configured security product.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Defense in depth deliberately layers independent controls so that one failure does not leave the asset unprotected."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Defense in depth layers several controls so that if one fails, others still protect the asset."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/30/r1/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

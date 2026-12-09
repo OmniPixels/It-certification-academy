@@ -1,12 +1,12 @@
 {
-  "title": "Logging, triage and threat intelligence",
+  "title": "Logging, monitoring and threat intelligence",
   "conceptId": "security-monitoring",
   "prerequisites": [],
   "objectives": [
     "5.2"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -14,7 +14,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://attack.mitre.org/",
       "accessed": "2026-12-09"
     }
   ]

@@ -1,36 +1,262 @@
 [
   {
-    "id": "endpoint-updates-check",
+    "id": "endpoint-updates-q1",
     "objectiveIds": [
       "cisco-ccst.3.4"
     ],
     "type": "single",
-    "prompt": "A deployment job reports success. What verifies that the update actually took effect?",
+    "prompt": "Which update should be deployed first?",
     "choices": [
       {
-        "id": "c",
-        "text": "Disable update reporting",
-        "rationale": "This does not address the evidence in the scenario. Installation evidence and an operational check verify the update and resulting behavior."
-      },
-      {
         "id": "a",
-        "text": "Check the installed version and test a representative task after restart",
-        "rationale": "Installation evidence and an operational check verify the update and resulting behavior."
+        "text": "A moderate fix for a desktop calculator app",
+        "rationale": "Low severity on a low-exposure app can wait for the normal cycle."
       },
       {
         "id": "b",
-        "text": "Archive the installer without checking the device",
-        "rationale": "This does not meet the requirement in the scenario. Installation evidence and an operational check verify the update and resulting behavior."
+        "text": "A KEV-listed flaw in the internet-facing VPN gateway",
+        "rationale": "Active exploitation plus internet exposure makes this the most urgent."
+      },
+      {
+        "id": "c",
+        "text": "A feature update that adds new desktop themes and widgets to the operating system",
+        "rationale": "Feature updates are not security-critical and need more testing."
+      },
+      {
+        "id": "d",
+        "text": "A printer driver update with no security fixes",
+        "rationale": "Updates without security fixes are lower priority."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-updates-q2",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "single",
+    "prompt": "What is a zero-day vulnerability?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A flaw that the vendor fixes on the same day a researcher reports it",
+        "rationale": "A zero-day has no fix available when attackers first exploit it."
+      },
+      {
+        "id": "b",
+        "text": "A vulnerability with a CVSS score of zero",
+        "rationale": "CVSS describes severity; a zero-day can have any score."
+      },
+      {
+        "id": "c",
+        "text": "A flaw exploited before the vendor has released a patch",
+        "rationale": "Defenders have had \"zero days\" to fix it, so mitigations are needed."
+      },
+      {
+        "id": "d",
+        "text": "A vulnerability that only affects new devices",
+        "rationale": "Zero-days can affect any system."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-updates-q3",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "single",
+    "prompt": "An MRI scanner runs an end-of-life operating system that cannot be upgraded yet. What is the best approach?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave it as it is, because medical devices are already certified as safe",
+        "rationale": "Certification does not stop attackers from using unpatched flaws."
+      },
+      {
+        "id": "b",
+        "text": "Isolate it on a restricted segment and monitor it closely",
+        "rationale": "Compensating controls limit exposure while replacement is planned."
+      },
+      {
+        "id": "c",
+        "text": "Install a newer OS without the vendor's approval",
+        "rationale": "This could break the device or void support and safety certification."
+      },
+      {
+        "id": "d",
+        "text": "Give it direct internet access for faster updates",
+        "rationale": "An EOL OS receives no updates, and internet access increases exposure."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-updates-q4",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which components are often missed in patch programs? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Third-party applications such as browsers and PDF readers",
+        "rationale": "These are frequent targets and are not covered by OS updates."
+      },
+      {
+        "id": "b",
+        "text": "Router, switch, and firewall operating systems",
+        "rationale": "Network device software needs its own patch process."
+      },
+      {
+        "id": "c",
+        "text": "BIOS/UEFI and IoT firmware",
+        "rationale": "Firmware updates are easy to forget and fix serious flaws."
+      },
+      {
+        "id": "d",
+        "text": "The Windows operating system on managed laptops",
+        "rationale": "OS updates are usually the most automated part of patching."
+      },
+      {
+        "id": "e",
+        "text": "Email marketing templates",
+        "rationale": "Templates are not software components that receive security patches."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-updates-q5",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "single",
+    "prompt": "Why are updates deployed in rings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To make sure every device in the organization updates at exactly the same time",
+        "rationale": "Rings deliberately stagger deployment."
+      },
+      {
+        "id": "b",
+        "text": "To catch problems on a small group before everyone is affected",
+        "rationale": "Early rings reveal compatibility issues while limiting the impact."
+      },
+      {
+        "id": "c",
+        "text": "Because vendors require ring deployment for licensing",
+        "rationale": "Rings are an operational practice, not a licensing condition."
+      },
+      {
+        "id": "d",
+        "text": "To avoid rebooting any device",
+        "rationale": "Devices in each ring may still need to reboot."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-updates-q6",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "boolean",
+    "prompt": "A rollback plan should be ready before applying firmware updates to critical devices.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "If an update fails or breaks functionality, rollback restores service quickly."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Firmware updates can fail, so a rollback plan is part of safe deployment."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

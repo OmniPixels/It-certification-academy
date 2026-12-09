@@ -1,36 +1,256 @@
 [
   {
-    "id": "protocol-security-check",
+    "id": "protocol-security-q1",
     "objectiveIds": [
       "cisco-ccst.2.1"
     ],
     "type": "single",
-    "prompt": "The intended server resolves to different addresses on two kiosks. Which service should support check first?",
+    "prompt": "A scan shows TCP port 23 open on a router. Which service is this, and what should replace it?",
     "choices": [
       {
+        "id": "a",
+        "text": "HTTP, replaced by HTTPS",
+        "rationale": "HTTP uses port 80, not 23."
+      },
+      {
         "id": "b",
-        "text": "The keyboard driver",
-        "rationale": "This does not meet the requirement in the scenario. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+        "text": "Telnet, replaced by SSH",
+        "rationale": "Telnet on TCP 23 sends logins in cleartext; SSH on TCP 22 encrypts the session."
       },
       {
         "id": "c",
-        "text": "The storage encryption key",
-        "rationale": "This does not address the evidence in the scenario. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+        "text": "SMTP, replaced by SMTPS",
+        "rationale": "SMTP uses port 25 or 587, not 23."
       },
       {
-        "id": "a",
-        "text": "DNS resolution and the configured resolver",
-        "rationale": "DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+        "id": "d",
+        "text": "FTP, replaced by SFTP",
+        "rationale": "FTP uses ports 20 and 21."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "protocol-security-q2",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "single",
+    "prompt": "Which transport protocol uses a three-way handshake and retransmits lost data?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "UDP",
+        "rationale": "UDP is connectionless and does not retransmit."
+      },
+      {
+        "id": "b",
+        "text": "ICMP",
+        "rationale": "ICMP carries diagnostic and error messages and has no handshake."
+      },
+      {
+        "id": "c",
+        "text": "TCP",
+        "rationale": "TCP establishes a connection with SYN, SYN-ACK, ACK and retransmits lost segments."
+      },
+      {
+        "id": "d",
+        "text": "ARP",
+        "rationale": "ARP resolves IP addresses to MAC addresses on the local link."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "protocol-security-q3",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "single",
+    "prompt": "Clients on a VLAN suddenly receive a gateway address that belongs to a desktop PC. Which switch feature most directly prevents this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Port security",
+        "rationale": "Port security limits MAC addresses per port but does not filter DHCP server replies."
+      },
+      {
+        "id": "b",
+        "text": "DHCP snooping",
+        "rationale": "DHCP snooping allows server replies only from trusted ports, blocking a rogue DHCP server."
+      },
+      {
+        "id": "c",
+        "text": "SNMPv3",
+        "rationale": "SNMPv3 secures device management, not client address assignment."
+      },
+      {
+        "id": "d",
+        "text": "DNSSEC",
+        "rationale": "DNSSEC validates DNS records, not DHCP leases."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "protocol-security-q4",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "multiple",
+    "prompt": "An administrator must secure switch management. Which changes help? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Replace SNMP v2c with SNMPv3 using authentication and privacy",
+        "rationale": "SNMPv3 protects credentials and data that v2c sends in cleartext."
+      },
+      {
+        "id": "b",
+        "text": "Move Telnet from port 23 to port 2323",
+        "rationale": "Changing the port does not encrypt anything."
+      },
+      {
+        "id": "c",
+        "text": "Disable Telnet and enable SSH version 2",
+        "rationale": "SSH encrypts administrative sessions."
+      },
+      {
+        "id": "d",
+        "text": "Allow SNMP from any address so monitoring never fails",
+        "rationale": "Wide access increases exposure; management should be restricted."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "protocol-security-q5",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "single",
+    "prompt": "Why are UDP-based services often abused in reflection and amplification DDoS attacks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "UDP always sends larger packets than TCP",
+        "rationale": "Packet size depends on the application, not the transport protocol."
+      },
+      {
+        "id": "b",
+        "text": "UDP is encrypted, which hides the attacker",
+        "rationale": "UDP provides no encryption."
+      },
+      {
+        "id": "c",
+        "text": "UDP has no handshake, so a spoofed source address goes unchallenged",
+        "rationale": "The server replies to the forged victim address without verifying it."
+      },
+      {
+        "id": "d",
+        "text": "UDP cannot be filtered by firewalls",
+        "rationale": "Firewalls filter UDP routinely."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "protocol-security-q6",
+    "objectiveIds": [
+      "cisco-ccst.2.1"
+    ],
+    "type": "boolean",
+    "prompt": "Running SSH on a non-standard port is enough to secure it without strong authentication.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Scanners identify services by their responses, so a different port only reduces automated noise."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Obscurity is not a control by itself; SSH still needs strong authentication and restricted access."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+        "accessed": "2026-12-09"
       }
     ]
   }

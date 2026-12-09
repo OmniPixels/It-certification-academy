@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Insider risk, eDiscovery and Audit</title>
+  <desc id="d">Insider Risk Management moves from policies to alerts, triage, investigation and action, with pseudonymized names. eDiscovery moves from a case with custodians to a legal hold, search, review set and export. Audit logs user and admin activity; Standard keeps 180 days and Premium keeps up to ten years with intelligent insights.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="20" width="220" height="362" rx="14" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="130" y="46" font-size="14" font-weight="bold">Insider Risk Management</text>
+    <g font-size="12">
+      <rect x="45" y="62" width="170" height="30" rx="6" fill="#f9d9d9"/><text x="130" y="82">Policies (templates)</text>
+      <rect x="45" y="102" width="170" height="30" rx="6" fill="#f9d9d9"/><text x="130" y="122">Alerts</text>
+      <rect x="45" y="142" width="170" height="30" rx="6" fill="#f9d9d9"/><text x="130" y="162">Triage</text>
+      <rect x="45" y="182" width="170" height="30" rx="6" fill="#f9d9d9"/><text x="130" y="202">Investigate</text>
+      <rect x="45" y="222" width="170" height="30" rx="6" fill="#b23b3b"/><text x="130" y="242" fill="#ffffff" font-weight="bold">Action / notice</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2"><path d="M130 92 V102 M130 132 V142 M130 172 V182 M130 212 V222"/></g>
+    <g font-size="11"><text x="130" y="280">departing user downloads</text><text x="130" y="296">2,000 files, copies to USB</text>
+    <rect x="45" y="314" width="170" height="52" rx="8" fill="#dfd6fa"/><text x="130" y="336" font-weight="bold">Privacy by design</text><text x="130" y="354">pseudonymized names</text></g>
+    <rect x="250" y="20" width="220" height="362" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="360" y="46" font-size="14" font-weight="bold">eDiscovery</text>
+    <g font-size="12">
+      <rect x="275" y="62" width="170" height="30" rx="6" fill="#dbe6f6"/><text x="360" y="82">Case + custodians</text>
+      <rect x="275" y="102" width="170" height="30" rx="6" fill="#2f5d9e"/><text x="360" y="122" fill="#ffffff" font-weight="bold">Legal hold</text>
+      <rect x="275" y="142" width="170" height="30" rx="6" fill="#dbe6f6"/><text x="360" y="162">Search</text>
+      <rect x="275" y="182" width="170" height="30" rx="6" fill="#dbe6f6"/><text x="360" y="202">Review set: tag, dedupe</text>
+      <rect x="275" y="222" width="170" height="30" rx="6" fill="#dbe6f6"/><text x="360" y="242">Export to counsel</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2"><path d="M360 92 V102 M360 132 V142 M360 172 V182 M360 212 V222"/></g>
+    <g font-size="11"><text x="360" y="280">mailboxes, OneDrive,</text><text x="360" y="296">SharePoint, Teams</text>
+    <text x="360" y="330">hold preserves content</text><text x="360" y="346">even if users delete it</text></g>
+    <rect x="480" y="20" width="220" height="362" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="590" y="46" font-size="14" font-weight="bold">Audit</text>
+    <g font-size="11">
+      <rect x="500" y="60" width="180" height="104" rx="8" fill="#f3f1f7"/>
+      <text x="590" y="80">FileAccessed · user A</text><text x="590" y="100">MailboxRuleCreated</text><text x="590" y="120">UserLoggedIn</text><text x="590" y="140">Role assigned · admin</text>
+      <text x="590" y="158" fill="#5d566b">unified audit log</text>
+    </g>
+    <g font-size="12">
+      <rect x="500" y="180" width="180" height="70" rx="8" fill="#d8efe3"/><text x="590" y="204" font-weight="bold">Audit (Standard)</text><text x="590" y="222" font-size="11">search and export</text><text x="590" y="238" font-size="11">180-day retention</text>
+      <rect x="500" y="262" width="180" height="104" rx="8" fill="#2e7d5b"/><text x="590" y="286" font-weight="bold" fill="#ffffff">Audit (Premium)</text><text x="590" y="306" font-size="11" fill="#ffffff">1 year default,</text><text x="590" y="322" font-size="11" fill="#ffffff">up to 10 years</text><text x="590" y="342" font-size="11" fill="#ffffff">MailItemsAccessed</text><text x="590" y="358" font-size="11" fill="#ffffff">insights</text>
+    </g>
+  </g>
+</svg>

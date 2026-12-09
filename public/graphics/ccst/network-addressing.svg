@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+  <title id="t">Small office addressing and boundaries</title>
+  <desc id="d">Workstations on 192.168.10.0/24 and servers on 192.168.20.0/24 reach a router that is the default gateway and performs NAT. A firewall separates the internal network and a DMZ from the internet, which sees one public address.</desc>
+  <rect width="720" height="380" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="15" y="40" width="330" height="320" rx="16" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2" stroke-dasharray="8 5"/>
+    <text x="180" y="66" font-size="16" font-weight="bold" fill="#2e7d5b">Internal (trusted)</text>
+    <rect x="35" y="90" width="150" height="70" rx="10" fill="#ffffff" stroke="#9879d2"/>
+    <text x="110" y="118" font-size="15" font-weight="bold">Workstations</text>
+    <text x="110" y="140" font-size="13">192.168.10.0/24</text>
+    <rect x="35" y="190" width="150" height="70" rx="10" fill="#ffffff" stroke="#9879d2"/>
+    <text x="110" y="218" font-size="15" font-weight="bold">Servers</text>
+    <text x="110" y="240" font-size="13">192.168.20.0/24</text>
+    <rect x="215" y="140" width="115" height="70" rx="10" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="272" y="168" font-size="15" font-weight="bold">Router</text>
+    <text x="272" y="188" font-size="12">gateway · NAT</text>
+    <path d="M185 125 L215 165 M185 225 L215 190" stroke="#35215d" stroke-width="3"/>
+    <text x="110" y="300" font-size="12">Same subnet: direct</text>
+    <text x="110" y="318" font-size="12">Different subnet: via gateway</text>
+    <rect x="380" y="140" width="110" height="70" rx="10" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="435" y="170" font-size="15" font-weight="bold">Firewall</text>
+    <text x="435" y="190" font-size="12">policy at boundary</text>
+    <path d="M330 175 H380" stroke="#35215d" stroke-width="3"/>
+    <rect x="370" y="250" width="130" height="80" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="435" y="278" font-size="15" font-weight="bold">DMZ</text>
+    <text x="435" y="300" font-size="12">public web server</text>
+    <path d="M435 210 V250" stroke="#35215d" stroke-width="3"/>
+    <rect x="540" y="120" width="160" height="110" rx="55" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="620" y="165" font-size="16" font-weight="bold">Internet</text>
+    <text x="620" y="187" font-size="12">untrusted</text>
+    <path d="M490 175 H540" stroke="#35215d" stroke-width="3"/>
+    <text x="620" y="262" font-size="13">Sees one public</text>
+    <text x="620" y="280" font-size="13">address 203.0.113.8</text>
+  </g>
+</svg>

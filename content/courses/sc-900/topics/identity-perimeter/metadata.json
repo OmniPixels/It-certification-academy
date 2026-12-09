@@ -8,8 +8,8 @@
     "sc-900.1.2.5",
     "sc-900.1.2.6"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -17,7 +17,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/architecture/auth-federation",
       "accessed": "2026-12-09"
     }
   ]

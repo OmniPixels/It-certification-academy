@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Bottom-up network troubleshooting</title>
+  <desc id="d">Five steps from bottom to top: link, addressing with ipconfig, ping the gateway, ping or trace an external IP, then test DNS with nslookup. A side panel lists netstat or ss for inspecting connections.</desc>
+  <rect width="720" height="420" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d">
+    <g text-anchor="start" font-size="14">
+      <rect x="30" y="330" width="420" height="58" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="48" y="355" font-weight="bold" font-size="16">1  Link</text>
+      <text x="48" y="376">Cable, Wi-Fi, adapter lights</text>
+      <rect x="30" y="260" width="420" height="58" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="48" y="285" font-weight="bold" font-size="16">2  Addressing</text>
+      <text x="48" y="306">ipconfig /all · ip addr — IP, mask, gateway, DNS</text>
+      <rect x="30" y="190" width="420" height="58" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="48" y="215" font-weight="bold" font-size="16">3  Local reachability</text>
+      <text x="48" y="236">ping 127.0.0.1, then ping the gateway</text>
+      <rect x="30" y="120" width="420" height="58" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="48" y="145" font-weight="bold" font-size="16">4  Remote reachability</text>
+      <text x="48" y="166">ping an external IP · tracert / traceroute</text>
+      <rect x="30" y="50" width="420" height="58" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+      <text x="48" y="75" font-weight="bold" font-size="16">5  Name resolution</text>
+      <text x="48" y="96">nslookup / dig · check hosts file · flushdns</text>
+    </g>
+    <path d="M470 380 V70" stroke="#35215d" stroke-width="4"/>
+    <path d="M462 76 L470 58 L478 76Z" fill="#35215d"/>
+    <text x="488" y="225" font-size="13" font-weight="bold" transform="rotate(-90 488 225)" text-anchor="middle">work upward</text>
+    <rect x="510" y="50" width="190" height="338" rx="12" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <g text-anchor="middle" font-size="13">
+      <text x="605" y="78" font-size="16" font-weight="bold">Security check</text>
+      <text x="605" y="104" font-weight="bold">netstat -ano</text>
+      <text x="605" y="122" font-weight="bold">ss -tulpn</text>
+      <text x="605" y="152">Unexpected</text>
+      <text x="605" y="170">listening ports</text>
+      <text x="605" y="200">Connections to</text>
+      <text x="605" y="218">unknown addresses</text>
+      <text x="605" y="248">Odd process names</text>
+      <text x="605" y="278">Unknown DNS servers</text>
+      <text x="605" y="308">arp -a: duplicate MAC</text>
+      <text x="605" y="338">Isolate and report,</text>
+      <text x="605" y="356">don't just fix the setting</text>
+    </g>
+  </g>
+</svg>

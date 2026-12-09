@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-cost-recall",
+    "id": "azure-cost-card1",
     "conceptId": "azure-cost",
-    "prompt": "Do Azure budgets by themselves stop resources when the limit is reached?",
-    "answer": "No. Budgets alert at configured thresholds. Stopping resources requires a separately designed action."
+    "prompt": "Name four factors that affect Azure costs.",
+    "answer": "Resource type, consumption model, region, outbound bandwidth (also leftover resources and marketplace)."
+  },
+  {
+    "id": "azure-cost-card2",
+    "conceptId": "azure-cost",
+    "prompt": "Pricing calculator versus TCO calculator?",
+    "answer": "Pricing estimates Azure resource costs; TCO compares on-premises with Azure."
+  },
+  {
+    "id": "azure-cost-card3",
+    "conceptId": "azure-cost",
+    "prompt": "What do Cost Management budgets do?",
+    "answer": "Track spend for a scope and send alerts at thresholds, optionally triggering automation."
+  },
+  {
+    "id": "azure-cost-card4",
+    "conceptId": "azure-cost",
+    "prompt": "What are tags?",
+    "answer": "Name-value pairs on resources used to organize, report costs, automate, and govern."
+  },
+  {
+    "id": "azure-cost-card5",
+    "conceptId": "azure-cost",
+    "prompt": "What is Azure Hybrid Benefit?",
+    "answer": "Using existing Windows Server and SQL Server licenses in Azure to reduce cost."
   }
 ]

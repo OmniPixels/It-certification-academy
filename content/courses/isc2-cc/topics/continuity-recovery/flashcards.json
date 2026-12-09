@@ -1,8 +1,32 @@
 [
   {
-    "id": "continuity-recovery-recall",
+    "id": "continuity-recovery-card1",
     "conceptId": "continuity-recovery",
-    "prompt": "Why do teams retain backups alongside replicas?",
-    "answer": "Replicas can maintain service during certain failures, while independently retained backups can preserve earlier data states."
+    "prompt": "How do business continuity and disaster recovery differ?",
+    "answer": "BC keeps important activities operating; DR restores the technology and data they depend on."
+  },
+  {
+    "id": "continuity-recovery-card2",
+    "conceptId": "continuity-recovery",
+    "prompt": "Define RTO and RPO.",
+    "answer": "RTO is the target time to restore service; RPO is the maximum acceptable data loss measured in time."
+  },
+  {
+    "id": "continuity-recovery-card3",
+    "conceptId": "continuity-recovery",
+    "prompt": "What is a single point of failure?",
+    "answer": "A component whose failure stops the whole service."
+  },
+  {
+    "id": "continuity-recovery-card4",
+    "conceptId": "continuity-recovery",
+    "prompt": "Why doesn't replication replace backups?",
+    "answer": "Replication copies corruption and encryption instantly; backups preserve earlier clean versions."
+  },
+  {
+    "id": "continuity-recovery-card5",
+    "conceptId": "continuity-recovery",
+    "prompt": "Name four types of plan tests.",
+    "answer": "Tabletop, walkthrough, simulation, parallel test, and full interruption test."
   }
 ]

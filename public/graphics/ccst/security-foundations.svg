@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="t d">
+  <title id="t">Threat, vulnerability, asset and risk</title>
+  <desc id="d">A threat uses an exploit through a vulnerability in a protective wall to reach an asset. Risk equals likelihood times impact, and controls reduce one or both.</desc>
+  <rect width="680" height="380" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="30" y="60" width="150" height="90" rx="12" fill="#f9d9d9" stroke="#b23b3b" stroke-width="3"/>
+    <text x="105" y="98" font-size="20" font-weight="bold">Threat</text>
+    <text x="105" y="124" font-size="14">attacker, flood,</text>
+    <text x="105" y="142" font-size="14">failing disk</text>
+    <rect x="300" y="30" width="34" height="60" fill="#9879d2"/>
+    <rect x="300" y="122" width="34" height="60" fill="#9879d2"/>
+    <text x="317" y="22" font-size="14">Controls (wall)</text>
+    <text x="317" y="112" font-size="15" font-weight="bold" fill="#b23b3b">gap</text>
+    <text x="317" y="204" font-size="14">Vulnerability</text>
+    <path d="M182 105 L292 105" stroke="#b23b3b" stroke-width="4" fill="none"/>
+    <path d="M342 105 L470 105" stroke="#b23b3b" stroke-width="4" fill="none"/>
+    <path d="M470 95 L488 105 L470 115 Z" fill="#b23b3b"/>
+    <text x="240" y="96" font-size="14">exploit</text>
+    <rect x="495" y="60" width="155" height="90" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="3"/>
+    <text x="572" y="98" font-size="20" font-weight="bold">Asset</text>
+    <text x="572" y="124" font-size="14">patient records,</text>
+    <text x="572" y="142" font-size="14">laptop, service</text>
+    <rect x="60" y="240" width="560" height="110" rx="14" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <text x="340" y="278" font-size="22" font-weight="bold">Risk = Likelihood × Impact</text>
+    <text x="200" y="316" font-size="15">Lower likelihood: patch, MFA, locks</text>
+    <text x="480" y="316" font-size="15">Lower impact: backups, encryption</text>
+    <text x="340" y="338" font-size="13" fill="#5d566b">What remains after controls is residual risk</text>
+  </g>
+</svg>

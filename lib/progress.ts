@@ -1,15 +1,19 @@
 export type SpeechSettings = { rate: number; voice: string; follow: boolean; highlight: boolean };
 export type Position = { href: string; segment: string };
+/** One finished topic quiz. `missed` lists the objective IDs of questions answered incorrectly. */
+export type Attempt = { score: number; total: number; at: string; missed: string[] };
+export const attemptLimit = 20;
 export type Progress = {
   completed: Record<string, number>;
   bookmarks: Record<string, boolean>;
   quiz: Record<string, { score: number; total: number; at: string }>;
+  attempts: Record<string, Attempt[]>;
   positions: Record<string, string>;
   last?: Position;
   speech: SpeechSettings;
 };
 export const initial: Progress = {
-  completed: {}, bookmarks: {}, quiz: {}, positions: {},
+  completed: {}, bookmarks: {}, quiz: {}, attempts: {}, positions: {},
   speech: { rate: 1, voice: "", follow: false, highlight: true },
 };
 let pending: Promise<IDBDatabase> | undefined;

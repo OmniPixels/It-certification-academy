@@ -1,35 +1,261 @@
 [
   {
-    "id": "microsoft-sentinel-check",
+    "id": "microsoft-sentinel-q1",
     "objectiveIds": [
       "sc-900.3.3.1"
     ],
     "type": "single",
-    "prompt": "Which capability can orchestrate approved steps across several systems after an incident opens?",
+    "prompt": "What is the main purpose of a SOAR system?",
     "choices": [
       {
         "id": "a",
-        "text": "SOAR",
-        "rationale": "Orchestration and automation coordinate response steps across systems."
+        "text": "Storing backups of email",
+        "rationale": "Not a SOAR function."
       },
       {
         "id": "b",
-        "text": "A standalone DNS zone",
-        "rationale": "A DNS zone stores name records and does not manage response workflows."
+        "text": "Automating response workflows for alerts",
+        "rationale": "SOAR orchestrates and automates security tasks."
       },
       {
         "id": "c",
-        "text": "Data classification alone",
-        "rationale": "Classification informs data handling and does not orchestrate an incident workflow."
+        "text": "Issuing TLS certificates",
+        "rationale": "That is certificate management."
+      },
+      {
+        "id": "d",
+        "text": "Registering domain names",
+        "rationale": "Not related."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-sentinel-q2",
+    "objectiveIds": [
+      "sc-900.3.3.2"
+    ],
+    "type": "single",
+    "prompt": "In Microsoft Sentinel, what are playbooks built on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Logic Apps",
+        "rationale": "Playbooks are Logic Apps workflows."
+      },
+      {
+        "id": "b",
+        "text": "Azure Virtual Desktop",
+        "rationale": "That provides desktops."
+      },
+      {
+        "id": "c",
+        "text": "Azure Bastion",
+        "rationale": "That provides VM access."
+      },
+      {
+        "id": "d",
+        "text": "Azure DNS",
+        "rationale": "That resolves names."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-sentinel-q3",
+    "objectiveIds": [
+      "sc-900.3.3.2"
+    ],
+    "type": "single",
+    "prompt": "Analysts want to proactively search for signs of attack that haven't triggered alerts. Which Sentinel capability fits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Data connectors",
+        "rationale": "Connectors ingest data."
+      },
+      {
+        "id": "b",
+        "text": "Automation rules",
+        "rationale": "Those handle incidents automatically."
+      },
+      {
+        "id": "c",
+        "text": "Hunting queries",
+        "rationale": "Hunting searches proactively using KQL."
+      },
+      {
+        "id": "d",
+        "text": "Commitment tiers",
+        "rationale": "That is a pricing option."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-sentinel-q4",
+    "objectiveIds": [
+      "sc-900.3.3.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which bring data into Microsoft Sentinel? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Built-in connectors for Microsoft 365 and Entra ID",
+        "rationale": "One-click Microsoft connectors."
+      },
+      {
+        "id": "b",
+        "text": "Syslog and Common Event Format (CEF)",
+        "rationale": "Standard formats for appliances and servers."
+      },
+      {
+        "id": "c",
+        "text": "Connectors for AWS and other clouds",
+        "rationale": "Sentinel supports multi-cloud sources."
+      },
+      {
+        "id": "d",
+        "text": "Manually typing logs into the portal",
+        "rationale": "Data is ingested by connectors."
+      },
+      {
+        "id": "e",
+        "text": "Azure resource locks",
+        "rationale": "Locks prevent deletion."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-sentinel-q5",
+    "objectiveIds": [
+      "sc-900.3.3.2"
+    ],
+    "type": "single",
+    "prompt": "Several low-severity alerts from different products together suggest a multistage attack. Which Sentinel feature correlates them into a high-severity incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Workbooks",
+        "rationale": "Workbooks visualize data."
+      },
+      {
+        "id": "b",
+        "text": "Fusion",
+        "rationale": "Fusion uses machine learning to correlate signals into incidents."
+      },
+      {
+        "id": "c",
+        "text": "Log Analytics retention",
+        "rationale": "Retention controls storage duration."
+      },
+      {
+        "id": "d",
+        "text": "Content hub",
+        "rationale": "The Content hub distributes solutions."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-sentinel-q6",
+    "objectiveIds": [
+      "sc-900.3.3.2"
+    ],
+    "type": "boolean",
+    "prompt": "Microsoft Sentinel requires organizations to deploy and maintain their own SIEM servers.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Sentinel is cloud-native with no infrastructure to manage."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "It is a cloud-native service; Microsoft manages the infrastructure."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
         "accessed": "2026-12-09"
       }
     ]

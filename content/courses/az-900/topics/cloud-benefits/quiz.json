@@ -1,35 +1,261 @@
 [
   {
-    "id": "cloud-benefits-check",
+    "id": "cloud-benefits-q1",
     "objectiveIds": [
       "az-900.1.2.1"
     ],
     "type": "single",
-    "prompt": "What action is horizontal scaling?",
+    "prompt": "Adding more virtual machines to run the same web application is an example of what?",
     "choices": [
       {
         "id": "a",
-        "text": "Adding more application instances behind a traffic distribution layer",
-        "rationale": "Horizontal scaling increases instance count."
+        "text": "Vertical scaling",
+        "rationale": "Vertical scaling changes the size of one resource."
       },
       {
         "id": "b",
-        "text": "Increasing the processor capacity of one virtual machine",
-        "rationale": "This increases the size of one instance, which is vertical scaling."
+        "text": "Horizontal scaling",
+        "rationale": "Adding instances is scaling out horizontally."
       },
       {
         "id": "c",
-        "text": "Creating an additional billing tag",
-        "rationale": "A tag supports organization or allocation and does not add serving capacity."
+        "text": "Reliability",
+        "rationale": "Reliability is recovery from failure."
+      },
+      {
+        "id": "d",
+        "text": "Governance",
+        "rationale": "Governance enforces standards."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-benefits-q2",
+    "objectiveIds": [
+      "az-900.1.2.1"
+    ],
+    "type": "single",
+    "prompt": "What makes elasticity different from scalability?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elasticity only scales down",
+        "rationale": "Elasticity scales in both directions."
+      },
+      {
+        "id": "b",
+        "text": "Elasticity scales automatically",
+        "rationale": "Elasticity responds to demand without manual action."
+      },
+      {
+        "id": "c",
+        "text": "Elasticity requires buying new hardware",
+        "rationale": "Cloud elasticity uses provider capacity."
+      },
+      {
+        "id": "d",
+        "text": "Elasticity applies only to storage",
+        "rationale": "It applies to many resources."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-benefits-q3",
+    "objectiveIds": [
+      "az-900.1.2.1"
+    ],
+    "type": "single",
+    "prompt": "A service has a 99.9% SLA. What does this represent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It will never be unavailable",
+        "rationale": "SLAs allow some downtime."
+      },
+      {
+        "id": "b",
+        "text": "It will be offline for 0.1% of every hour",
+        "rationale": "The commitment is measured over a period, not each hour."
+      },
+      {
+        "id": "c",
+        "text": "A committed uptime level",
+        "rationale": "SLAs state committed availability and remedies."
+      },
+      {
+        "id": "d",
+        "text": "The speed of the network connection",
+        "rationale": "SLAs here describe availability."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-benefits-q4",
+    "objectiveIds": [
+      "az-900.1.2.4"
+    ],
+    "type": "multiple",
+    "prompt": "Which are ways to manage resources in the cloud? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The Azure portal",
+        "rationale": "The portal is a web interface for management."
+      },
+      {
+        "id": "b",
+        "text": "A command-line interface",
+        "rationale": "Azure CLI and PowerShell manage resources from scripts."
+      },
+      {
+        "id": "c",
+        "text": "Infrastructure as code templates",
+        "rationale": "Templates deploy resources consistently."
+      },
+      {
+        "id": "d",
+        "text": "Visiting the Azure data center",
+        "rationale": "Customers do not access data centers to manage resources."
+      },
+      {
+        "id": "e",
+        "text": "Mailing configuration forms to Microsoft",
+        "rationale": "Management is done through online tools."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-benefits-q5",
+    "objectiveIds": [
+      "az-900.1.2.2"
+    ],
+    "type": "single",
+    "prompt": "The finance team wants to forecast next quarter's cloud spending. Which cloud benefit does this relate to?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elasticity during busy periods",
+        "rationale": "Elasticity concerns automatic scaling."
+      },
+      {
+        "id": "b",
+        "text": "Cost predictability",
+        "rationale": "Forecasting spend is cost predictability."
+      },
+      {
+        "id": "c",
+        "text": "High availability",
+        "rationale": "Availability concerns uptime."
+      },
+      {
+        "id": "d",
+        "text": "Horizontal scaling",
+        "rationale": "That concerns instance counts."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "cloud-benefits-q6",
+    "objectiveIds": [
+      "az-900.1.2.3"
+    ],
+    "type": "boolean",
+    "prompt": "Azure Policy can help keep deployed resources compliant with corporate standards.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Policy enforces and audits rules for resources."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Policy is a core governance tool."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
         "accessed": "2026-12-09"
       }
     ]

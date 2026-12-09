@@ -1,8 +1,32 @@
 [
   {
-    "id": "microsoft-sentinel-recall",
+    "id": "microsoft-sentinel-card1",
     "conceptId": "microsoft-sentinel",
-    "prompt": "What does a SIEM contribute to an investigation?",
-    "answer": "Central collection, correlation, search and detection across relevant telemetry sources."
+    "prompt": "What is a SIEM?",
+    "answer": "A system that collects and analyzes security data to detect threats and generate alerts and incidents."
+  },
+  {
+    "id": "microsoft-sentinel-card2",
+    "conceptId": "microsoft-sentinel",
+    "prompt": "What is SOAR?",
+    "answer": "Security orchestration, automation, and response: automated workflows that act on alerts."
+  },
+  {
+    "id": "microsoft-sentinel-card3",
+    "conceptId": "microsoft-sentinel",
+    "prompt": "What is Microsoft Sentinel?",
+    "answer": "A cloud-native SIEM and SOAR solution built on Log Analytics."
+  },
+  {
+    "id": "microsoft-sentinel-card4",
+    "conceptId": "microsoft-sentinel",
+    "prompt": "What are Sentinel playbooks?",
+    "answer": "Logic Apps workflows that automate responses to alerts and incidents."
+  },
+  {
+    "id": "microsoft-sentinel-card5",
+    "conceptId": "microsoft-sentinel",
+    "prompt": "What does Fusion do in Sentinel?",
+    "answer": "Uses machine learning to correlate low-fidelity signals into high-fidelity multistage incidents."
   }
 ]

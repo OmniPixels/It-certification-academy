@@ -6,8 +6,8 @@
     "az-900.2.2.5",
     "az-900.2.2.6"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -16,6 +16,10 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview",
       "accessed": "2026-12-09"
     }
   ]

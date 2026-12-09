@@ -1,8 +1,32 @@
 [
   {
-    "id": "purview-compliance-recall",
+    "id": "purview-compliance-card1",
     "conceptId": "purview-compliance",
-    "prompt": "What does Compliance Manager organize?",
-    "answer": "Assessments, controls, improvement actions, responsibilities and related evidence."
+    "prompt": "What is the Microsoft Purview portal?",
+    "answer": "The unified portal for data security, data governance, and risk and compliance solutions."
+  },
+  {
+    "id": "purview-compliance-card2",
+    "conceptId": "purview-compliance",
+    "prompt": "What does Compliance Manager do?",
+    "answer": "Helps manage compliance with assessments, controls, improvement actions, and a compliance score."
+  },
+  {
+    "id": "purview-compliance-card3",
+    "conceptId": "purview-compliance",
+    "prompt": "What is a Compliance Manager template?",
+    "answer": "A framework of controls for a regulation or standard used to create an assessment."
+  },
+  {
+    "id": "purview-compliance-card4",
+    "conceptId": "purview-compliance",
+    "prompt": "How are improvement action points weighted?",
+    "answer": "By mandatory or discretionary and preventive, detective, or corrective type."
+  },
+  {
+    "id": "purview-compliance-card5",
+    "conceptId": "purview-compliance",
+    "prompt": "Does compliance score certify legal compliance?",
+    "answer": "No. It measures adoption of risk-reducing controls to help prioritize work."
   }
 ]

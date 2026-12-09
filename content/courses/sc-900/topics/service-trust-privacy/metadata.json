@@ -6,8 +6,8 @@
     "sc-900.4.1.1",
     "sc-900.4.1.2"
   ],
-  "minutes": 9,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -15,7 +15,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/compliance/assurance/stp-get-started",
+      "url": "https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://privacy.microsoft.com/en-us/privacystatement",
       "accessed": "2026-12-09"
     }
   ]

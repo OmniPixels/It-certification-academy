@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-architecture-recall",
+    "id": "azure-architecture-card1",
     "conceptId": "azure-architecture",
-    "prompt": "How does an availability zone differ from a region?",
-    "answer": "A zone is a separate location inside a region. A region is a larger geographical deployment area."
+    "prompt": "What is an Azure region?",
+    "answer": "A geographical area containing one or more datacenters connected by a low-latency network."
+  },
+  {
+    "id": "azure-architecture-card2",
+    "conceptId": "azure-architecture",
+    "prompt": "What are availability zones?",
+    "answer": "Physically separate locations within a region, each with independent power, cooling, and networking."
+  },
+  {
+    "id": "azure-architecture-card3",
+    "conceptId": "azure-architecture",
+    "prompt": "What is a resource group?",
+    "answer": "A logical container for resources managed together; deleting it deletes its resources."
+  },
+  {
+    "id": "azure-architecture-card4",
+    "conceptId": "azure-architecture",
+    "prompt": "What is a subscription?",
+    "answer": "A unit of management, billing, and access control that contains resource groups."
+  },
+  {
+    "id": "azure-architecture-card5",
+    "conceptId": "azure-architecture",
+    "prompt": "What do management groups do?",
+    "answer": "Organize subscriptions so policies and access can be applied and inherited across them."
   }
 ]

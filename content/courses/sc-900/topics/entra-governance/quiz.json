@@ -1,35 +1,261 @@
 [
   {
-    "id": "entra-governance-check",
+    "id": "entra-governance-q1",
     "objectiveIds": [
       "sc-900.2.4.3"
     ],
     "type": "single",
-    "prompt": "Which Entra capability makes privileged role activation time-limited and eligible on demand?",
+    "prompt": "What does Privileged Identity Management provide?",
     "choices": [
       {
         "id": "a",
-        "text": "Privileged Identity Management",
-        "rationale": "PIM can require activation controls and constrain the active period."
+        "text": "Permanent administrator access for all IT staff",
+        "rationale": "PIM reduces standing access."
       },
       {
         "id": "b",
-        "text": "Access reviews alone",
-        "rationale": "Reviews reevaluate existing access and do not provide just-in-time activation by themselves."
+        "text": "Just-in-time activation of eligible roles",
+        "rationale": "Users activate privileged roles only when needed, for a limited time."
       },
       {
         "id": "c",
-        "text": "Azure DNS",
-        "rationale": "DNS resolves names and does not govern privileged identities."
+        "text": "Automatic deletion of all guest users",
+        "rationale": "That is not PIM's function."
+      },
+      {
+        "id": "d",
+        "text": "Encryption of Azure storage",
+        "rationale": "Not related to PIM."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-governance-q2",
+    "objectiveIds": [
+      "sc-900.2.4.2"
+    ],
+    "type": "single",
+    "prompt": "Each quarter, managers should confirm whether their staff still need access to a sensitive app, with unconfirmed access removed. What should be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Password Protection",
+        "rationale": "That blocks weak passwords."
+      },
+      {
+        "id": "b",
+        "text": "Access reviews with auto-apply",
+        "rationale": "Reviews confirm access and can remove denied or unreviewed access."
+      },
+      {
+        "id": "c",
+        "text": "Security defaults",
+        "rationale": "Those set baseline MFA."
+      },
+      {
+        "id": "d",
+        "text": "Azure Policy",
+        "rationale": "Policy governs resource configuration."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-governance-q3",
+    "objectiveIds": [
+      "sc-900.2.4.4"
+    ],
+    "type": "single",
+    "prompt": "A user's credentials are found in a public data leak. Which risk type does ID Protection raise?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sign-in risk only",
+        "rationale": "Leaked credentials indicate the account itself is compromised."
+      },
+      {
+        "id": "b",
+        "text": "User risk",
+        "rationale": "User risk reflects the probability that the account is compromised."
+      },
+      {
+        "id": "c",
+        "text": "Device risk",
+        "rationale": "Not an ID Protection risk type for this detection."
+      },
+      {
+        "id": "d",
+        "text": "Storage risk",
+        "rationale": "Not an identity risk type."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-governance-q4",
+    "objectiveIds": [
+      "sc-900.2.4.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which can PIM require before a role is activated? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Multifactor authentication",
+        "rationale": "PIM can enforce MFA on activation."
+      },
+      {
+        "id": "b",
+        "text": "Approval from a designated approver",
+        "rationale": "Activation can require approval."
+      },
+      {
+        "id": "c",
+        "text": "A business justification",
+        "rationale": "Users can be required to explain why."
+      },
+      {
+        "id": "d",
+        "text": "A new device purchase",
+        "rationale": "Not a PIM requirement."
+      },
+      {
+        "id": "e",
+        "text": "Deleting the user's mailbox",
+        "rationale": "Not related."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-governance-q5",
+    "objectiveIds": [
+      "sc-900.2.4.1"
+    ],
+    "type": "single",
+    "prompt": "Partner charity volunteers need a set of apps and a Teams channel, approved by a branch manager and expiring after six months. Which feature fits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Privileged Identity Management",
+        "rationale": "PIM is for privileged roles."
+      },
+      {
+        "id": "b",
+        "text": "An entitlement management access package",
+        "rationale": "Packages bundle resources with approval and expiry."
+      },
+      {
+        "id": "c",
+        "text": "ID Protection risk policy",
+        "rationale": "That responds to risk."
+      },
+      {
+        "id": "d",
+        "text": "Pass-through authentication",
+        "rationale": "That is a hybrid sign-in method."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "entra-governance-q6",
+    "objectiveIds": [
+      "sc-900.2.4.4"
+    ],
+    "type": "boolean",
+    "prompt": "Risk-based Conditional Access can require a secure password change when user risk is high.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "This is a common risk-based remediation."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Requiring a password change for high user risk is a standard policy."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
         "accessed": "2026-12-09"
       }
     ]

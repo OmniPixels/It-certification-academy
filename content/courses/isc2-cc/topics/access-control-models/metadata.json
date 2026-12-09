@@ -5,12 +5,20 @@
   "objectives": [
     "3.2"
   ],
-  "minutes": 10,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/role-based-access-control",
       "accessed": "2026-12-09"
     }
   ]

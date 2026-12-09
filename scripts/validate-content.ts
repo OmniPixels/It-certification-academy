@@ -1,6 +1,9 @@
 import { courses, getBlock, validateCatalog } from "../lib/content";
+import { blockIssues, topicIssues } from "../lib/quality";
+
 validateCatalog();
-let missing = 0;
+let failures = 0;
+const checkedBlocks = new Set<string>();
 for (const course of courses) {
   const topics = course.domains.flatMap(d => d.topics);
   if (!course.outline.verified) {
@@ -15,6 +18,22 @@ for (const course of courses) {
     counts[reviewed ? "reviewed" : matching.length ? "drafted" : "missing"]++;
   }
   console.log(course.shortTitle, "verified outline", topics.length + " topic(s)", counts);
-  missing += counts.missing;
+  failures += counts.missing;
+
+  const issues: string[] = [];
+  for (const topic of topics) {
+    const blocks = topic.blocks.map(getBlock);
+    for (const block of blocks) {
+      if (checkedBlocks.has(block.id)) continue;
+      checkedBlocks.add(block.id);
+      issues.push(...blockIssues(block));
+    }
+    issues.push(...topicIssues(`${course.id}/${topic.id}`, blocks));
+  }
+  for (const issue of issues) console.log("  quality:", issue);
+  failures += issues.length;
 }
-if (missing) process.exitCode = 1;
+if (failures) {
+  console.log(`${failures} problem(s) found.`);
+  process.exitCode = 1;
+}

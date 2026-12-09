@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Azure sign-in, access decisions and defense in depth</title>
+  <desc id="d">A user authenticates with Entra ID; Conditional Access evaluates signals and allows, requires MFA or blocks; Azure RBAC checks role and scope. Seven concentric defense-in-depth layers surround data, monitored by Defender for Cloud.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="12">
+      <rect x="20" y="30" width="110" height="60" rx="10" fill="#ffffff" stroke="#9879d2" stroke-width="2"/><text x="75" y="56" font-weight="bold">Staff member</text><text x="75" y="74">signs in</text>
+      <rect x="20" y="110" width="110" height="70" rx="10" fill="#dbe6f6"/><text x="75" y="134" font-weight="bold">Entra ID</text><text x="75" y="152">passwordless</text><text x="75" y="168">or MFA</text>
+      <rect x="20" y="200" width="110" height="88" rx="10" fill="#fbe7cf"/><text x="75" y="222" font-weight="bold">Conditional</text><text x="75" y="238" font-weight="bold">Access</text><text x="75" y="256">user, location,</text><text x="75" y="272">device, risk</text>
+      <rect x="20" y="308" width="110" height="72" rx="10" fill="#d8efe3"/><text x="75" y="332" font-weight="bold">Azure RBAC</text><text x="75" y="350">role at scope</text><text x="75" y="366">e.g. Reader on RG</text>
+    </g>
+    <g stroke="#35215d" stroke-width="2" fill="#35215d"><path d="M75 90 V104"/><path d="M70 102 L75 110 L80 102Z"/><path d="M75 180 V194"/><path d="M70 192 L75 200 L80 192Z"/><path d="M75 288 V302"/><path d="M70 300 L75 308 L80 300Z"/></g>
+    <g font-size="11">
+      <rect x="140" y="214" width="80" height="20" rx="4" fill="#d8efe3"/><text x="180" y="228">allow</text>
+      <rect x="140" y="238" width="80" height="20" rx="4" fill="#fbe7cf"/><text x="180" y="252">require MFA</text>
+      <rect x="140" y="262" width="80" height="20" rx="4" fill="#f9d9d9"/><text x="180" y="276">block</text>
+    </g>
+    <circle cx="440" cy="205" r="180" fill="#dfd6fa"/>
+    <circle cx="440" cy="205" r="155" fill="#e9e2fb"/>
+    <circle cx="440" cy="205" r="130" fill="#dbe6f6"/>
+    <circle cx="440" cy="205" r="105" fill="#e4ecf8"/>
+    <circle cx="440" cy="205" r="80" fill="#d8efe3"/>
+    <circle cx="440" cy="205" r="55" fill="#e6f4ec"/>
+    <circle cx="440" cy="205" r="30" fill="#35215d"/>
+    <g font-size="12">
+      <text x="440" y="40">Physical security</text><text x="440" y="65">Identity and access</text><text x="440" y="90">Perimeter</text>
+      <text x="440" y="115">Network</text><text x="440" y="140">Compute</text><text x="440" y="165">Application</text>
+      <text x="440" y="210" fill="#ffffff" font-weight="bold">Data</text>
+    </g>
+    <rect x="600" y="300" width="105" height="80" rx="10" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="652" y="324" font-size="12" font-weight="bold">Defender</text><text x="652" y="340" font-size="12" font-weight="bold">for Cloud</text><text x="652" y="360" font-size="11">secure score</text>
+  </g>
+</svg>

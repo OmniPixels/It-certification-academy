@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-compute-recall",
+    "id": "azure-compute-card1",
     "conceptId": "azure-compute",
-    "prompt": "What are core resources behind an Azure VM?",
-    "answer": "A VM size and image, OS and optional data disks, and networking such as a NIC and subnet."
+    "prompt": "Compare VMs, containers, and functions.",
+    "answer": "VMs: full OS and control. Containers: lightweight app packages sharing the host OS. Functions: event-driven code, no servers."
+  },
+  {
+    "id": "azure-compute-card2",
+    "conceptId": "azure-compute",
+    "prompt": "What are Virtual Machine Scale Sets?",
+    "answer": "Groups of identical, load-balanced VMs that scale automatically."
+  },
+  {
+    "id": "azure-compute-card3",
+    "conceptId": "azure-compute",
+    "prompt": "What do availability sets use?",
+    "answer": "Fault domains and update domains to spread VMs within a datacenter."
+  },
+  {
+    "id": "azure-compute-card4",
+    "conceptId": "azure-compute",
+    "prompt": "What is Azure Virtual Desktop?",
+    "answer": "A service that delivers Windows desktops and apps running in Azure to users on many devices."
+  },
+  {
+    "id": "azure-compute-card5",
+    "conceptId": "azure-compute",
+    "prompt": "What is Azure App Service?",
+    "answer": "Managed PaaS for hosting web apps, APIs, and mobile back ends."
   }
 ]

@@ -1,36 +1,262 @@
 [
   {
-    "id": "endpoint-compliance-check",
+    "id": "endpoint-compliance-q1",
     "objectiveIds": [
       "cisco-ccst.3.3"
     ],
     "type": "single",
-    "prompt": "What is the best evidence that a specific device meets the encryption policy?",
+    "prompt": "Why are asset inventories listed first in the CIS Controls?",
     "choices": [
       {
+        "id": "a",
+        "text": "Inventories are required before any software licensing audit can begin",
+        "rationale": "Licensing benefits from inventory, but the security reason is broader."
+      },
+      {
         "id": "b",
-        "text": "Its original purchase date",
-        "rationale": "This does not meet the requirement in the scenario. A current, identified measurement shows whether the required control is active."
+        "text": "Other controls depend on knowing which assets exist",
+        "rationale": "Patching, monitoring, and response all assume you know what devices and software you have."
       },
       {
         "id": "c",
-        "text": "A user saying it has always worked",
-        "rationale": "This does not address the evidence in the scenario. A current, identified measurement shows whether the required control is active."
+        "text": "They replace the need for endpoint protection",
+        "rationale": "Inventory supports protection but does not replace it."
       },
       {
-        "id": "a",
-        "text": "Current device posture evidence matched to the asset record",
-        "rationale": "A current, identified measurement shows whether the required control is active."
+        "id": "d",
+        "text": "They are the cheapest control to implement",
+        "rationale": "Cost is not the reason for the ordering."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-compliance-q2",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "single",
+    "prompt": "A scan finds a device on the staff VLAN that is not in the management platform. What is the best next step?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ignore it, because it has a valid IP address",
+        "rationale": "Receiving an address does not mean a device is approved or secure."
+      },
+      {
+        "id": "b",
+        "text": "Delete its DHCP lease and wait to see whether it comes back onto the network",
+        "rationale": "This does not identify the device or prevent it rejoining."
+      },
+      {
+        "id": "c",
+        "text": "Identify its owner, then enroll or isolate it",
+        "rationale": "Unmanaged devices should be brought under management or isolated."
+      },
+      {
+        "id": "d",
+        "text": "Run a remote wipe on it immediately",
+        "rationale": "You cannot wipe an unmanaged device, and it may belong to someone personally."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-compliance-q3",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which policies are typical for MDM-managed devices? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Require a screen lock and auto-lock",
+        "rationale": "This protects devices left unattended."
+      },
+      {
+        "id": "b",
+        "text": "Require device encryption",
+        "rationale": "Encryption protects data if a device is lost."
+      },
+      {
+        "id": "c",
+        "text": "Block jailbroken or rooted devices",
+        "rationale": "Jailbreaking bypasses the OS security model."
+      },
+      {
+        "id": "d",
+        "text": "Allow users to disable endpoint protection when it slows them down",
+        "rationale": "Turning protection off defeats the purpose of the policy."
+      },
+      {
+        "id": "e",
+        "text": "Turn off automatic updates to avoid interruptions",
+        "rationale": "Updates are needed to fix security flaws."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-compliance-q4",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "single",
+    "prompt": "An employee leaves and their personal phone has company email under a BYOD program. What should IT do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Factory reset the entire phone remotely",
+        "rationale": "A full reset would erase personal data that the company has no right to delete."
+      },
+      {
+        "id": "b",
+        "text": "Selectively wipe the work profile or company app data",
+        "rationale": "Selective wipe removes company data while leaving personal content alone."
+      },
+      {
+        "id": "c",
+        "text": "Nothing, because the employee owns the phone",
+        "rationale": "Company data must still be removed when access ends."
+      },
+      {
+        "id": "d",
+        "text": "Ask the employee to forward all work emails to IT first",
+        "rationale": "Forwarding spreads company data further."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-compliance-q5",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "single",
+    "prompt": "What is the most reliable way to protect data on an encrypted laptop drive before it is recycled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delete all user files and empty the recycle bin",
+        "rationale": "Deleted files can often be recovered from the drive."
+      },
+      {
+        "id": "b",
+        "text": "Reinstall the operating system over the old installation and user profiles",
+        "rationale": "Reinstalling can leave much old data recoverable."
+      },
+      {
+        "id": "c",
+        "text": "Cryptographic erase by destroying the encryption key",
+        "rationale": "Without the key, the encrypted data cannot be read."
+      },
+      {
+        "id": "d",
+        "text": "Rename the drive and change its letter",
+        "rationale": "Renaming does nothing to the stored data."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "endpoint-compliance-q6",
+    "objectiveIds": [
+      "cisco-ccst.3.3"
+    ],
+    "type": "boolean",
+    "prompt": "Conditional access can block a non-compliant device from company resources until it meets policy.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Compliance status can feed access decisions, blocking unhealthy devices."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Linking compliance to access is a core feature of conditional access."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cisecurity.org/controls",
+        "accessed": "2026-12-09"
       }
     ]
   }

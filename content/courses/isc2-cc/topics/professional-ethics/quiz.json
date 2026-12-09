@@ -1,35 +1,255 @@
 [
   {
-    "id": "professional-ethics-check",
+    "id": "professional-ethics-q1",
     "objectiveIds": [
       "1.5"
     ],
     "type": "single",
-    "prompt": "A supervisor asks you to suppress a confirmed and material security exception. What is the best initial professional response?",
+    "prompt": "Which ISC2 canon comes first in priority?",
     "choices": [
       {
         "id": "a",
-        "text": "Preserve the record and raise the concern through the approved process",
-        "rationale": "This preserves accurate evidence and limits disclosure to authorized channels."
+        "text": "Advance and protect the profession",
+        "rationale": "This is the fourth canon."
       },
       {
         "id": "b",
-        "text": "Publish the underlying records immediately",
-        "rationale": "That can expose confidential information and exceed your authority."
+        "text": "Provide diligent and competent service to principals",
+        "rationale": "This is the third canon."
       },
       {
         "id": "c",
-        "text": "Delete the exception because a manager requested it",
-        "rationale": "Deleting accurate material evidence can mislead decision-makers."
+        "text": "Protect society and the infrastructure",
+        "rationale": "The first canon places society and infrastructure above all else."
+      },
+      {
+        "id": "d",
+        "text": "Act honorably, honestly, justly, responsibly, and legally",
+        "rationale": "This is the second canon."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "professional-ethics-q2",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "single",
+    "prompt": "A manager asks you to delete an accurate but unfavorable finding from a security report. What should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delete it, because duty to your employer comes first",
+        "rationale": "Serving principals ranks below acting honestly."
+      },
+      {
+        "id": "b",
+        "text": "Publish the full report online to expose the problem",
+        "rationale": "Public disclosure can harm people and skips proper channels."
+      },
+      {
+        "id": "c",
+        "text": "Keep the finding and escalate through proper channels",
+        "rationale": "Honest reporting and internal escalation follow the canons."
+      },
+      {
+        "id": "d",
+        "text": "Quietly change the severity to make it less noticeable",
+        "rationale": "Altering accurate findings is dishonest."
+      }
+    ],
+    "correctIds": [
+      "c"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "professional-ethics-q3",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "single",
+    "prompt": "An organization reviews a vendor's data handling and tests an AI tool's outputs before deciding. What is this an example of?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Due diligence",
+        "rationale": "Investigating and verifying facts before acting is due diligence."
+      },
+      {
+        "id": "b",
+        "text": "Due care",
+        "rationale": "Due care is the protective action taken based on what was learned."
+      },
+      {
+        "id": "c",
+        "text": "Risk transfer",
+        "rationale": "Reviewing the vendor does not shift financial impact."
+      },
+      {
+        "id": "d",
+        "text": "Separation of duties",
+        "rationale": "Separation of duties splits tasks between people."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "professional-ethics-q4",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "single",
+    "prompt": "While fixing a printer driver, a technician notices a folder named \"Salaries\" on the user's desktop. What should they do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Open it briefly to check that it is not malware",
+        "rationale": "Opening unrelated files exceeds the authorized task."
+      },
+      {
+        "id": "b",
+        "text": "Leave it alone and complete the assigned task",
+        "rationale": "Staying within scope protects privacy and trust."
+      },
+      {
+        "id": "c",
+        "text": "Copy it to a USB drive for safekeeping",
+        "rationale": "Copying sensitive data without authorization violates confidentiality."
+      },
+      {
+        "id": "d",
+        "text": "Mention its contents to colleagues later",
+        "rationale": "Sharing what you saw breaches confidentiality."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "professional-ethics-q5",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which actions reflect the canon \"Act honorably, honestly, justly, responsibly, and legally\"? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Reporting your own configuration mistake promptly",
+        "rationale": "Honesty includes owning errors."
+      },
+      {
+        "id": "b",
+        "text": "Disclosing a conflict of interest when recommending a vendor",
+        "rationale": "Transparency about conflicts is just and honorable."
+      },
+      {
+        "id": "c",
+        "text": "Overstating your experience to win a project",
+        "rationale": "Misrepresenting qualifications is dishonest."
+      },
+      {
+        "id": "d",
+        "text": "Testing a partner's network without permission to prove a point",
+        "rationale": "Unauthorized testing is not legal or responsible."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "professional-ethics-q6",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "boolean",
+    "prompt": "Due care means taking the reasonable protective actions a prudent person would take.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Due care is \"doing\" what is reasonable to protect assets."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is the definition of due care."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.isc2.org/ethics",
         "accessed": "2026-12-09"
       }
     ]

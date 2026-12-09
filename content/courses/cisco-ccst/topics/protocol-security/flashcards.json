@@ -1,8 +1,32 @@
 [
   {
-    "id": "protocol-security-recall",
+    "id": "protocol-security-card1",
     "conceptId": "protocol-security",
-    "prompt": "The intended server resolves to different addresses on two kiosks. Which service should support check first?",
-    "answer": "DNS resolution and the configured resolver. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+    "prompt": "What secure protocols replace Telnet, HTTP, and FTP?",
+    "answer": "SSH (22), HTTPS (443), and SFTP (22) or FTPS (990)."
+  },
+  {
+    "id": "protocol-security-card2",
+    "conceptId": "protocol-security",
+    "prompt": "What is the key difference between TCP and UDP?",
+    "answer": "TCP is connection-oriented and reliable; UDP is connectionless, faster, and has no retransmission."
+  },
+  {
+    "id": "protocol-security-card3",
+    "conceptId": "protocol-security",
+    "prompt": "Which switch features protect against forged ARP and rogue DHCP?",
+    "answer": "Dynamic ARP Inspection and DHCP snooping."
+  },
+  {
+    "id": "protocol-security-card4",
+    "conceptId": "protocol-security",
+    "prompt": "What ports do DNS, DHCP, and RDP use?",
+    "answer": "DNS 53 (UDP and TCP), DHCP 67 and 68 (UDP), RDP 3389 (TCP)."
+  },
+  {
+    "id": "protocol-security-card5",
+    "conceptId": "protocol-security",
+    "prompt": "What does DNSSEC add to DNS?",
+    "answer": "Digital signatures so resolvers can verify that records are authentic and unchanged."
   }
 ]

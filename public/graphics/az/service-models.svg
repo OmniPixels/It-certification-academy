@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">IaaS, PaaS and SaaS stacks</title>
+  <desc id="d">Three stacks of layers from data down to networking. Customer-managed layers are orange and provider-managed layers blue. IaaS customer manages down to the operating system; PaaS customer manages data and application; SaaS provider manages nearly everything.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g font-size="16" font-weight="bold"><text x="130" y="34">IaaS</text><text x="360" y="34">PaaS</text><text x="590" y="34">SaaS</text></g>
+    <g font-size="12">
+      <rect x="40" y="46" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="130" y="66">Data</text>
+      <rect x="40" y="80" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="130" y="100">Application</text>
+      <rect x="40" y="114" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="130" y="134">Runtime, middleware</text>
+      <rect x="40" y="148" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="130" y="168">Operating system</text>
+      <rect x="40" y="182" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="130" y="202">Virtualization</text>
+      <rect x="40" y="216" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="130" y="236">Servers</text>
+      <rect x="40" y="250" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="130" y="270">Storage, networking</text>
+      <rect x="270" y="46" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="360" y="66">Data</text>
+      <rect x="270" y="80" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="360" y="100">Application</text>
+      <rect x="270" y="114" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="360" y="134">Runtime, middleware</text>
+      <rect x="270" y="148" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="360" y="168">Operating system</text>
+      <rect x="270" y="182" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="360" y="202">Virtualization</text>
+      <rect x="270" y="216" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="360" y="236">Servers</text>
+      <rect x="270" y="250" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="360" y="270">Storage, networking</text>
+      <rect x="500" y="46" width="180" height="30" rx="4" fill="#fbe7cf"/><text x="590" y="66">Data, users, settings</text>
+      <rect x="500" y="80" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="100">Application</text>
+      <rect x="500" y="114" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="134">Runtime, middleware</text>
+      <rect x="500" y="148" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="168">Operating system</text>
+      <rect x="500" y="182" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="202">Virtualization</text>
+      <rect x="500" y="216" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="236">Servers</text>
+      <rect x="500" y="250" width="180" height="30" rx="4" fill="#dbe6f6"/><text x="590" y="270">Storage, networking</text>
+    </g>
+    <g font-size="12"><text x="130" y="302">e.g. Virtual Machines</text><text x="360" y="302">e.g. App Service, SQL Database</text><text x="590" y="302">e.g. Microsoft 365</text></g>
+    <path d="M60 340 H660" stroke="#35215d" stroke-width="3"/><path d="M60 334 L48 340 L60 346Z" fill="#35215d"/><path d="M660 334 L672 340 L660 346Z" fill="#35215d"/>
+    <text x="130" y="366" font-size="13" font-weight="bold">more control</text>
+    <text x="590" y="366" font-size="13" font-weight="bold">less to manage</text>
+    <rect x="270" y="372" width="14" height="12" fill="#fbe7cf"/><text x="320" y="383" font-size="11">customer</text>
+    <rect x="370" y="372" width="14" height="12" fill="#dbe6f6"/><text x="422" y="383" font-size="11">provider</text>
+  </g>
+</svg>

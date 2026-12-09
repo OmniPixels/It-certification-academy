@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Small-office wireless design</title>
+  <desc id="d">A controller manages access points. A staff SSID uses WPA3-Enterprise with RADIUS and maps to the staff VLAN. A guest SSID with isolation maps to an internet-only guest VLAN. An evil twin outside copies the staff SSID name.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="15" y="15" width="520" height="370" rx="16" fill="#ffffff" stroke="#9879d2" stroke-width="2" stroke-dasharray="8 5"/>
+    <text x="275" y="40" font-size="15" font-weight="bold">Office building</text>
+    <rect x="200" y="55" width="150" height="44" rx="10" fill="#dbe6f6" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="275" y="83" font-size="15" font-weight="bold">Wireless controller</text>
+    <path d="M240 99 L150 130 M310 99 L400 130" stroke="#35215d" stroke-width="2"/>
+    <circle cx="150" cy="150" r="20" fill="#35215d"/><text x="150" y="155" font-size="12" fill="#ffffff">AP</text>
+    <circle cx="400" cy="150" r="20" fill="#35215d"/><text x="400" y="155" font-size="12" fill="#ffffff">AP</text>
+    <rect x="35" y="200" width="230" height="120" rx="12" fill="#d8efe3" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="150" y="226" font-size="15" font-weight="bold">SSID: Office-Staff</text>
+    <text x="150" y="250" font-size="13">WPA3-Enterprise · 802.1X</text>
+    <text x="150" y="272" font-size="13">individual logins via RADIUS</text>
+    <text x="150" y="296" font-size="13" font-weight="bold">→ Staff VLAN</text>
+    <rect x="285" y="200" width="230" height="120" rx="12" fill="#fbe7cf" stroke="#b8661a" stroke-width="2"/>
+    <text x="400" y="226" font-size="15" font-weight="bold">SSID: Office-Guest</text>
+    <text x="400" y="250" font-size="13">WPA3-Personal or Enhanced Open</text>
+    <text x="400" y="272" font-size="13">client isolation on</text>
+    <text x="400" y="296" font-size="13" font-weight="bold">→ Guest VLAN, internet only</text>
+    <path d="M150 170 V200 M400 170 V200" stroke="#35215d" stroke-width="2"/>
+    <text x="275" y="350" font-size="13">Disable WPS · change default passwords · enable PMF</text>
+    <rect x="560" y="110" width="145" height="130" rx="12" fill="#f9d9d9" stroke="#b23b3b" stroke-width="2"/>
+    <text x="632" y="138" font-size="15" font-weight="bold" fill="#b23b3b">Evil twin</text>
+    <text x="632" y="162" font-size="13">car park</text>
+    <text x="632" y="186" font-size="13">broadcasts</text>
+    <text x="632" y="206" font-size="13">"Office-Staff"</text>
+    <text x="632" y="228" font-size="12">found by rogue AP scan</text>
+    <path d="M560 175 Q 500 120 422 150" stroke="#b23b3b" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  </g>
+</svg>

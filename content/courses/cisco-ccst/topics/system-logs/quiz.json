@@ -1,36 +1,256 @@
 [
   {
-    "id": "system-logs-check",
+    "id": "system-logs-q1",
     "objectiveIds": [
       "cisco-ccst.3.5"
     ],
     "type": "single",
-    "prompt": "What makes a sequence drawn from multiple systems more reliable?",
+    "prompt": "Which Windows event ID records a failed logon?",
     "choices": [
       {
         "id": "a",
-        "text": "Normalize timestamps and cross-check source and actor details",
-        "rationale": "Time alignment and corroboration make the sequence easier to verify."
+        "text": "4624",
+        "rationale": "4624 records a successful logon."
       },
       {
         "id": "b",
-        "text": "Assume the first log is always correct",
-        "rationale": "This does not meet the requirement in the scenario. Time alignment and corroboration make the sequence easier to verify."
+        "text": "4625",
+        "rationale": "4625 is logged when a logon attempt fails."
       },
       {
         "id": "c",
-        "text": "Remove entries that do not match the first theory",
-        "rationale": "This does not address the evidence in the scenario. Time alignment and corroboration make the sequence easier to verify."
+        "text": "4720",
+        "rationale": "4720 records the creation of a user account."
+      },
+      {
+        "id": "d",
+        "text": "7045",
+        "rationale": "7045 records a new service being installed."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "system-logs-q2",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "single",
+    "prompt": "A server shows hundreds of 4625 events from one IP address followed by a 4624 for the same account. What does this most likely indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A user who forgot their password and then remembered it",
+        "rationale": "Hundreds of attempts in minutes is not normal user behavior."
+      },
+      {
+        "id": "b",
+        "text": "A successful password guessing attack",
+        "rationale": "Many failures followed by a success from the same source suggests guessing worked."
+      },
+      {
+        "id": "c",
+        "text": "A normal service account restart",
+        "rationale": "Service restarts do not produce hundreds of failed logons."
+      },
+      {
+        "id": "d",
+        "text": "Log corruption caused by a full disk",
+        "rationale": "Disk problems do not produce this specific sequence of security events."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "system-logs-q3",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "single",
+    "prompt": "In syslog, which severity level is the most severe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0, Emergency",
+        "rationale": "Level 0 means the system is unusable."
+      },
+      {
+        "id": "b",
+        "text": "7, Debugging",
+        "rationale": "Level 7 is the least severe, used for troubleshooting output."
+      },
+      {
+        "id": "c",
+        "text": "5, Notice",
+        "rationale": "Level 5 is a normal but significant condition."
+      },
+      {
+        "id": "d",
+        "text": "3, Error",
+        "rationale": "Level 3 is an error, less severe than levels 0 to 2."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "system-logs-q4",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "single",
+    "prompt": "Why should every device synchronize its clock with NTP?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NTP encrypts log files in transit",
+        "rationale": "NTP synchronizes time; it does not encrypt logs."
+      },
+      {
+        "id": "b",
+        "text": "NTP reduces the size of stored logs",
+        "rationale": "Time synchronization does not change log size."
+      },
+      {
+        "id": "c",
+        "text": "Correlation depends on accurate timestamps",
+        "rationale": "Without consistent time, events from different systems appear in the wrong order."
+      },
+      {
+        "id": "d",
+        "text": "NTP is required for syslog messages to be sent from any device at all",
+        "rationale": "Syslog works without NTP, but the timestamps may be wrong."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "system-logs-q5",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which events on a workstation deserve immediate investigation? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Event 1102, security audit log cleared",
+        "rationale": "Attackers clear logs to hide activity."
+      },
+      {
+        "id": "b",
+        "text": "Event 4720 followed by 4732 at 3 a.m. with no change ticket",
+        "rationale": "A new account added to a group overnight without approval suggests a backdoor."
+      },
+      {
+        "id": "c",
+        "text": "Event 4624 for the assigned user at 9 a.m.",
+        "rationale": "A normal logon at the start of the workday is expected."
+      },
+      {
+        "id": "d",
+        "text": "Event 4634 when the user signs off at 5 p.m.",
+        "rationale": "Routine logoffs are expected."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "system-logs-q6",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "boolean",
+    "prompt": "Forwarding logs to a central server helps preserve evidence if an attacker clears logs on the device.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Central copies survive even when local logs are deleted."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Central collection is a key protection against local log tampering."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+        "accessed": "2026-12-09"
       }
     ]
   }

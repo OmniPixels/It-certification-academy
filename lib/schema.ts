@@ -34,6 +34,8 @@ export const questions = z.array(z.object({
   sources: z.array(source).min(1),
 }));
 export const flashcards = z.array(z.object({ id: slug, conceptId: slug, prompt: z.string().min(1), answer: z.string().min(1) }));
+export const catalog = z.object({ courses: z.array(slug).min(1) });
+export const pronunciations = z.record(z.string().regex(/^[A-Za-z0-9+]+$/), z.string().min(1));
 export type Course = z.infer<typeof syllabus>;
 export type Topic = z.infer<typeof topic>;
 export type Metadata = z.infer<typeof metadata>;

@@ -1,26 +1,75 @@
 [
   {
-    "id": "security-monitoring-check",
+    "id": "security-monitoring-q1",
     "objectiveIds": [
       "5.2"
     ],
     "type": "single",
-    "prompt": "Why should an analyst correlate endpoint evidence with a suspicious sign-in alert?",
+    "prompt": "Which best describes a security incident?",
     "choices": [
       {
-        "id": "c",
-        "text": "It removes the need to record a triage decision",
-        "rationale": "The decision and its evidence should remain auditable."
-      },
-      {
         "id": "a",
-        "text": "Corroboration can improve confidence and show what was affected",
-        "rationale": "The combined observations help prioritize the alert and identify likely scope."
+        "text": "Any logged event",
+        "rationale": "Most events are routine."
       },
       {
         "id": "b",
-        "text": "It automatically proves an adversary’s identity",
-        "rationale": "Events and behaviors rarely establish identity by themselves."
+        "text": "Any alert raised by the SIEM",
+        "rationale": "Alerts need triage; many are false positives."
+      },
+      {
+        "id": "c",
+        "text": "Actual or threatened harm to CIA",
+        "rationale": "Incidents involve actual or threatened harm or policy violations."
+      },
+      {
+        "id": "d",
+        "text": "A scheduled vulnerability scan",
+        "rationale": "An authorized scan is planned activity."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-monitoring-q2",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "single",
+    "prompt": "Analysts cannot match events from a firewall and a server because their times differ by several minutes. What should be fixed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clock synchronization, such as NTP",
+        "rationale": "Synchronized time lets events from different systems be correlated."
+      },
+      {
+        "id": "b",
+        "text": "Log retention length",
+        "rationale": "Retention affects how long logs exist, not timestamp accuracy."
+      },
+      {
+        "id": "c",
+        "text": "Firewall rule order",
+        "rationale": "Rule order affects traffic decisions, not timestamps."
+      },
+      {
+        "id": "d",
+        "text": "Password complexity",
+        "rationale": "Passwords are unrelated to log correlation."
       }
     ],
     "correctIds": [
@@ -30,6 +79,183 @@
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-monitoring-q3",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "single",
+    "prompt": "A threat feed lists an IP address that also hosts a popular shared service. What should the team do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Block it immediately at every firewall and proxy",
+        "rationale": "A shared address may serve many innocent users."
+      },
+      {
+        "id": "b",
+        "text": "Check local evidence before deciding",
+        "rationale": "Intelligence needs corroboration with local activity and time ranges."
+      },
+      {
+        "id": "c",
+        "text": "Ignore the feed permanently",
+        "rationale": "Intelligence is useful when applied in context."
+      },
+      {
+        "id": "d",
+        "text": "Publicly name the attacker",
+        "rationale": "One indicator does not establish attribution."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-monitoring-q4",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which practices protect the value of logs? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Centralizing logs away from the source systems",
+        "rationale": "Attackers on one system cannot easily erase central copies."
+      },
+      {
+        "id": "b",
+        "text": "Restricting who can modify or delete logs",
+        "rationale": "Integrity of evidence depends on limited access."
+      },
+      {
+        "id": "c",
+        "text": "Retaining logs for the required period",
+        "rationale": "Investigations need logs that still exist."
+      },
+      {
+        "id": "d",
+        "text": "Recording users' passwords in the logs",
+        "rationale": "Logs should never contain secrets."
+      },
+      {
+        "id": "e",
+        "text": "Turning off logging on busy servers",
+        "rationale": "Busy servers are often important to monitor."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-monitoring-q5",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "single",
+    "prompt": "Analysts start ignoring alerts because most turn out to be harmless. What is this called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Defense in depth",
+        "rationale": "That is layering controls."
+      },
+      {
+        "id": "b",
+        "text": "Alert fatigue",
+        "rationale": "Too many false positives cause analysts to miss real alerts."
+      },
+      {
+        "id": "c",
+        "text": "Non-repudiation",
+        "rationale": "That is proof that someone performed an action."
+      },
+      {
+        "id": "d",
+        "text": "Least privilege",
+        "rationale": "That is limiting permissions."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "security-monitoring-q6",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "boolean",
+    "prompt": "MITRE ATT&CK describes adversary tactics and techniques to help organize findings and find detection gaps.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "ATT&CK is a common framework for describing observed adversary behavior."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "ATT&CK is widely used for exactly this purpose."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/92/r1/ipd",
         "accessed": "2026-12-09"
       }
     ]

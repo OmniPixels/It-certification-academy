@@ -1,8 +1,32 @@
 [
   {
-    "id": "wireless-security-recall",
+    "id": "wireless-security-card1",
     "conceptId": "wireless-security",
-    "prompt": "Which change best isolates patron traffic from staff systems?",
-    "answer": "Place the guest SSID on a separate network with enforced access rules. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+    "prompt": "Rank WEP, WPA, WPA2, and WPA3 from weakest to strongest.",
+    "answer": "WEP, WPA (TKIP), WPA2 (AES), WPA3 (SAE and PMF)."
+  },
+  {
+    "id": "wireless-security-card2",
+    "conceptId": "wireless-security",
+    "prompt": "What does WPA3's SAE protect against?",
+    "answer": "Offline dictionary attacks on a captured handshake."
+  },
+  {
+    "id": "wireless-security-card3",
+    "conceptId": "wireless-security",
+    "prompt": "How does Enterprise mode differ from Personal mode?",
+    "answer": "Enterprise uses 802.1X and RADIUS with individual credentials; Personal uses one shared passphrase."
+  },
+  {
+    "id": "wireless-security-card4",
+    "conceptId": "wireless-security",
+    "prompt": "What is an evil twin?",
+    "answer": "An attacker's access point that copies a legitimate SSID to lure users into connecting."
+  },
+  {
+    "id": "wireless-security-card5",
+    "conceptId": "wireless-security",
+    "prompt": "Why are hidden SSIDs and MAC filtering weak controls?",
+    "answer": "SSIDs are revealed when clients connect and MAC addresses can be copied, so neither provides real protection."
   }
 ]

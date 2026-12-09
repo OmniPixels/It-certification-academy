@@ -1,8 +1,32 @@
 [
   {
-    "id": "entra-identities-recall",
+    "id": "entra-identities-card1",
     "conceptId": "entra-identities",
-    "prompt": "What does hybrid identity connect?",
-    "answer": "On-premises and cloud identity environments so selected identities and sign-in behavior can be managed across both."
+    "prompt": "What is Microsoft Entra ID?",
+    "answer": "Microsoft's cloud identity and access management service."
+  },
+  {
+    "id": "entra-identities-card2",
+    "conceptId": "entra-identities",
+    "prompt": "Name the three device identity types.",
+    "answer": "Entra registered, Entra joined, and hybrid Entra joined."
+  },
+  {
+    "id": "entra-identities-card3",
+    "conceptId": "entra-identities",
+    "prompt": "What is a service principal?",
+    "answer": "The representation of an application in a tenant that defines what it can access."
+  },
+  {
+    "id": "entra-identities-card4",
+    "conceptId": "entra-identities",
+    "prompt": "What is a managed identity?",
+    "answer": "A service principal whose credentials Azure manages automatically; system- or user-assigned."
+  },
+  {
+    "id": "entra-identities-card5",
+    "conceptId": "entra-identities",
+    "prompt": "What are the three hybrid sign-in methods?",
+    "answer": "Password hash synchronization, pass-through authentication, and federation."
   }
 ]

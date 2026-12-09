@@ -1,8 +1,32 @@
 [
   {
-    "id": "entra-access-recall",
+    "id": "entra-access-card1",
     "conceptId": "entra-access",
-    "prompt": "What is the main purpose of Conditional Access?",
-    "answer": "Evaluate applicable sign-in and access signals and enforce configured grant, block or session controls."
+    "prompt": "What is Conditional Access?",
+    "answer": "An Entra ID policy engine that uses signals to block or grant access with requirements."
+  },
+  {
+    "id": "entra-access-card2",
+    "conceptId": "entra-access",
+    "prompt": "Name four Conditional Access signals.",
+    "answer": "User or group, location, device, application, client app, and risk."
+  },
+  {
+    "id": "entra-access-card3",
+    "conceptId": "entra-access",
+    "prompt": "Name three grant controls.",
+    "answer": "Require MFA, require a compliant device, require a password change (also hybrid join, approved app, terms of use)."
+  },
+  {
+    "id": "entra-access-card4",
+    "conceptId": "entra-access",
+    "prompt": "What do Microsoft Entra roles control?",
+    "answer": "Access to Entra ID resources such as users, groups, applications, and directory settings."
+  },
+  {
+    "id": "entra-access-card5",
+    "conceptId": "entra-access",
+    "prompt": "How do Entra roles differ from Azure roles?",
+    "answer": "Entra roles manage directory resources; Azure roles manage Azure resources like VMs and storage."
   }
 ]

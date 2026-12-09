@@ -1,16 +1,24 @@
 {
-  "title": "Security testing and readiness",
+  "title": "Vulnerability assessment and security testing",
   "conceptId": "security-testing",
   "prerequisites": [],
   "objectives": [
     "5.5"
   ],
-  "minutes": 11,
-  "version": 1,
+  "minutes": 7,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
       "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://owasp.org/www-community/Threat_Modeling",
       "accessed": "2026-12-09"
     }
   ]

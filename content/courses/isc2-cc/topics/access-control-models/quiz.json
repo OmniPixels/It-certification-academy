@@ -1,35 +1,261 @@
 [
   {
-    "id": "access-control-models-check",
+    "id": "access-control-models-q1",
     "objectiveIds": [
       "3.2"
     ],
     "type": "single",
-    "prompt": "A user may edit branch records only when their branch attribute matches the record and their device is managed. Which model best describes that rule?",
+    "prompt": "In which model can a file's owner decide who else may read it?",
     "choices": [
       {
-        "id": "c",
-        "text": "Mandatory access control based on sensitivity labels",
-        "rationale": "The prompt describes branch and device conditions, not a classification and clearance rule."
-      },
-      {
         "id": "a",
-        "text": "Attribute-based access control",
-        "rationale": "The decision evaluates properties of the subject, resource, and device context."
+        "text": "Discretionary access control",
+        "rationale": "DAC lets authorized owners make sharing decisions."
       },
       {
         "id": "b",
-        "text": "Discretionary access control",
-        "rationale": "The rule is centrally evaluated from attributes. No owner sharing decision is described."
+        "text": "Mandatory access control",
+        "rationale": "MAC enforces central labels that owners cannot override."
+      },
+      {
+        "id": "c",
+        "text": "Rule-based access control lists",
+        "rationale": "Rule-based control applies system-wide rules regardless of owner."
+      },
+      {
+        "id": "d",
+        "text": "Separation of duties",
+        "rationale": "Separation of duties splits tasks; it is not an access model."
       }
     ],
     "correctIds": [
       "a"
     ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-control-models-q2",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "single",
+    "prompt": "Access depends on the user's branch, the document's sensitivity, and whether the device is compliant. Which model is this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Discretionary access control",
+        "rationale": "DAC decisions are made by resource owners."
+      },
+      {
+        "id": "b",
+        "text": "Mandatory access control",
+        "rationale": "MAC uses labels and clearances, not device and branch conditions."
+      },
+      {
+        "id": "c",
+        "text": "Attribute-based access control",
+        "rationale": "ABAC evaluates attributes of subjects, resources, actions, and context."
+      },
+      {
+        "id": "d",
+        "text": "Role-based access control only",
+        "rationale": "Roles may be one attribute, but device and context conditions indicate ABAC."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-control-models-q3",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "single",
+    "prompt": "One clerk can both create a supplier and approve payments to it. What principle is violated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The need-to-know principle",
+        "rationale": "Need to know concerns information access, not splitting tasks."
+      },
+      {
+        "id": "b",
+        "text": "Separation of duties",
+        "rationale": "One person can complete a sensitive process alone."
+      },
+      {
+        "id": "c",
+        "text": "Mandatory vacations",
+        "rationale": "Vacations help detect fraud but are not the principle violated here."
+      },
+      {
+        "id": "d",
+        "text": "Defense in depth",
+        "rationale": "Defense in depth layers controls; the specific gap is task separation."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-control-models-q4",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "multiple",
+    "prompt": "Which are features of privileged access management (PAM)? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vaulting privileged credentials",
+        "rationale": "PAM stores admin credentials securely."
+      },
+      {
+        "id": "b",
+        "text": "Just-in-time elevation after approval",
+        "rationale": "Privileges are granted only when needed, for a limited time."
+      },
+      {
+        "id": "c",
+        "text": "Recording privileged sessions",
+        "rationale": "Session recording supports accountability."
+      },
+      {
+        "id": "d",
+        "text": "Sharing one admin password across the team",
+        "rationale": "Shared passwords undermine accountability and PAM goals."
+      },
+      {
+        "id": "e",
+        "text": "Giving every user permanent admin rights",
+        "rationale": "That contradicts least privilege."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-control-models-q5",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "single",
+    "prompt": "Under mandatory access control, who decides whether a user can read a labeled document?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The document's creator",
+        "rationale": "Under MAC, creators cannot override central policy."
+      },
+      {
+        "id": "b",
+        "text": "Any manager in the department that owns the document",
+        "rationale": "Managers do not override mandatory labels."
+      },
+      {
+        "id": "c",
+        "text": "The system's label policy",
+        "rationale": "Central policy compares the object label with the subject clearance."
+      },
+      {
+        "id": "d",
+        "text": "The help desk on request",
+        "rationale": "The help desk cannot override mandatory labels."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-control-models-q6",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "boolean",
+    "prompt": "Least privilege means giving each user only the permissions their tasks require.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Least privilege limits access to what is needed, for as long as it is needed."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "That is the definition of least privilege."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final",
         "accessed": "2026-12-09"
       }
     ]

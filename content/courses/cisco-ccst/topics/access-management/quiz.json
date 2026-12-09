@@ -1,36 +1,256 @@
 [
   {
-    "id": "access-management-check",
+    "id": "access-management-q1",
     "objectiveIds": [
       "cisco-ccst.1.3"
     ],
     "type": "single",
-    "prompt": "Which AAA function decides whether a verified staff member may change records?",
+    "prompt": "Which part of AAA records the commands an administrator ran on a router?",
     "choices": [
       {
-        "id": "c",
-        "text": "Accounting",
-        "rationale": "This does not address the evidence in the scenario. Authorization determines permitted actions after identity is established."
-      },
-      {
         "id": "a",
-        "text": "Authorization",
-        "rationale": "Authorization determines permitted actions after identity is established."
+        "text": "Authentication",
+        "rationale": "Authentication proves identity at sign-in; it does not record later activity."
       },
       {
         "id": "b",
-        "text": "Authentication",
-        "rationale": "This does not meet the requirement in the scenario. Authorization determines permitted actions after identity is established."
+        "text": "Authorization",
+        "rationale": "Authorization decides which commands are allowed but does not keep the record."
+      },
+      {
+        "id": "c",
+        "text": "Accounting",
+        "rationale": "Accounting logs what an authenticated identity actually did, such as each command."
+      },
+      {
+        "id": "d",
+        "text": "Identification",
+        "rationale": "Identification is the claim of an identity, such as typing a username."
       }
     ],
     "correctIds": [
-      "a"
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-management-q2",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "single",
+    "prompt": "Which sign-in combination is true multifactor authentication?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A password and a security question",
+        "rationale": "Both are something you know, so this is still single-factor."
+      },
+      {
+        "id": "b",
+        "text": "A password and a code from an authenticator app",
+        "rationale": "A password is something you know and the phone app is something you have."
+      },
+      {
+        "id": "c",
+        "text": "A long passphrase and a PIN",
+        "rationale": "Both are knowledge factors, so this does not add a second category."
+      },
+      {
+        "id": "d",
+        "text": "Two different passwords",
+        "rationale": "Two knowledge factors remain one factor type."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
-        "accessed": "2026-12-08"
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-management-q3",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "single",
+    "prompt": "A company wants per-command authorization and full encryption for administrators managing Cisco switches. Which protocol fits best?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "RADIUS, because it is the open standard",
+        "rationale": "RADIUS combines authentication and authorization and encrypts only the password field."
+      },
+      {
+        "id": "b",
+        "text": "TACACS+, because it separates AAA functions and encrypts the whole body",
+        "rationale": "TACACS+ uses TCP 49, encrypts the full payload, and supports per-command authorization."
+      },
+      {
+        "id": "c",
+        "text": "LDAP, because it stores user accounts",
+        "rationale": "LDAP is a directory protocol, not a device administration AAA protocol."
+      },
+      {
+        "id": "d",
+        "text": "SNMP, because it monitors devices",
+        "rationale": "SNMP manages and monitors devices; it is not used for administrator AAA."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-management-q4",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "single",
+    "prompt": "An employee moved from payroll to marketing two years ago and can still approve payroll runs. What problem does this show?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Separation of duties working correctly",
+        "rationale": "Separation of duties would prevent, not create, this lingering access."
+      },
+      {
+        "id": "b",
+        "text": "An authentication failure",
+        "rationale": "The person authenticated correctly; the issue is what they are still authorized to do."
+      },
+      {
+        "id": "c",
+        "text": "Privilege creep from a missed access change",
+        "rationale": "Access that was not removed after a job change accumulates and violates least privilege."
+      },
+      {
+        "id": "d",
+        "text": "A normal result of role-based access control",
+        "rationale": "RBAC would remove payroll rights when the role changed."
+      }
+    ],
+    "correctIds": [
+      "c"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-management-q5",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "multiple",
+    "prompt": "Which practices limit damage if an administrator's account is phished? Select two.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Separate everyday and privileged accounts",
+        "rationale": "The phished daily account then lacks admin rights."
+      },
+      {
+        "id": "b",
+        "text": "Phishing-resistant MFA such as security keys",
+        "rationale": "Keys are tied to the real site, so stolen passwords alone cannot be replayed."
+      },
+      {
+        "id": "c",
+        "text": "A shared admin account for the whole team",
+        "rationale": "Shared accounts weaken accounting and spread the risk."
+      },
+      {
+        "id": "d",
+        "text": "Longer session timeouts",
+        "rationale": "Longer sessions give an attacker more time with a stolen session."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "access-management-q6",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "boolean",
+    "prompt": "Accounts of employees who leave should be disabled promptly as part of deprovisioning.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Active accounts of former staff are a common attack path, so prompt deprovisioning is essential."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Leaving leavers' accounts active creates unnecessary risk."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
       }
     ]
   }

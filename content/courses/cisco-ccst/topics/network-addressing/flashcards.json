@@ -1,8 +1,32 @@
 [
   {
-    "id": "network-addressing-recall",
+    "id": "network-addressing-card1",
     "conceptId": "network-addressing",
-    "prompt": "What directly prevents guest devices from reaching a staff-only service across segments?",
-    "answer": "An enforced rule that denies guest-to-staff access. Segmentation supplies a boundary. Policy enforcement makes the restriction real."
+    "prompt": "List the three RFC 1918 private IPv4 ranges.",
+    "answer": "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16."
+  },
+  {
+    "id": "network-addressing-card2",
+    "conceptId": "network-addressing",
+    "prompt": "What does a 169.254.x.x address indicate?",
+    "answer": "The host assigned itself a link-local (APIPA) address because it could not reach a DHCP server."
+  },
+  {
+    "id": "network-addressing-card3",
+    "conceptId": "network-addressing",
+    "prompt": "How many usable hosts are in a /24 subnet?",
+    "answer": "254 (256 addresses minus the network and broadcast addresses)."
+  },
+  {
+    "id": "network-addressing-card4",
+    "conceptId": "network-addressing",
+    "prompt": "Why is NAT not a firewall?",
+    "answer": "It translates addresses and drops unsolicited inbound traffic only as a side effect; it does not inspect or filter by policy."
+  },
+  {
+    "id": "network-addressing-card5",
+    "conceptId": "network-addressing",
+    "prompt": "What is a DMZ?",
+    "answer": "A screened subnet for public-facing servers, separated from both the internet and the internal network."
   }
 ]

@@ -44,7 +44,7 @@
       "1.1"
     ],
     "type": "single",
-    "prompt": "An automatic synchronization process replaces a valid return date with yesterday\u2019s value. Which property did the process compromise?",
+    "prompt": "An automatic synchronization process replaces a valid return date with yesterday’s value. Which property did the process compromise?",
     "choices": [
       {
         "id": "integrity",
@@ -87,7 +87,7 @@
     "choices": [
       {
         "id": "redundancy",
-        "text": "A healthy second server that can receive checkout requests",
+        "text": "A second healthy checkout server",
         "rationale": "A functioning alternate instance can serve requests while the first is down."
       },
       {
@@ -97,7 +97,7 @@
       },
       {
         "id": "backup",
-        "text": "Keeping yesterday\u2019s backup in an archive",
+        "text": "Keeping yesterday’s backup in an archive",
         "rationale": "The archive supports restoration after failure and does not itself serve live checkout requests."
       }
     ],
@@ -122,7 +122,7 @@
       "1.1"
     ],
     "type": "multiple",
-    "prompt": "Someone without authorization reads a borrower\u2019s address and changes their phone number. Staff can still open the account. Which properties were directly affected? Select all that apply.",
+    "prompt": "Someone without authorization reads a borrower’s address and changes their phone number. Staff can still open the account. Which properties were directly affected? Select all that apply.",
     "choices": [
       {
         "id": "confidentiality",

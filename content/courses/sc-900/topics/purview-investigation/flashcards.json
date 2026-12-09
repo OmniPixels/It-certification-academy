@@ -1,8 +1,32 @@
 [
   {
-    "id": "purview-investigation-recall",
+    "id": "purview-investigation-card1",
     "conceptId": "purview-investigation",
-    "prompt": "How does Audit differ from eDiscovery?",
-    "answer": "Audit supplies records of supported activities. eDiscovery supports finding, preserving and reviewing content for cases."
+    "prompt": "What does Insider Risk Management do?",
+    "answer": "Detects, investigates, and acts on risky internal activity, malicious or accidental."
+  },
+  {
+    "id": "purview-investigation-card2",
+    "conceptId": "purview-investigation",
+    "prompt": "What is the insider risk workflow?",
+    "answer": "Policies, alerts, triage, investigate, action."
+  },
+  {
+    "id": "purview-investigation-card3",
+    "conceptId": "purview-investigation",
+    "prompt": "What is eDiscovery used for?",
+    "answer": "Finding, preserving, reviewing, and exporting content as evidence for legal cases and investigations."
+  },
+  {
+    "id": "purview-investigation-card4",
+    "conceptId": "purview-investigation",
+    "prompt": "What does a legal hold do?",
+    "answer": "Preserves content so it can't be permanently deleted while a case is open."
+  },
+  {
+    "id": "purview-investigation-card5",
+    "conceptId": "purview-investigation",
+    "prompt": "Audit Standard versus Premium?",
+    "answer": "Standard: search, 180-day retention. Premium: longer retention up to 10 years and intelligent insights like MailItemsAccessed."
   }
 ]

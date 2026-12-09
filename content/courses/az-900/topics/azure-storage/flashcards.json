@@ -1,8 +1,32 @@
 [
   {
-    "id": "azure-storage-recall",
+    "id": "azure-storage-card1",
     "conceptId": "azure-storage",
-    "prompt": "Why do Archive blobs take longer to access?",
-    "answer": "Archived blobs are offline and must be rehydrated into an online tier before normal reads."
+    "prompt": "Name the five core Azure Storage services.",
+    "answer": "Blob, Files, Queue, Table, and Disk."
+  },
+  {
+    "id": "azure-storage-card2",
+    "conceptId": "azure-storage",
+    "prompt": "List the blob access tiers.",
+    "answer": "Hot, cool, cold, and archive."
+  },
+  {
+    "id": "azure-storage-card3",
+    "conceptId": "azure-storage",
+    "prompt": "Compare LRS, ZRS, GRS, and GZRS.",
+    "answer": "LRS: one datacenter. ZRS: three zones. GRS: plus paired region. GZRS: zones plus paired region."
+  },
+  {
+    "id": "azure-storage-card4",
+    "conceptId": "azure-storage",
+    "prompt": "AzCopy versus Azure File Sync?",
+    "answer": "AzCopy copies data one way; File Sync keeps on-premises servers and Azure Files in sync."
+  },
+  {
+    "id": "azure-storage-card5",
+    "conceptId": "azure-storage",
+    "prompt": "When is Azure Data Box used?",
+    "answer": "For large data transfers where the network is too slow or expensive."
   }
 ]

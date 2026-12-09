@@ -1,8 +1,32 @@
 [
   {
-    "id": "threat-intelligence-recall",
+    "id": "threat-intelligence-card1",
     "conceptId": "threat-intelligence",
-    "prompt": "A feed lists a CVE as actively exploited. What should happen before marking a specific endpoint affected?",
-    "answer": "Confirm its installed version and configuration against authoritative affected-product details. Threat intelligence supplies context. Local evidence establishes applicability."
+    "prompt": "What separates threat intelligence from raw data?",
+    "answer": "Analysis and context that make it relevant, timely, accurate, and actionable."
+  },
+  {
+    "id": "threat-intelligence-card2",
+    "conceptId": "threat-intelligence",
+    "prompt": "Name the three levels of threat intelligence.",
+    "answer": "Strategic (executives), operational (security managers), and tactical (analysts and technicians)."
+  },
+  {
+    "id": "threat-intelligence-card3",
+    "conceptId": "threat-intelligence",
+    "prompt": "Give four examples of indicators of compromise.",
+    "answer": "File hashes, malicious IP addresses, domains, URLs, sender addresses, registry keys."
+  },
+  {
+    "id": "threat-intelligence-card4",
+    "conceptId": "threat-intelligence",
+    "prompt": "What is an ISAC?",
+    "answer": "An Information Sharing and Analysis Center that shares threat information within an industry sector."
+  },
+  {
+    "id": "threat-intelligence-card5",
+    "conceptId": "threat-intelligence",
+    "prompt": "What does TLP:RED mean?",
+    "answer": "Information is for the named recipients only and must not be shared further."
   }
 ]

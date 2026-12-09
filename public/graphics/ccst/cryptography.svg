@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+  <title id="t">Symmetric encryption, asymmetric encryption and hashing</title>
+  <desc id="d">Symmetric encryption uses one shared key. Asymmetric encryption locks with a public key and unlocks with a private key. Hashing makes a one-way fixed-length fingerprint.</desc>
+  <rect width="720" height="380" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="15" y="20" width="220" height="340" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="125" y="52" font-size="18" font-weight="bold">Symmetric</text>
+    <text x="125" y="74" font-size="13">AES · fast · bulk data</text>
+    <rect x="45" y="100" width="160" height="40" rx="8" fill="#dbe6f6"/>
+    <text x="125" y="126" font-size="15">Plaintext</text>
+    <text x="125" y="170" font-size="15" font-weight="bold" fill="#2f5d9e">same key locks</text>
+    <rect x="45" y="190" width="160" height="40" rx="8" fill="#35215d"/>
+    <text x="125" y="216" font-size="15" fill="#ffffff">Ciphertext</text>
+    <text x="125" y="260" font-size="15" font-weight="bold" fill="#2f5d9e">same key unlocks</text>
+    <text x="125" y="300" font-size="13">Problem: sharing</text>
+    <text x="125" y="318" font-size="13">the key safely</text>
+    <rect x="250" y="20" width="220" height="340" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="360" y="52" font-size="18" font-weight="bold">Asymmetric</text>
+    <text x="360" y="74" font-size="13">RSA, ECC · key pair</text>
+    <rect x="280" y="100" width="160" height="40" rx="8" fill="#d8efe3"/>
+    <text x="360" y="126" font-size="15">Plaintext</text>
+    <text x="360" y="170" font-size="15" font-weight="bold" fill="#2e7d5b">public key locks</text>
+    <rect x="280" y="190" width="160" height="40" rx="8" fill="#35215d"/>
+    <text x="360" y="216" font-size="15" fill="#ffffff">Ciphertext</text>
+    <text x="360" y="260" font-size="15" font-weight="bold" fill="#2e7d5b">private key unlocks</text>
+    <text x="360" y="300" font-size="13">Sign with private key,</text>
+    <text x="360" y="318" font-size="13">verify with public key</text>
+    <rect x="485" y="20" width="220" height="340" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+    <text x="595" y="52" font-size="18" font-weight="bold">Hash</text>
+    <text x="595" y="74" font-size="13">SHA-256 · no key</text>
+    <rect x="515" y="100" width="160" height="40" rx="8" fill="#fbe7cf"/>
+    <text x="595" y="126" font-size="15">Any input</text>
+    <text x="595" y="170" font-size="15" font-weight="bold" fill="#b8661a">one-way function</text>
+    <rect x="515" y="190" width="160" height="40" rx="8" fill="#35215d"/>
+    <text x="595" y="216" font-size="14" fill="#ffffff">9f86d0…0f00a08</text>
+    <text x="595" y="260" font-size="15" font-weight="bold" fill="#b23b3b">cannot reverse</text>
+    <text x="595" y="300" font-size="13">One changed character</text>
+    <text x="595" y="318" font-size="13">changes the whole hash</text>
+  </g>
+</svg>

@@ -12,8 +12,8 @@
     "az-900.2.4.7",
     "az-900.2.4.8"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 9,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -21,7 +21,11 @@
       "accessed": "2026-12-09"
     },
     {
-      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview",
       "accessed": "2026-12-09"
     }
   ]

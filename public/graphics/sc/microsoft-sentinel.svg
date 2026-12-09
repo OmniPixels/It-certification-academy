@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Microsoft Sentinel: collect, detect, investigate, respond</title>
+  <desc id="d">Data connectors bring in Microsoft, multi-cloud and on-premises data into a Log Analytics workspace. Analytics rules, Fusion and threat intelligence create alerts and incidents. Investigation graph, hunting and workbooks support analysis. Automation rules and Logic Apps playbooks respond.</desc>
+  <rect width="720" height="400" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <rect x="20" y="20" width="160" height="362" rx="14" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+    <text x="100" y="46" font-size="14" font-weight="bold">1 Collect</text>
+    <g font-size="11">
+      <rect x="35" y="60" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="79">Microsoft 365</text>
+      <rect x="35" y="94" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="113">Entra ID</text>
+      <rect x="35" y="128" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="147">Defender XDR</text>
+      <rect x="35" y="162" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="181">AWS, Google Cloud</text>
+      <rect x="35" y="196" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="215">firewalls (CEF)</text>
+      <rect x="35" y="230" width="130" height="28" rx="6" fill="#dbe6f6"/><text x="100" y="249">servers (Syslog)</text>
+    </g>
+    <rect x="35" y="290" width="130" height="70" rx="10" fill="#35215d"/>
+    <text x="100" y="318" font-size="12" font-weight="bold" fill="#ffffff">Log Analytics</text><text x="100" y="336" font-size="12" font-weight="bold" fill="#ffffff">workspace</text>
+    <path d="M180 200 H200" stroke="#35215d" stroke-width="3"/>
+    <rect x="200" y="20" width="160" height="362" rx="14" fill="#ffffff" stroke="#b8661a" stroke-width="2"/>
+    <text x="280" y="46" font-size="14" font-weight="bold">2 Detect</text>
+    <g font-size="12"><text x="280" y="80">analytics rules (KQL)</text><text x="280" y="104">Fusion ML correlation</text><text x="280" y="128">UEBA anomalies</text><text x="280" y="152">threat intelligence</text></g>
+    <rect x="220" y="176" width="120" height="40" rx="8" fill="#fbe7cf"/><text x="280" y="201" font-size="12">alerts</text>
+    <path d="M280 216 V240" stroke="#35215d" stroke-width="2"/>
+    <rect x="220" y="240" width="120" height="50" rx="8" fill="#b8661a"/><text x="280" y="262" font-size="13" font-weight="bold" fill="#ffffff">incident</text><text x="280" y="280" font-size="11" fill="#ffffff">severity, owner</text>
+    <path d="M360 200 H380" stroke="#35215d" stroke-width="3"/>
+    <rect x="380" y="20" width="150" height="362" rx="14" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="455" y="46" font-size="14" font-weight="bold">3 Investigate</text>
+    <circle cx="420" cy="100" r="14" fill="#d8efe3"/><circle cx="490" cy="90" r="14" fill="#d8efe3"/><circle cx="455" cy="150" r="14" fill="#f9d9d9"/>
+    <path d="M420 100 L455 150 L490 90 Z" fill="none" stroke="#2e7d5b" stroke-width="2"/>
+    <text x="455" y="190" font-size="11">investigation graph</text>
+    <g font-size="12"><text x="455" y="228">hunting queries</text><text x="455" y="252">MITRE ATT&amp;CK</text><text x="455" y="276">notebooks</text><text x="455" y="300">workbooks</text></g>
+    <path d="M530 200 H550" stroke="#35215d" stroke-width="3"/>
+    <rect x="550" y="20" width="150" height="362" rx="14" fill="#ffffff" stroke="#b23b3b" stroke-width="2"/>
+    <text x="625" y="46" font-size="14" font-weight="bold">4 Respond</text>
+    <rect x="565" y="62" width="120" height="50" rx="8" fill="#f9d9d9"/><text x="625" y="84" font-size="12" font-weight="bold">automation</text><text x="625" y="100" font-size="12" font-weight="bold">rules</text>
+    <rect x="565" y="122" width="120" height="60" rx="8" fill="#b23b3b"/><text x="625" y="146" font-size="12" font-weight="bold" fill="#ffffff">playbooks</text><text x="625" y="164" font-size="11" fill="#ffffff">Logic Apps</text>
+    <g font-size="11"><text x="625" y="212">disable user</text><text x="625" y="234">isolate device</text><text x="625" y="256">block IP</text><text x="625" y="278">post to Teams</text></g>
+    <text x="625" y="330" font-size="12" font-weight="bold">SOAR</text>
+    <text x="280" y="330" font-size="12" font-weight="bold">SIEM</text>
+  </g>
+</svg>

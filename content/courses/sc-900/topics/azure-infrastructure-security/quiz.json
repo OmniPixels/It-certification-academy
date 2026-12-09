@@ -1,35 +1,261 @@
 [
   {
-    "id": "azure-infrastructure-security-check",
+    "id": "azure-infrastructure-security-q1",
     "objectiveIds": [
-      "sc-900.3.1.6"
+      "sc-900.3.1.3"
     ],
     "type": "single",
-    "prompt": "Which service enables managed remote administration without assigning the target Azure VM a public IP?",
+    "prompt": "Which service protects a web application from SQL injection and cross-site scripting?",
     "choices": [
       {
         "id": "a",
         "text": "Azure Bastion",
-        "rationale": "Bastion provides supported RDP or SSH connectivity to VMs through a managed path."
+        "rationale": "Bastion provides secure VM access."
       },
       {
         "id": "b",
-        "text": "Azure Key Vault",
-        "rationale": "Key Vault manages keys, secrets and certificates."
+        "text": "Azure Web Application Firewall",
+        "rationale": "WAF inspects HTTP requests for common exploits."
       },
       {
         "id": "c",
-        "text": "Azure WAF",
-        "rationale": "WAF filters supported HTTP application traffic and is not the VM administration gateway."
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault stores secrets."
+      },
+      {
+        "id": "d",
+        "text": "Network security groups",
+        "rationale": "NSGs filter by IP, port, and protocol."
       }
     ],
     "correctIds": [
-      "a"
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-infrastructure-security-q2",
+    "objectiveIds": [
+      "sc-900.3.1.6"
+    ],
+    "type": "single",
+    "prompt": "Administrators need RDP access to VMs without exposing port 3389 or assigning public IP addresses. What should they use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A network security group allowing 3389 from anywhere",
+        "rationale": "That exposes RDP to the internet."
+      },
+      {
+        "id": "b",
+        "text": "Azure Bastion",
+        "rationale": "Bastion provides RDP and SSH over TLS from the portal."
+      },
+      {
+        "id": "c",
+        "text": "Azure DDoS Protection",
+        "rationale": "DDoS Protection mitigates floods."
+      },
+      {
+        "id": "d",
+        "text": "Azure Web Application Firewall",
+        "rationale": "WAF protects web apps."
+      }
+    ],
+    "correctIds": [
+      "b"
     ],
     "difficulty": "applied",
     "sources": [
       {
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-infrastructure-security-q3",
+    "objectiveIds": [
+      "sc-900.3.1.7"
+    ],
+    "type": "single",
+    "prompt": "What is Azure Key Vault used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Blocking DDoS attacks",
+        "rationale": "That is DDoS Protection."
+      },
+      {
+        "id": "b",
+        "text": "Storing secrets, keys, and certificates",
+        "rationale": "Key Vault centralizes and protects sensitive values."
+      },
+      {
+        "id": "c",
+        "text": "Routing traffic between VNets",
+        "rationale": "That is peering or a firewall."
+      },
+      {
+        "id": "d",
+        "text": "Scanning code for vulnerabilities",
+        "rationale": "Not a Key Vault function."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-infrastructure-security-q4",
+    "objectiveIds": [
+      "sc-900.3.1.5"
+    ],
+    "type": "multiple",
+    "prompt": "Which properties define a network security group rule? Select three.",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Priority",
+        "rationale": "Lower numbers are processed first."
+      },
+      {
+        "id": "b",
+        "text": "Source and destination",
+        "rationale": "Rules match traffic origin and target."
+      },
+      {
+        "id": "c",
+        "text": "Allow or deny action",
+        "rationale": "Each rule allows or denies matching traffic."
+      },
+      {
+        "id": "d",
+        "text": "Encryption key",
+        "rationale": "NSG rules do not use encryption keys."
+      },
+      {
+        "id": "e",
+        "text": "User's MFA method",
+        "rationale": "NSGs filter network traffic, not identities."
+      }
+    ],
+    "correctIds": [
+      "a",
+      "b",
+      "c"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-infrastructure-security-q5",
+    "objectiveIds": [
+      "sc-900.3.1.2"
+    ],
+    "type": "single",
+    "prompt": "The library wants one central, stateful firewall that applies threat intelligence to traffic leaving several virtual networks. What fits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A network security group on each VM",
+        "rationale": "NSGs are distributed and lack threat-intelligence filtering."
+      },
+      {
+        "id": "b",
+        "text": "Azure Firewall in a hub network",
+        "rationale": "A central managed firewall filters traffic across networks."
+      },
+      {
+        "id": "c",
+        "text": "Azure Bastion",
+        "rationale": "Bastion is for admin access to VMs."
+      },
+      {
+        "id": "d",
+        "text": "Azure Key Vault",
+        "rationale": "Key Vault stores secrets."
+      }
+    ],
+    "correctIds": [
+      "b"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "azure-infrastructure-security-q6",
+    "objectiveIds": [
+      "sc-900.3.1.1"
+    ],
+    "type": "boolean",
+    "prompt": "All Azure services receive infrastructure-level DDoS protection at no extra cost.",
+    "choices": [
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "Basic infrastructure protection is included; paid tiers add tuned mitigation."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "Infrastructure-level protection is built in."
+      }
+    ],
+    "correctIds": [
+      "true"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/firewall/overview",
         "accessed": "2026-12-09"
       }
     ]

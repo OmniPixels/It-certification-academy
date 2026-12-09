@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Risk matrix with example risks</title>
+  <desc id="d">A five by five grid of likelihood against impact, shaded from green to red. An unpatched internet-facing VPN sits in red, an email phishing compromise in orange, and a lost encrypted laptop in green. Treatments are avoid, mitigate, transfer and accept.</desc>
+  <rect width="720" height="420" rx="20" fill="#eeeafc"/>
+  <g font-family="sans-serif" fill="#35215d" text-anchor="middle">
+    <g stroke="#ffffff" stroke-width="2">
+      <rect x="90" y="30" width="70" height="66" fill="#f4d47a"/><rect x="160" y="30" width="70" height="66" fill="#f2b36b"/><rect x="230" y="30" width="70" height="66" fill="#e98a6a"/><rect x="300" y="30" width="70" height="66" fill="#d9605a"/><rect x="370" y="30" width="70" height="66" fill="#c0393b"/>
+      <rect x="90" y="96" width="70" height="66" fill="#c9e3a5"/><rect x="160" y="96" width="70" height="66" fill="#f4d47a"/><rect x="230" y="96" width="70" height="66" fill="#f2b36b"/><rect x="300" y="96" width="70" height="66" fill="#e98a6a"/><rect x="370" y="96" width="70" height="66" fill="#d9605a"/>
+      <rect x="90" y="162" width="70" height="66" fill="#a7d8a0"/><rect x="160" y="162" width="70" height="66" fill="#c9e3a5"/><rect x="230" y="162" width="70" height="66" fill="#f4d47a"/><rect x="300" y="162" width="70" height="66" fill="#f2b36b"/><rect x="370" y="162" width="70" height="66" fill="#e98a6a"/>
+      <rect x="90" y="228" width="70" height="66" fill="#a7d8a0"/><rect x="160" y="228" width="70" height="66" fill="#a7d8a0"/><rect x="230" y="228" width="70" height="66" fill="#c9e3a5"/><rect x="300" y="228" width="70" height="66" fill="#f4d47a"/><rect x="370" y="228" width="70" height="66" fill="#f2b36b"/>
+      <rect x="90" y="294" width="70" height="66" fill="#a7d8a0"/><rect x="160" y="294" width="70" height="66" fill="#a7d8a0"/><rect x="230" y="294" width="70" height="66" fill="#a7d8a0"/><rect x="300" y="294" width="70" height="66" fill="#c9e3a5"/><rect x="370" y="294" width="70" height="66" fill="#f4d47a"/>
+    </g>
+    <text x="265" y="388" font-size="15" font-weight="bold">Impact →</text>
+    <text x="45" y="200" font-size="15" font-weight="bold" transform="rotate(-90 45 200)">Likelihood →</text>
+    <circle cx="405" cy="63" r="15" fill="#35215d"/><text x="405" y="68" font-size="13" fill="#ffffff" font-weight="bold">A</text>
+    <circle cx="335" cy="129" r="15" fill="#35215d"/><text x="335" y="134" font-size="13" fill="#ffffff" font-weight="bold">B</text>
+    <circle cx="195" cy="327" r="15" fill="#35215d"/><text x="195" y="332" font-size="13" fill="#ffffff" font-weight="bold">C</text>
+    <rect x="470" y="30" width="230" height="160" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <g text-anchor="start" font-size="13">
+      <text x="486" y="56" font-weight="bold" font-size="14">Example risks</text>
+      <text x="486" y="84"><tspan font-weight="bold">A</tspan> Unpatched internet VPN</text>
+      <text x="486" y="112"><tspan font-weight="bold">B</tspan> Email account phished</text>
+      <text x="486" y="140"><tspan font-weight="bold">C</tspan> Encrypted laptop lost</text>
+      <text x="486" y="172" font-size="12" fill="#5d566b">Treat red first</text>
+    </g>
+    <rect x="470" y="210" width="230" height="150" rx="12" fill="#ffffff" stroke="#9879d2" stroke-width="2"/>
+    <g text-anchor="start" font-size="13">
+      <text x="486" y="236" font-weight="bold" font-size="14">Treatments</text>
+      <text x="486" y="262"><tspan font-weight="bold">Avoid</tspan> stop the activity</text>
+      <text x="486" y="288"><tspan font-weight="bold">Mitigate</tspan> add controls</text>
+      <text x="486" y="314"><tspan font-weight="bold">Transfer</tspan> insurance, contract</text>
+      <text x="486" y="340"><tspan font-weight="bold">Accept</tspan> documented, approved</text>
+    </g>
+  </g>
+</svg>

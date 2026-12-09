@@ -1,12 +1,12 @@
 {
-  "title": "Data handling, encryption and hashing",
+  "title": "Data handling and cryptography",
   "conceptId": "data-security",
   "prerequisites": [],
   "objectives": [
     "5.1"
   ],
-  "minutes": 12,
-  "version": 1,
+  "minutes": 8,
+  "version": 2,
   "status": "drafted",
   "sources": [
     {
@@ -15,6 +15,10 @@
     },
     {
       "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
       "accessed": "2026-12-09"
     }
   ]
