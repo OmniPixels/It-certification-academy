@@ -45,6 +45,6 @@ The versioned syllabi retain exam dates, official source URLs, published weights
 
 ## Build and hosting
 
-Use Node.js 24 and run `npm ci`, then `npm run validate` and `npm run build`. The static site is written to `out/`. For a local preview, serve that directory with `python3 -m http.server 3000 --directory out`.
+Use Node.js 24 and run `npm ci`, then `npm run validate` and `npm run build`. The static site is written to `out/`. Run `node scripts/serve-export.mjs` for a local preview on port 3000 or `npm test` to run the browser suite against the static output.
 
 Vercel uses the root `vercel.json` to run the build and serve the exported files, including direct lesson URLs ending in a slash.
