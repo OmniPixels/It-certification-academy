@@ -1,0 +1,8 @@
+[
+  {
+    "id": "endpoint-updates-recall",
+    "conceptId": "endpoint-updates",
+    "prompt": "A deployment job reports success. What verifies that the update actually took effect?",
+    "answer": "Check the installed version and test a representative task after restart. Installation evidence and an operational check verify the update and resulting behavior."
+  }
+]

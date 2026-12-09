@@ -1,0 +1,37 @@
+[
+  {
+    "id": "event-monitoring-check",
+    "objectiveIds": [
+      "cisco-ccst.5.1"
+    ],
+    "type": "single",
+    "prompt": "Which action is appropriate when a correlated alert meets the escalation threshold?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Wait for a second unrelated alert",
+        "rationale": "This does not meet the requirement in the scenario. Escalation preserves context and gets the case to someone authorized to respond."
+      },
+      {
+        "id": "c",
+        "text": "Erase the underlying logs once correlated",
+        "rationale": "This does not address the evidence in the scenario. Escalation preserves context and gets the case to someone authorized to respond."
+      },
+      {
+        "id": "a",
+        "text": "Open the incident record and notify the on-call responder with supporting evidence",
+        "rationale": "Escalation preserves context and gets the case to someone authorized to respond."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

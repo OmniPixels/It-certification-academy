@@ -3,13 +3,380 @@
   "shortTitle": "Cisco CCST",
   "title": "CCST Cybersecurity",
   "examCode": "100-160",
-  "description": "Entry-level network and endpoint security, risk, and incident handling.",
+  "description": "Security foundations, defensive networking, endpoint support, risk, and incident response.",
   "outline": {
     "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
     "effectiveDate": null,
-    "retrievedAt": "2026-12-09",
-    "verified": false,
-    "note": "The public exam overview was retrieved. The detailed Cisco Learning Network outline requires a separately verifiable copy before objective mapping or authoring."
+    "retrievedAt": "2026-12-08",
+    "verified": true
   },
-  "domains": []
+  "domains": [
+    {
+      "id": "security-principles",
+      "title": "Essential security principles",
+      "weight": null,
+      "objectives": [
+        {
+          "id": "cisco-ccst.1.1",
+          "description": "Security goals, risk, and ethics"
+        },
+        {
+          "id": "cisco-ccst.1.2",
+          "description": "Recognize common threats"
+        },
+        {
+          "id": "cisco-ccst.1.3",
+          "description": "AAA and access management"
+        },
+        {
+          "id": "cisco-ccst.1.4",
+          "description": "Encryption, hashes, and trust"
+        }
+      ],
+      "topics": [
+        {
+          "id": "security-foundations",
+          "title": "Security goals, risk, and ethics",
+          "objectiveIds": [
+            "cisco-ccst.1.1"
+          ],
+          "blocks": [
+            "cisco-ccst.security-foundations"
+          ]
+        },
+        {
+          "id": "threat-recognition",
+          "title": "Recognize common threats",
+          "objectiveIds": [
+            "cisco-ccst.1.2"
+          ],
+          "blocks": [
+            "cisco-ccst.threat-recognition"
+          ]
+        },
+        {
+          "id": "access-management",
+          "title": "AAA and access management",
+          "objectiveIds": [
+            "cisco-ccst.1.3"
+          ],
+          "blocks": [
+            "cisco-ccst.access-management"
+          ]
+        },
+        {
+          "id": "cryptography",
+          "title": "Encryption, hashes, and trust",
+          "objectiveIds": [
+            "cisco-ccst.1.4"
+          ],
+          "blocks": [
+            "cisco-ccst.cryptography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "network-security",
+      "title": "Basic network security concepts",
+      "weight": null,
+      "objectives": [
+        {
+          "id": "cisco-ccst.2.1",
+          "description": "Security properties of network protocols"
+        },
+        {
+          "id": "cisco-ccst.2.2",
+          "description": "Addressing and network boundaries"
+        },
+        {
+          "id": "cisco-ccst.2.3",
+          "description": "Network security architecture"
+        },
+        {
+          "id": "cisco-ccst.2.4",
+          "description": "Secure small-office wireless"
+        },
+        {
+          "id": "cisco-ccst.2.5",
+          "description": "Firewalls, VPNs, and network admission"
+        }
+      ],
+      "topics": [
+        {
+          "id": "protocol-security",
+          "title": "Security properties of network protocols",
+          "objectiveIds": [
+            "cisco-ccst.2.1"
+          ],
+          "blocks": [
+            "cisco-ccst.protocol-security"
+          ]
+        },
+        {
+          "id": "network-addressing",
+          "title": "Addressing and network boundaries",
+          "objectiveIds": [
+            "cisco-ccst.2.2"
+          ],
+          "blocks": [
+            "cisco-ccst.network-addressing"
+          ]
+        },
+        {
+          "id": "network-infrastructure",
+          "title": "Network security architecture",
+          "objectiveIds": [
+            "cisco-ccst.2.3"
+          ],
+          "blocks": [
+            "cisco-ccst.network-infrastructure"
+          ]
+        },
+        {
+          "id": "wireless-security",
+          "title": "Secure small-office wireless",
+          "objectiveIds": [
+            "cisco-ccst.2.4"
+          ],
+          "blocks": [
+            "cisco-ccst.wireless-security"
+          ]
+        },
+        {
+          "id": "secure-network-access",
+          "title": "Firewalls, VPNs, and network admission",
+          "objectiveIds": [
+            "cisco-ccst.2.5"
+          ],
+          "blocks": [
+            "cisco-ccst.secure-network-access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endpoint-security",
+      "title": "Endpoint security concepts",
+      "weight": null,
+      "objectives": [
+        {
+          "id": "cisco-ccst.3.1",
+          "description": "Operating system hardening"
+        },
+        {
+          "id": "cisco-ccst.3.2",
+          "description": "Endpoint network diagnostics"
+        },
+        {
+          "id": "cisco-ccst.3.3",
+          "description": "Asset inventory and endpoint policy"
+        },
+        {
+          "id": "cisco-ccst.3.4",
+          "description": "Patch software and firmware"
+        },
+        {
+          "id": "cisco-ccst.3.5",
+          "description": "Interpret endpoint and system logs"
+        },
+        {
+          "id": "cisco-ccst.3.6",
+          "description": "Handle suspected endpoint malware"
+        }
+      ],
+      "topics": [
+        {
+          "id": "os-security",
+          "title": "Operating system hardening",
+          "objectiveIds": [
+            "cisco-ccst.3.1"
+          ],
+          "blocks": [
+            "cisco-ccst.os-security"
+          ]
+        },
+        {
+          "id": "endpoint-diagnostics",
+          "title": "Endpoint network diagnostics",
+          "objectiveIds": [
+            "cisco-ccst.3.2"
+          ],
+          "blocks": [
+            "cisco-ccst.endpoint-diagnostics"
+          ]
+        },
+        {
+          "id": "endpoint-compliance",
+          "title": "Asset inventory and endpoint policy",
+          "objectiveIds": [
+            "cisco-ccst.3.3"
+          ],
+          "blocks": [
+            "cisco-ccst.endpoint-compliance"
+          ]
+        },
+        {
+          "id": "endpoint-updates",
+          "title": "Patch software and firmware",
+          "objectiveIds": [
+            "cisco-ccst.3.4"
+          ],
+          "blocks": [
+            "cisco-ccst.endpoint-updates"
+          ]
+        },
+        {
+          "id": "system-logs",
+          "title": "Interpret endpoint and system logs",
+          "objectiveIds": [
+            "cisco-ccst.3.5"
+          ],
+          "blocks": [
+            "cisco-ccst.system-logs"
+          ]
+        },
+        {
+          "id": "malware-response",
+          "title": "Handle suspected endpoint malware",
+          "objectiveIds": [
+            "cisco-ccst.3.6"
+          ],
+          "blocks": [
+            "cisco-ccst.malware-response"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk-management",
+      "title": "Vulnerability assessment and risk management",
+      "weight": null,
+      "objectives": [
+        {
+          "id": "cisco-ccst.4.1",
+          "description": "Manage vulnerabilities"
+        },
+        {
+          "id": "cisco-ccst.4.2",
+          "description": "Use threat intelligence responsibly"
+        },
+        {
+          "id": "cisco-ccst.4.3",
+          "description": "Evaluate and treat risk"
+        },
+        {
+          "id": "cisco-ccst.4.4",
+          "description": "Business continuity and disaster recovery"
+        }
+      ],
+      "topics": [
+        {
+          "id": "vulnerability-management",
+          "title": "Manage vulnerabilities",
+          "objectiveIds": [
+            "cisco-ccst.4.1"
+          ],
+          "blocks": [
+            "cisco-ccst.vulnerability-management"
+          ]
+        },
+        {
+          "id": "threat-intelligence",
+          "title": "Use threat intelligence responsibly",
+          "objectiveIds": [
+            "cisco-ccst.4.2"
+          ],
+          "blocks": [
+            "cisco-ccst.threat-intelligence"
+          ]
+        },
+        {
+          "id": "risk-decisions",
+          "title": "Evaluate and treat risk",
+          "objectiveIds": [
+            "cisco-ccst.4.3"
+          ],
+          "blocks": [
+            "cisco-ccst.risk-decisions"
+          ]
+        },
+        {
+          "id": "continuity-recovery",
+          "title": "Business continuity and disaster recovery",
+          "objectiveIds": [
+            "cisco-ccst.4.4"
+          ],
+          "blocks": [
+            "cisco-ccst.continuity-recovery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incident-handling",
+      "title": "Incident handling",
+      "weight": null,
+      "objectives": [
+        {
+          "id": "cisco-ccst.5.1",
+          "description": "Monitor events and escalate"
+        },
+        {
+          "id": "cisco-ccst.5.2",
+          "description": "Preserve evidence and assess attribution"
+        },
+        {
+          "id": "cisco-ccst.5.3",
+          "description": "Compliance and incident communication"
+        },
+        {
+          "id": "cisco-ccst.5.4",
+          "description": "Run an incident response"
+        }
+      ],
+      "topics": [
+        {
+          "id": "event-monitoring",
+          "title": "Monitor events and escalate",
+          "objectiveIds": [
+            "cisco-ccst.5.1"
+          ],
+          "blocks": [
+            "cisco-ccst.event-monitoring"
+          ]
+        },
+        {
+          "id": "forensics-attribution",
+          "title": "Preserve evidence and assess attribution",
+          "objectiveIds": [
+            "cisco-ccst.5.2"
+          ],
+          "blocks": [
+            "cisco-ccst.forensics-attribution"
+          ]
+        },
+        {
+          "id": "incident-compliance",
+          "title": "Compliance and incident communication",
+          "objectiveIds": [
+            "cisco-ccst.5.3"
+          ],
+          "blocks": [
+            "cisco-ccst.incident-compliance"
+          ]
+        },
+        {
+          "id": "incident-response",
+          "title": "Run an incident response",
+          "objectiveIds": [
+            "cisco-ccst.5.4"
+          ],
+          "blocks": [
+            "cisco-ccst.incident-response"
+          ]
+        }
+      ]
+    }
+  ]
 }

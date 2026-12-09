@@ -5,7 +5,7 @@
   "scripts": {
     "test": "playwright test",
     "dev": "next dev --webpack",
-    "build": "next build --webpack",
+    "build": "next build --webpack && node scripts/normalize-static-export.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate": "node --import tsx scripts/validate-content.ts"

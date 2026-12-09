@@ -1,0 +1,8 @@
+[
+  {
+    "id": "incident-compliance-recall",
+    "conceptId": "incident-compliance",
+    "prompt": "Who should determine the exact external reporting obligations for a suspected disclosure?",
+    "answer": "The designated incident and compliance or legal leads. The designated leads assess the facts against the applicable rules and coordinate reporting."
+  }
+]

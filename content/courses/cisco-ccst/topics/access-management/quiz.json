@@ -1,0 +1,37 @@
+[
+  {
+    "id": "access-management-check",
+    "objectiveIds": [
+      "cisco-ccst.1.3"
+    ],
+    "type": "single",
+    "prompt": "Which AAA function decides whether a verified staff member may change records?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Accounting",
+        "rationale": "This does not address the evidence in the scenario. Authorization determines permitted actions after identity is established."
+      },
+      {
+        "id": "a",
+        "text": "Authorization",
+        "rationale": "Authorization determines permitted actions after identity is established."
+      },
+      {
+        "id": "b",
+        "text": "Authentication",
+        "rationale": "This does not meet the requirement in the scenario. Authorization determines permitted actions after identity is established."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

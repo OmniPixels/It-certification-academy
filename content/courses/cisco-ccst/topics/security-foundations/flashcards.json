@@ -1,0 +1,8 @@
+[
+  {
+    "id": "security-foundations-recall",
+    "conceptId": "security-foundations",
+    "prompt": "Which action most directly improves service availability after a tablet fails?",
+    "answer": "Keep a tested spare tablet. A spare restores service. Encryption and export permissions primarily protect information from unauthorized disclosure."
+  }
+]

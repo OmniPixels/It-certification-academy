@@ -1,0 +1,37 @@
+[
+  {
+    "id": "threat-intelligence-check",
+    "objectiveIds": [
+      "cisco-ccst.4.2"
+    ],
+    "type": "single",
+    "prompt": "A feed lists a CVE as actively exploited. What should happen before marking a specific endpoint affected?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Assume every endpoint is affected",
+        "rationale": "This does not meet the requirement in the scenario. Threat intelligence supplies context. Local evidence establishes applicability."
+      },
+      {
+        "id": "c",
+        "text": "Ignore the report unless a user complains",
+        "rationale": "This does not address the evidence in the scenario. Threat intelligence supplies context. Local evidence establishes applicability."
+      },
+      {
+        "id": "a",
+        "text": "Confirm its installed version and configuration against authoritative affected-product details",
+        "rationale": "Threat intelligence supplies context. Local evidence establishes applicability."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

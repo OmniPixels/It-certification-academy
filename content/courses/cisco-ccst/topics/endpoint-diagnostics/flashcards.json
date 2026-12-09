@@ -1,0 +1,8 @@
+[
+  {
+    "id": "endpoint-diagnostics-recall",
+    "conceptId": "endpoint-diagnostics",
+    "prompt": "Which tool checks whether the name resolves to the expected IP address?",
+    "answer": "Nslookup. Nslookup tests DNS resolution directly."
+  }
+]

@@ -1,5 +1,6 @@
 import { courses, getBlock, validateCatalog } from "../lib/content";
 validateCatalog();
+let missing = 0;
 for (const course of courses) {
   const topics = course.domains.flatMap(d => d.topics);
   if (!course.outline.verified) {
@@ -14,4 +15,6 @@ for (const course of courses) {
     counts[reviewed ? "reviewed" : matching.length ? "drafted" : "missing"]++;
   }
   console.log(course.shortTitle, "verified outline", topics.length + " topic(s)", counts);
+  missing += counts.missing;
 }
+if (missing) process.exitCode = 1;

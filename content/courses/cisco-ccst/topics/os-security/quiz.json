@@ -1,0 +1,37 @@
+[
+  {
+    "id": "os-security-check",
+    "objectiveIds": [
+      "cisco-ccst.3.1"
+    ],
+    "type": "single",
+    "prompt": "Which account should a patron use for routine browsing?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "The shared endpoint management account",
+        "rationale": "This does not address the evidence in the scenario. A standard account limits the effect of mistakes and compromised applications."
+      },
+      {
+        "id": "a",
+        "text": "A standard account with only required permissions",
+        "rationale": "A standard account limits the effect of mistakes and compromised applications."
+      },
+      {
+        "id": "b",
+        "text": "A local administrator account",
+        "rationale": "This does not meet the requirement in the scenario. A standard account limits the effect of mistakes and compromised applications."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

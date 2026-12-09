@@ -88,7 +88,7 @@ export function getBlock(id: string): LectureBlock {
   const cards = flashcards.parse(json(`${dir}/flashcards.json`));
   assertUnique(quiz.map(q => q.id), id);
   assertUnique(cards.map(card => card.id), id);
-  if (owner === "shared" && info.conceptId !== concept) throw new Error(`Invalid concept identifier for ${id}`);
+  if (info.conceptId !== concept) throw new Error(`Invalid concept identifier for ${id}`);
   for (const card of cards) if (card.conceptId !== info.conceptId) throw new Error(`Invalid flashcard concept for ${card.id}`);
   for (const q of quiz) {
     assertUnique(q.choices.map(choice => choice.id), q.id);
@@ -139,7 +139,16 @@ export function validateCatalog() {
             throw new Error(`Unknown objective in ${id}`);
           }
         }
-        assertUnique(topic.blocks.flatMap(id => getBlock(id).questions.map(q => q.id)), topic.id);
+        const topicBlocks = topic.blocks.map(getBlock);
+        const practice = topicBlocks.flatMap(block => block.questions);
+        if (!practice.length || !topicBlocks.some(block => block.flashcards.length)) {
+          throw new Error(`Missing practice materials for ${topic.id}`);
+        }
+        const taught = new Set(topicBlocks.flatMap(block => block.metadata.objectives));
+        for (const id of topic.objectiveIds) {
+          if (!taught.has(id)) throw new Error(`Objective ${id} has no lecture material in ${topic.id}`);
+        }
+        assertUnique(practice.map(q => q.id), topic.id);
       }
     }
   }

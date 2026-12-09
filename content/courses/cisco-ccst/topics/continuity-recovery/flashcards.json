@@ -1,0 +1,8 @@
+[
+  {
+    "id": "continuity-recovery-recall",
+    "conceptId": "continuity-recovery",
+    "prompt": "Which measurement describes how far back in time restored data may be?",
+    "answer": "Recovery point objective. The recovery point objective limits acceptable data loss measured in time."
+  }
+]

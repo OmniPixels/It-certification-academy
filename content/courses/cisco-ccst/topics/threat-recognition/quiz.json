@@ -1,0 +1,37 @@
+[
+  {
+    "id": "threat-recognition-check",
+    "objectiveIds": [
+      "cisco-ccst.1.2"
+    ],
+    "type": "single",
+    "prompt": "A caller posing as support asks a worker to disclose a sign-in code. What is the best first action?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Read the code to confirm the ticket",
+        "rationale": "This does not meet the requirement in the scenario. Independent verification avoids trusting the communication channel chosen by the caller."
+      },
+      {
+        "id": "c",
+        "text": "Forward the code to the caller by text",
+        "rationale": "This does not address the evidence in the scenario. Independent verification avoids trusting the communication channel chosen by the caller."
+      },
+      {
+        "id": "a",
+        "text": "End the call and verify through the published help desk number",
+        "rationale": "Independent verification avoids trusting the communication channel chosen by the caller."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

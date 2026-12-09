@@ -1,0 +1,17 @@
+{
+  "title": "Asset inventory and endpoint policy",
+  "conceptId": "endpoint-compliance",
+  "prerequisites": [],
+  "objectives": [
+    "cisco-ccst.3.3"
+  ],
+  "minutes": 5,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

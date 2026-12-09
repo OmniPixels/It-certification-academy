@@ -1,0 +1,17 @@
+{
+  "title": "AAA and access management",
+  "conceptId": "access-management",
+  "prerequisites": [],
+  "objectives": [
+    "cisco-ccst.1.3"
+  ],
+  "minutes": 5,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

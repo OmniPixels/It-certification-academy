@@ -1,0 +1,8 @@
+[
+  {
+    "id": "protocol-security-recall",
+    "conceptId": "protocol-security",
+    "prompt": "The intended server resolves to different addresses on two kiosks. Which service should support check first?",
+    "answer": "DNS resolution and the configured resolver. DNS controls name resolution. Check expected records and resolver settings before concluding that traffic was redirected."
+  }
+]

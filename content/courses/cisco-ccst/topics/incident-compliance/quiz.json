@@ -1,0 +1,37 @@
+[
+  {
+    "id": "incident-compliance-check",
+    "objectiveIds": [
+      "cisco-ccst.5.3"
+    ],
+    "type": "single",
+    "prompt": "Who should determine the exact external reporting obligations for a suspected disclosure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The designated incident and compliance or legal leads",
+        "rationale": "The designated leads assess the facts against the applicable rules and coordinate reporting."
+      },
+      {
+        "id": "b",
+        "text": "The first technician who saw the alert",
+        "rationale": "This does not meet the requirement in the scenario. The designated leads assess the facts against the applicable rules and coordinate reporting."
+      },
+      {
+        "id": "c",
+        "text": "Any vendor that requests a copy of the evidence",
+        "rationale": "This does not address the evidence in the scenario. The designated leads assess the facts against the applicable rules and coordinate reporting."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

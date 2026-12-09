@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const port = 4173;
+const port = Number(process.env.ACADEMY_TEST_PORT ?? 4173);
 export default defineConfig({
   testDir: "tests",
   use: {
@@ -12,7 +12,7 @@ export default defineConfig({
     { name: "Mobile Chromium", use: { ...devices["Pixel 7"] } },
   ],
   webServer: {
-    command: `python3 -m http.server ${port} --bind 127.0.0.1 --directory out`,
+    command: `node scripts/serve-export.mjs ${port}`,
     url: `http://127.0.0.1:${port}`,
     reuseExistingServer: false,
   },

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "wireless-security-recall",
+    "conceptId": "wireless-security",
+    "prompt": "Which change best isolates patron traffic from staff systems?",
+    "answer": "Place the guest SSID on a separate network with enforced access rules. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "system-logs-check",
+    "objectiveIds": [
+      "cisco-ccst.3.5"
+    ],
+    "type": "single",
+    "prompt": "What makes a sequence drawn from multiple systems more reliable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Normalize timestamps and cross-check source and actor details",
+        "rationale": "Time alignment and corroboration make the sequence easier to verify."
+      },
+      {
+        "id": "b",
+        "text": "Assume the first log is always correct",
+        "rationale": "This does not meet the requirement in the scenario. Time alignment and corroboration make the sequence easier to verify."
+      },
+      {
+        "id": "c",
+        "text": "Remove entries that do not match the first theory",
+        "rationale": "This does not address the evidence in the scenario. Time alignment and corroboration make the sequence easier to verify."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

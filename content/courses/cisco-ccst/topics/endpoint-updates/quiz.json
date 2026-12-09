@@ -1,0 +1,37 @@
+[
+  {
+    "id": "endpoint-updates-check",
+    "objectiveIds": [
+      "cisco-ccst.3.4"
+    ],
+    "type": "single",
+    "prompt": "A deployment job reports success. What verifies that the update actually took effect?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Disable update reporting",
+        "rationale": "This does not address the evidence in the scenario. Installation evidence and an operational check verify the update and resulting behavior."
+      },
+      {
+        "id": "a",
+        "text": "Check the installed version and test a representative task after restart",
+        "rationale": "Installation evidence and an operational check verify the update and resulting behavior."
+      },
+      {
+        "id": "b",
+        "text": "Archive the installer without checking the device",
+        "rationale": "This does not meet the requirement in the scenario. Installation evidence and an operational check verify the update and resulting behavior."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

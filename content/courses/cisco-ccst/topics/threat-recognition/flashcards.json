@@ -1,0 +1,8 @@
+[
+  {
+    "id": "threat-recognition-recall",
+    "conceptId": "threat-recognition",
+    "prompt": "A caller posing as support asks a worker to disclose a sign-in code. What is the best first action?",
+    "answer": "End the call and verify through the published help desk number. Independent verification avoids trusting the communication channel chosen by the caller."
+  }
+]

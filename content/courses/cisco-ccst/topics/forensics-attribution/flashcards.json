@@ -1,0 +1,8 @@
+[
+  {
+    "id": "forensics-attribution-recall",
+    "conceptId": "forensics-attribution",
+    "prompt": "What best demonstrates who handled an evidence drive after collection?",
+    "answer": "A chain-of-custody record documenting each handoff. Chain of custody documents control and transfer of the evidence."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "system-logs-recall",
+    "conceptId": "system-logs",
+    "prompt": "What makes a sequence drawn from multiple systems more reliable?",
+    "answer": "Normalize timestamps and cross-check source and actor details. Time alignment and corroboration make the sequence easier to verify."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "title": "Secure small-office wireless",
+  "conceptId": "wireless-security",
+  "prerequisites": [],
+  "objectives": [
+    "cisco-ccst.2.4"
+  ],
+  "minutes": 5,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

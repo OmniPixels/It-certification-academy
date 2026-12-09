@@ -1,0 +1,8 @@
+[
+  {
+    "id": "cryptography-recall",
+    "conceptId": "cryptography",
+    "prompt": "Which evidence best verifies both the release bytes and their publisher?",
+    "answer": "A valid signature checked against a trusted publisher key. A trusted signature binds verification of the data to a signer."
+  }
+]

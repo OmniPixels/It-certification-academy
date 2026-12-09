@@ -1,0 +1,37 @@
+[
+  {
+    "id": "endpoint-diagnostics-check",
+    "objectiveIds": [
+      "cisco-ccst.3.2"
+    ],
+    "type": "single",
+    "prompt": "Which tool checks whether the name resolves to the expected IP address?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nslookup",
+        "rationale": "Nslookup tests DNS resolution directly."
+      },
+      {
+        "id": "b",
+        "text": "An antivirus scan",
+        "rationale": "This does not meet the requirement in the scenario. Nslookup tests DNS resolution directly."
+      },
+      {
+        "id": "c",
+        "text": "A file permissions listing",
+        "rationale": "This does not address the evidence in the scenario. Nslookup tests DNS resolution directly."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "wireless-security-check",
+    "objectiveIds": [
+      "cisco-ccst.2.4"
+    ],
+    "type": "single",
+    "prompt": "Which change best isolates patron traffic from staff systems?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Hide the staff SSID",
+        "rationale": "This does not meet the requirement in the scenario. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+      },
+      {
+        "id": "c",
+        "text": "Rename the staff network every week",
+        "rationale": "This does not address the evidence in the scenario. Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+      },
+      {
+        "id": "a",
+        "text": "Place the guest SSID on a separate network with enforced access rules",
+        "rationale": "Enforced separation controls traffic. A network name is an identifier, not an access boundary."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+]
