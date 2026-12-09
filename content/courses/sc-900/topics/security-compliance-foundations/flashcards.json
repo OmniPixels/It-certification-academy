@@ -1,0 +1,8 @@
+[
+  {
+    "id": "security-compliance-foundations-recall",
+    "conceptId": "security-compliance-foundations",
+    "prompt": "What are the three guiding Zero Trust principles in Microsoft’s model?",
+    "answer": "Verify explicitly, use least privilege access, and assume breach."
+  }
+]

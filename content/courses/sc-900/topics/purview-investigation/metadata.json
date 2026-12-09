@@ -1,0 +1,23 @@
+{
+  "title": "Insider risk, eDiscovery and Audit",
+  "conceptId": "purview-investigation",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.4.4.1",
+    "sc-900.4.4.2",
+    "sc-900.4.4.3"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/ediscovery",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

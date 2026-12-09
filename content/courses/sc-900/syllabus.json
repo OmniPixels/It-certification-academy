@@ -1,0 +1,497 @@
+{
+  "id": "sc-900",
+  "shortTitle": "SC-900",
+  "title": "Security, Compliance, and Identity Fundamentals",
+  "examCode": "SC-900",
+  "description": "Microsoft Entra, security solutions and compliance.",
+  "outline": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+    "effectiveDate": "2026-10-21",
+    "retrievedAt": "2026-12-09",
+    "verified": true
+  },
+  "domains": [
+    {
+      "id": "security-compliance-identity",
+      "title": "Describe the concepts of security, compliance, and identity",
+      "weight": [
+        10,
+        15
+      ],
+      "objectives": [
+        {
+          "id": "sc-900.1.1.1",
+          "description": "Describe the shared responsibility model"
+        },
+        {
+          "id": "sc-900.1.1.2",
+          "description": "Describe defense-in-depth"
+        },
+        {
+          "id": "sc-900.1.1.3",
+          "description": "Describe the Zero Trust model"
+        },
+        {
+          "id": "sc-900.1.1.4",
+          "description": "Describe encryption and hashing"
+        },
+        {
+          "id": "sc-900.1.1.5",
+          "description": "Describe Governance, Risk, and Compliance (GRC) concepts"
+        },
+        {
+          "id": "sc-900.1.2.1",
+          "description": "Define identity as the primary security perimeter"
+        },
+        {
+          "id": "sc-900.1.2.2",
+          "description": "Define authentication"
+        },
+        {
+          "id": "sc-900.1.2.3",
+          "description": "Define authorization"
+        },
+        {
+          "id": "sc-900.1.2.4",
+          "description": "Describe identity providers"
+        },
+        {
+          "id": "sc-900.1.2.5",
+          "description": "Describe the concept of directory services and Active Directory"
+        },
+        {
+          "id": "sc-900.1.2.6",
+          "description": "Describe the concept of federation"
+        }
+      ],
+      "topics": [
+        {
+          "id": "authentication",
+          "title": "Authentication and authorization",
+          "objectiveIds": [
+            "sc-900.1.2.2",
+            "sc-900.1.2.3"
+          ],
+          "blocks": [
+            "shared.authentication"
+          ]
+        },
+        {
+          "id": "security-compliance-foundations",
+          "title": "Shared responsibility, Zero Trust and GRC",
+          "objectiveIds": [
+            "sc-900.1.1.1",
+            "sc-900.1.1.2",
+            "sc-900.1.1.3",
+            "sc-900.1.1.4",
+            "sc-900.1.1.5"
+          ],
+          "blocks": [
+            "sc-900.security-compliance-foundations"
+          ]
+        },
+        {
+          "id": "identity-perimeter",
+          "title": "Directories, identity providers and federation",
+          "objectiveIds": [
+            "sc-900.1.2.1",
+            "sc-900.1.2.4",
+            "sc-900.1.2.5",
+            "sc-900.1.2.6"
+          ],
+          "blocks": [
+            "sc-900.identity-perimeter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entra",
+      "title": "Describe the capabilities of Microsoft Entra",
+      "weight": [
+        25,
+        30
+      ],
+      "objectives": [
+        {
+          "id": "sc-900.2.1.1",
+          "description": "Describe Microsoft Entra ID"
+        },
+        {
+          "id": "sc-900.2.1.2",
+          "description": "Describe types of identities, including workload identities"
+        },
+        {
+          "id": "sc-900.2.1.3",
+          "description": "Describe hybrid identity"
+        },
+        {
+          "id": "sc-900.2.2.1",
+          "description": "Describe the authentication methods"
+        },
+        {
+          "id": "sc-900.2.2.2",
+          "description": "Describe multifactor authentication (MFA)"
+        },
+        {
+          "id": "sc-900.2.2.3",
+          "description": "Describe password protection and management capabilities"
+        },
+        {
+          "id": "sc-900.2.3.1",
+          "description": "Describe Microsoft Entra Conditional Access"
+        },
+        {
+          "id": "sc-900.2.3.2",
+          "description": "Describe Microsoft Entra roles and role-based access control (RBAC)"
+        },
+        {
+          "id": "sc-900.2.4.1",
+          "description": "Describe Microsoft Entra ID Governance"
+        },
+        {
+          "id": "sc-900.2.4.2",
+          "description": "Describe access reviews"
+        },
+        {
+          "id": "sc-900.2.4.3",
+          "description": "Describe the capabilities of Microsoft Entra Privileged Identity Management"
+        },
+        {
+          "id": "sc-900.2.4.4",
+          "description": "Describe Microsoft Entra ID Protection"
+        }
+      ],
+      "topics": [
+        {
+          "id": "entra-identities",
+          "title": "Microsoft Entra ID and hybrid identities",
+          "objectiveIds": [
+            "sc-900.2.1.1",
+            "sc-900.2.1.2",
+            "sc-900.2.1.3"
+          ],
+          "blocks": [
+            "sc-900.entra-identities"
+          ]
+        },
+        {
+          "id": "entra-sign-in",
+          "title": "Entra authentication, MFA and password management",
+          "objectiveIds": [
+            "sc-900.2.2.1",
+            "sc-900.2.2.2",
+            "sc-900.2.2.3"
+          ],
+          "blocks": [
+            "sc-900.entra-sign-in"
+          ]
+        },
+        {
+          "id": "entra-access",
+          "title": "Conditional Access and Entra role assignments",
+          "objectiveIds": [
+            "sc-900.2.3.1",
+            "sc-900.2.3.2"
+          ],
+          "blocks": [
+            "sc-900.entra-access"
+          ]
+        },
+        {
+          "id": "entra-governance",
+          "title": "Access reviews, PIM and Identity Protection",
+          "objectiveIds": [
+            "sc-900.2.4.1",
+            "sc-900.2.4.2",
+            "sc-900.2.4.3",
+            "sc-900.2.4.4"
+          ],
+          "blocks": [
+            "sc-900.entra-governance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-solutions",
+      "title": "Describe the capabilities of Microsoft security solutions",
+      "weight": [
+        35,
+        40
+      ],
+      "objectives": [
+        {
+          "id": "sc-900.3.1.1",
+          "description": "Describe Azure DDoS Protection"
+        },
+        {
+          "id": "sc-900.3.1.2",
+          "description": "Describe Azure Firewall"
+        },
+        {
+          "id": "sc-900.3.1.3",
+          "description": "Describe Azure Web Application Firewall (WAF)"
+        },
+        {
+          "id": "sc-900.3.1.4",
+          "description": "Describe network segmentation with Azure virtual networks"
+        },
+        {
+          "id": "sc-900.3.1.5",
+          "description": "Describe network security groups (NSGs)"
+        },
+        {
+          "id": "sc-900.3.1.6",
+          "description": "Describe Azure Bastion"
+        },
+        {
+          "id": "sc-900.3.1.7",
+          "description": "Describe Azure Key Vault"
+        },
+        {
+          "id": "sc-900.3.2.1",
+          "description": "Describe Microsoft Defender for Cloud"
+        },
+        {
+          "id": "sc-900.3.2.2",
+          "description": "Describe Cloud Security Posture Management (CSPM)"
+        },
+        {
+          "id": "sc-900.3.2.3",
+          "description": "Describe how security policies, standards, and recommendations improve the cloud security posture"
+        },
+        {
+          "id": "sc-900.3.2.4",
+          "description": "Describe enhanced security features provided by cloud workload protection"
+        },
+        {
+          "id": "sc-900.3.3.1",
+          "description": "Define the concepts of security information and event management (SIEM) and security orchestration automated response (SOAR)"
+        },
+        {
+          "id": "sc-900.3.3.2",
+          "description": "Describe threat detection and mitigation capabilities in Microsoft Sentinel"
+        },
+        {
+          "id": "sc-900.3.4.1",
+          "description": "Describe Microsoft Defender XDR services"
+        },
+        {
+          "id": "sc-900.3.4.2",
+          "description": "Describe Microsoft Defender for Office 365"
+        },
+        {
+          "id": "sc-900.3.4.3",
+          "description": "Describe Microsoft Defender for Endpoint"
+        },
+        {
+          "id": "sc-900.3.4.4",
+          "description": "Describe Microsoft Defender for Cloud Apps"
+        },
+        {
+          "id": "sc-900.3.4.5",
+          "description": "Describe Microsoft Defender for Identity"
+        },
+        {
+          "id": "sc-900.3.4.6",
+          "description": "Describe Microsoft Defender Vulnerability Management"
+        },
+        {
+          "id": "sc-900.3.4.7",
+          "description": "Describe Microsoft Threat Intelligence"
+        },
+        {
+          "id": "sc-900.3.4.8",
+          "description": "Describe the Microsoft Defender portal"
+        }
+      ],
+      "topics": [
+        {
+          "id": "azure-infrastructure-security",
+          "title": "Azure network security and Key Vault",
+          "objectiveIds": [
+            "sc-900.3.1.1",
+            "sc-900.3.1.2",
+            "sc-900.3.1.3",
+            "sc-900.3.1.4",
+            "sc-900.3.1.5",
+            "sc-900.3.1.6",
+            "sc-900.3.1.7"
+          ],
+          "blocks": [
+            "sc-900.azure-infrastructure-security"
+          ]
+        },
+        {
+          "id": "defender-cloud",
+          "title": "Defender for Cloud, posture and workload protection",
+          "objectiveIds": [
+            "sc-900.3.2.1",
+            "sc-900.3.2.2",
+            "sc-900.3.2.3",
+            "sc-900.3.2.4"
+          ],
+          "blocks": [
+            "sc-900.defender-cloud"
+          ]
+        },
+        {
+          "id": "microsoft-sentinel",
+          "title": "Microsoft Sentinel, SIEM and SOAR",
+          "objectiveIds": [
+            "sc-900.3.3.1",
+            "sc-900.3.3.2"
+          ],
+          "blocks": [
+            "sc-900.microsoft-sentinel"
+          ]
+        },
+        {
+          "id": "defender-xdr",
+          "title": "Microsoft Defender XDR and related security products",
+          "objectiveIds": [
+            "sc-900.3.4.1",
+            "sc-900.3.4.2",
+            "sc-900.3.4.3",
+            "sc-900.3.4.4",
+            "sc-900.3.4.5",
+            "sc-900.3.4.6",
+            "sc-900.3.4.7",
+            "sc-900.3.4.8"
+          ],
+          "blocks": [
+            "sc-900.defender-xdr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compliance-solutions",
+      "title": "Describe the capabilities of Microsoft compliance solutions",
+      "weight": [
+        20,
+        25
+      ],
+      "objectives": [
+        {
+          "id": "sc-900.4.1.1",
+          "description": "Describe the Service Trust Portal offerings"
+        },
+        {
+          "id": "sc-900.4.1.2",
+          "description": "Describe the privacy principles of Microsoft"
+        },
+        {
+          "id": "sc-900.4.2.1",
+          "description": "Describe the Microsoft Purview portal"
+        },
+        {
+          "id": "sc-900.4.2.2",
+          "description": "Describe Compliance Manager"
+        },
+        {
+          "id": "sc-900.4.2.3",
+          "description": "Describe the uses and benefits of compliance score"
+        },
+        {
+          "id": "sc-900.4.3.1",
+          "description": "Describe the data classification capabilities"
+        },
+        {
+          "id": "sc-900.4.3.2",
+          "description": "Describe the benefits of Content explorer and Activity explorer"
+        },
+        {
+          "id": "sc-900.4.3.3",
+          "description": "Describe sensitivity labels and sensitivity label policies"
+        },
+        {
+          "id": "sc-900.4.3.4",
+          "description": "Describe data loss prevention (DLP)"
+        },
+        {
+          "id": "sc-900.4.3.5",
+          "description": "Describe records management"
+        },
+        {
+          "id": "sc-900.4.3.6",
+          "description": "Describe retention policies, retention labels, and retention label policies"
+        },
+        {
+          "id": "sc-900.4.4.1",
+          "description": "Describe insider risk management"
+        },
+        {
+          "id": "sc-900.4.4.2",
+          "description": "Describe eDiscovery solutions in Microsoft Purview"
+        },
+        {
+          "id": "sc-900.4.4.3",
+          "description": "Describe audit solutions in Microsoft Purview"
+        }
+      ],
+      "topics": [
+        {
+          "id": "service-trust-privacy",
+          "title": "Service Trust Portal and Microsoft privacy principles",
+          "objectiveIds": [
+            "sc-900.4.1.1",
+            "sc-900.4.1.2"
+          ],
+          "blocks": [
+            "sc-900.service-trust-privacy"
+          ]
+        },
+        {
+          "id": "purview-compliance",
+          "title": "Purview portal, Compliance Manager and compliance score",
+          "objectiveIds": [
+            "sc-900.4.2.1",
+            "sc-900.4.2.2",
+            "sc-900.4.2.3"
+          ],
+          "blocks": [
+            "sc-900.purview-compliance"
+          ]
+        },
+        {
+          "id": "purview-information-protection",
+          "title": "Purview classification, sensitivity labels and DLP",
+          "objectiveIds": [
+            "sc-900.4.3.1",
+            "sc-900.4.3.2",
+            "sc-900.4.3.3",
+            "sc-900.4.3.4"
+          ],
+          "blocks": [
+            "sc-900.purview-information-protection"
+          ]
+        },
+        {
+          "id": "purview-retention",
+          "title": "Purview records management and retention",
+          "objectiveIds": [
+            "sc-900.4.3.5",
+            "sc-900.4.3.6"
+          ],
+          "blocks": [
+            "sc-900.purview-retention"
+          ]
+        },
+        {
+          "id": "purview-investigation",
+          "title": "Insider risk, eDiscovery and Audit",
+          "objectiveIds": [
+            "sc-900.4.4.1",
+            "sc-900.4.4.2",
+            "sc-900.4.4.3"
+          ],
+          "blocks": [
+            "sc-900.purview-investigation"
+          ]
+        }
+      ]
+    }
+  ]
+}

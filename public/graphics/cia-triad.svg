@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="title description">
+  <title id="title">The CIA triad</title>
+  <desc id="description">The three security goals surround a library account record.</desc>
+  <rect width="640" height="330" rx="20" fill="#eeeafc"/>
+  <path d="M320 74L116 250H524Z" fill="#dfd6fa" stroke="#9879d2" stroke-width="3"/>
+  <g fill="#35215d" font-family="sans-serif" font-size="21" text-anchor="middle" font-weight="bold">
+    <text x="320" y="49">Confidentiality</text>
+    <text x="120" y="287">Integrity</text>
+    <text x="520" y="287">Availability</text>
+  </g>
+  <g fill="#35215d" font-family="sans-serif" font-size="16" text-anchor="middle">
+    <text x="320" y="178">Library account</text>
+    <text x="320" y="204">record</text>
+  </g>
+</svg>

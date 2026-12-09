@@ -1,0 +1,37 @@
+[
+  {
+    "id": "packet-paths-check",
+    "objectiveIds": [
+      "4.1"
+    ],
+    "type": "single",
+    "prompt": "A laptop is connected to Wi-Fi, but DNS cannot resolve an internal hostname. What does successful Wi-Fi association establish?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A local wireless link is available",
+        "rationale": "Association supports local link connectivity. It does not prove DNS or application reachability."
+      },
+      {
+        "id": "b",
+        "text": "The internal application passed its security checks",
+        "rationale": "Association does not exercise the remote application."
+      },
+      {
+        "id": "c",
+        "text": "All corporate traffic traverses the VPN",
+        "rationale": "The Wi-Fi link does not establish tunnel or routing policy."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

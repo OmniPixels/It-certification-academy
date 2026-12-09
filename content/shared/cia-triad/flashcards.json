@@ -1,0 +1,26 @@
+[
+  {
+    "id": "confidentiality",
+    "conceptId": "cia-triad",
+    "prompt": "What question does confidentiality answer?",
+    "answer": "Who may see the information?"
+  },
+  {
+    "id": "integrity",
+    "conceptId": "cia-triad",
+    "prompt": "What question does integrity answer?",
+    "answer": "Can authorized users trust the information to be accurate and protected against improper change or destruction?"
+  },
+  {
+    "id": "availability",
+    "conceptId": "cia-triad",
+    "prompt": "What question does availability answer?",
+    "answer": "Can authorized people use the information or service when they need it?"
+  },
+  {
+    "id": "replica-versus-backup",
+    "conceptId": "cia-triad",
+    "prompt": "Why keep a backup if you have a live replica?",
+    "answer": "A replica may receive the same bad write. An independently retained backup can preserve an earlier, recoverable state."
+  }
+]

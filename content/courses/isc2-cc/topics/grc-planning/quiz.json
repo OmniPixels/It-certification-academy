@@ -1,0 +1,37 @@
+[
+  {
+    "id": "grc-planning-check",
+    "objectiveIds": [
+      "2.1"
+    ],
+    "type": "single",
+    "prompt": "What should a GRC team use to record a service risk, responsible owner, treatment, and review date?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "A network diagram",
+        "rationale": "A diagram shows architecture or traffic and does not capture formal ownership of a risk decision."
+      },
+      {
+        "id": "c",
+        "text": "A software license key",
+        "rationale": "A license key enables software and is not a record of GRC decisions."
+      },
+      {
+        "id": "a",
+        "text": "A risk register",
+        "rationale": "A risk register keeps the scenario and decisions traceable over time."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "title": "Security testing and readiness",
+  "conceptId": "security-testing",
+  "prerequisites": [],
+  "objectives": [
+    "5.5"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

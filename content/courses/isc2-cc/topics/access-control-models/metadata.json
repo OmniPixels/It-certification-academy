@@ -1,0 +1,17 @@
+{
+  "title": "Least privilege, separation of duties and access models",
+  "conceptId": "access-control-models",
+  "prerequisites": [],
+  "objectives": [
+    "3.2"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

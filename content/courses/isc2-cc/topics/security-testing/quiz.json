@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-testing-check",
+    "objectiveIds": [
+      "5.5"
+    ],
+    "type": "single",
+    "prompt": "A team wants to find risky code constructs before an application runs. Which method fits?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Dynamic application testing",
+        "rationale": "Dynamic testing observes a running application."
+      },
+      {
+        "id": "c",
+        "text": "A business continuity tabletop",
+        "rationale": "A tabletop tests decisions through discussion and does not analyze source code."
+      },
+      {
+        "id": "a",
+        "text": "Static analysis",
+        "rationale": "Static analysis examines code or other artifacts without running the application."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

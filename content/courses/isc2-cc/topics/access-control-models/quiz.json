@@ -1,0 +1,37 @@
+[
+  {
+    "id": "access-control-models-check",
+    "objectiveIds": [
+      "3.2"
+    ],
+    "type": "single",
+    "prompt": "A user may edit branch records only when their branch attribute matches the record and their device is managed. Which model best describes that rule?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Mandatory access control based on sensitivity labels",
+        "rationale": "The prompt describes branch and device conditions, not a classification and clearance rule."
+      },
+      {
+        "id": "a",
+        "text": "Attribute-based access control",
+        "rationale": "The decision evaluates properties of the subject, resource, and device context."
+      },
+      {
+        "id": "b",
+        "text": "Discretionary access control",
+        "rationale": "The rule is centrally evaluated from attributes. No owner sharing decision is described."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

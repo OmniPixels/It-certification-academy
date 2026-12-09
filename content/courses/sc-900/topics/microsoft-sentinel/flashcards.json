@@ -1,0 +1,8 @@
+[
+  {
+    "id": "microsoft-sentinel-recall",
+    "conceptId": "microsoft-sentinel",
+    "prompt": "What does a SIEM contribute to an investigation?",
+    "answer": "Central collection, correlation, search and detection across relevant telemetry sources."
+  }
+]

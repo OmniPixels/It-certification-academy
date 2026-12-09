@@ -1,0 +1,8 @@
+[
+  {
+    "id": "service-models-recall",
+    "conceptId": "service-models",
+    "prompt": "What does the customer usually manage with PaaS?",
+    "answer": "The application, its data, its access, and the customer-configurable service settings."
+  }
+]

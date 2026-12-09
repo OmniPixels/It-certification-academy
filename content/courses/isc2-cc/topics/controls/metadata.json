@@ -1,0 +1,17 @@
+{
+  "title": "Technical, administrative and physical controls",
+  "conceptId": "controls",
+  "prerequisites": [],
+  "objectives": [
+    "1.4"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

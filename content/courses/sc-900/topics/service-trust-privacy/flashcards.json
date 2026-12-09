@@ -1,0 +1,8 @@
+[
+  {
+    "id": "service-trust-privacy-recall",
+    "conceptId": "service-trust-privacy",
+    "prompt": "What does a provider audit report fail to establish by itself?",
+    "answer": "Whether the customer configured and operated its own tenant controls correctly."
+  }
+]

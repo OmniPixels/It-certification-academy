@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-management-check",
+    "objectiveIds": [
+      "az-900.3.3.4"
+    ],
+    "type": "single",
+    "prompt": "What is the best fit for repeatedly creating the same Azure resource configuration from source-controlled files?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Azure Service Health",
+        "rationale": "Service Health communicates provider incidents and maintenance."
+      },
+      {
+        "id": "a",
+        "text": "An ARM template or Bicep deployment",
+        "rationale": "Declarative IaC describes the desired state for repeatable deployment through ARM."
+      },
+      {
+        "id": "b",
+        "text": "A screenshot of the portal",
+        "rationale": "A screenshot can document selections but does not enact them."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

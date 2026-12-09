@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-storage-check",
+    "objectiveIds": [
+      "az-900.2.3.1"
+    ],
+    "type": "single",
+    "prompt": "Which service best matches a managed SMB file share for compatible clients?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure Files",
+        "rationale": "Azure Files supplies managed file shares and supports SMB in applicable configurations."
+      },
+      {
+        "id": "b",
+        "text": "Queue Storage",
+        "rationale": "Queues provide application message storage."
+      },
+      {
+        "id": "c",
+        "text": "Blob Archive",
+        "rationale": "Archive is a blob access tier, not a managed file-share interface."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

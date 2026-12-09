@@ -1,0 +1,21 @@
+{
+  "title": "Professional ethics and care",
+  "conceptId": "professional-ethics",
+  "prerequisites": [],
+  "objectives": [
+    "1.5"
+  ],
+  "minutes": 9,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.isc2.org/ethics",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

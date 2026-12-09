@@ -1,0 +1,8 @@
+[
+  {
+    "id": "identity-lifecycle-recall",
+    "conceptId": "identity-lifecycle",
+    "prompt": "What are the main lifecycle stages?",
+    "answer": "Define roles and approvals, provision, review and adjust, then deprovision."
+  }
+]

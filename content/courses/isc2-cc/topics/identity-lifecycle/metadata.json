@@ -1,0 +1,17 @@
+{
+  "title": "The identity lifecycle",
+  "conceptId": "identity-lifecycle",
+  "prerequisites": [],
+  "objectives": [
+    "3.1"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

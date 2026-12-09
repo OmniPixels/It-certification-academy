@@ -1,0 +1,24 @@
+{
+  "title": "Purview classification, sensitivity labels and DLP",
+  "conceptId": "purview-information-protection",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.4.3.1",
+    "sc-900.4.3.2",
+    "sc-900.4.3.3",
+    "sc-900.4.3.4"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

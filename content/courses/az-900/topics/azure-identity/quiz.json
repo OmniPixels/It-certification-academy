@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-identity-check",
+    "objectiveIds": [
+      "az-900.2.4.5"
+    ],
+    "type": "single",
+    "prompt": "Which feature assigns permission to manage a specific Azure resource group?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Azure role-based access control",
+        "rationale": "An Azure role assignment grants specified actions at a chosen resource scope."
+      },
+      {
+        "id": "b",
+        "text": "Conditional Access alone",
+        "rationale": "Sign-in policy can grant or block conditions of access but does not assign the resource action permission."
+      },
+      {
+        "id": "c",
+        "text": "Single sign-on",
+        "rationale": "Single sign-on reduces repeated authentication and does not define resource permissions."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

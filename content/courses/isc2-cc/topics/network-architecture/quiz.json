@@ -1,0 +1,37 @@
+[
+  {
+    "id": "network-architecture-check",
+    "objectiveIds": [
+      "4.2"
+    ],
+    "type": "single",
+    "prompt": "Two VLANs route freely to one another. What additional step best enforces their intended isolation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apply restrictive inter-VLAN traffic rules and verify them",
+        "rationale": "Routing needs boundary policy that permits only approved flows."
+      },
+      {
+        "id": "b",
+        "text": "Rename each VLAN",
+        "rationale": "Names help documentation and do not change routing behavior."
+      },
+      {
+        "id": "c",
+        "text": "Move both groups onto an unmanaged switch in one network",
+        "rationale": "Combining them removes the intended logical boundary."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

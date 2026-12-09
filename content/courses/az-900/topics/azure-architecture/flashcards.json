@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-architecture-recall",
+    "conceptId": "azure-architecture",
+    "prompt": "How does an availability zone differ from a region?",
+    "answer": "A zone is a separate location inside a region. A region is a larger geographical deployment area."
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "change-evidence",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "single",
+    "prompt": "Which event most directly supports finding which session updated a library record?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "An activity event that names the write action, record and session",
+        "rationale": "It links what happened to the resource and session."
+      },
+      {
+        "id": "2",
+        "text": "A successful sign-in with no activity details",
+        "rationale": "The sign-in alone does not establish what the account did."
+      },
+      {
+        "id": "3",
+        "text": "A list of roles allowed to write",
+        "rationale": "It shows who could change the record, not who made the request."
+      }
+    ],
+    "correctIds": [
+      "1"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "evidence-limits",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "single",
+    "prompt": "Why is a shared staff login weak evidence of an individual approval?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Several people could have acted under the same account",
+        "rationale": "The account event does not uniquely identify the person."
+      },
+      {
+        "id": "2",
+        "text": "Approval events never contain timestamps",
+        "rationale": "Timestamps can be recorded but still do not disambiguate users of a shared account."
+      }
+    ],
+    "correctIds": [
+      "1"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

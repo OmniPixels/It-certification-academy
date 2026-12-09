@@ -1,0 +1,444 @@
+{
+  "id": "az-900",
+  "shortTitle": "AZ-900",
+  "title": "Azure Fundamentals",
+  "examCode": "AZ-900",
+  "description": "Cloud concepts, Azure services and governance.",
+  "outline": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+    "effectiveDate": "2026-07-20",
+    "retrievedAt": "2026-12-09",
+    "verified": true
+  },
+  "domains": [
+    {
+      "id": "cloud-concepts",
+      "title": "Describe cloud concepts",
+      "weight": [
+        25,
+        30
+      ],
+      "objectives": [
+        {
+          "id": "az-900.1.1.1",
+          "description": "Define cloud computing"
+        },
+        {
+          "id": "az-900.1.1.2",
+          "description": "Describe the shared responsibility model"
+        },
+        {
+          "id": "az-900.1.1.3",
+          "description": "Define cloud models, including public, private, and hybrid"
+        },
+        {
+          "id": "az-900.1.1.4",
+          "description": "Identify appropriate use cases for each cloud model"
+        },
+        {
+          "id": "az-900.1.1.5",
+          "description": "Describe the consumption-based model"
+        },
+        {
+          "id": "az-900.1.1.6",
+          "description": "Compare cloud pricing models"
+        },
+        {
+          "id": "az-900.1.1.7",
+          "description": "Describe serverless"
+        },
+        {
+          "id": "az-900.1.2.1",
+          "description": "Describe the benefits of high availability and scalability in the cloud"
+        },
+        {
+          "id": "az-900.1.2.2",
+          "description": "Describe the benefits of reliability and predictability in the cloud"
+        },
+        {
+          "id": "az-900.1.2.3",
+          "description": "Describe the benefits of security and governance in the cloud"
+        },
+        {
+          "id": "az-900.1.2.4",
+          "description": "Describe the benefits of manageability in the cloud"
+        },
+        {
+          "id": "az-900.1.3.1",
+          "description": "Describe infrastructure as a service (IaaS)"
+        },
+        {
+          "id": "az-900.1.3.2",
+          "description": "Describe platform as a service (PaaS)"
+        },
+        {
+          "id": "az-900.1.3.3",
+          "description": "Describe software as a service (SaaS)"
+        },
+        {
+          "id": "az-900.1.3.4",
+          "description": "Identify appropriate use cases for each cloud service type (IaaS, PaaS, and SaaS)"
+        }
+      ],
+      "topics": [
+        {
+          "id": "cloud-computing",
+          "title": "Cloud computing and its pricing models",
+          "objectiveIds": [
+            "az-900.1.1.1",
+            "az-900.1.1.2",
+            "az-900.1.1.3",
+            "az-900.1.1.4",
+            "az-900.1.1.5",
+            "az-900.1.1.6",
+            "az-900.1.1.7"
+          ],
+          "blocks": [
+            "az-900.cloud-computing"
+          ]
+        },
+        {
+          "id": "cloud-benefits",
+          "title": "Availability, scalability and cloud operations",
+          "objectiveIds": [
+            "az-900.1.2.1",
+            "az-900.1.2.2",
+            "az-900.1.2.3",
+            "az-900.1.2.4"
+          ],
+          "blocks": [
+            "az-900.cloud-benefits"
+          ]
+        },
+        {
+          "id": "service-models",
+          "title": "Choosing IaaS, PaaS or SaaS",
+          "objectiveIds": [
+            "az-900.1.3.1",
+            "az-900.1.3.2",
+            "az-900.1.3.3",
+            "az-900.1.3.4"
+          ],
+          "blocks": [
+            "az-900.service-models"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "architecture-and-services",
+      "title": "Describe Azure architecture and services",
+      "weight": [
+        35,
+        40
+      ],
+      "objectives": [
+        {
+          "id": "az-900.2.1.1",
+          "description": "Describe Azure regions, region pairs, and sovereign regions"
+        },
+        {
+          "id": "az-900.2.1.2",
+          "description": "Describe availability zones"
+        },
+        {
+          "id": "az-900.2.1.3",
+          "description": "Describe Azure datacenters"
+        },
+        {
+          "id": "az-900.2.1.4",
+          "description": "Describe Azure resources and resource groups"
+        },
+        {
+          "id": "az-900.2.1.5",
+          "description": "Describe subscriptions"
+        },
+        {
+          "id": "az-900.2.1.6",
+          "description": "Describe management groups"
+        },
+        {
+          "id": "az-900.2.1.7",
+          "description": "Describe the hierarchy of resource groups, subscriptions, and management groups"
+        },
+        {
+          "id": "az-900.2.2.1",
+          "description": "Compare compute types, including containers, virtual machines, and functions"
+        },
+        {
+          "id": "az-900.2.2.2",
+          "description": "Describe virtual machine options, including Azure virtual machines, Azure Virtual Machine Scale Sets, availability sets, and Azure Virtual Desktop"
+        },
+        {
+          "id": "az-900.2.2.3",
+          "description": "Describe the resources required for virtual machines"
+        },
+        {
+          "id": "az-900.2.2.4",
+          "description": "Describe application hosting options, including web apps, containers, and virtual machines"
+        },
+        {
+          "id": "az-900.2.2.5",
+          "description": "Describe virtual networking, including the purpose of Azure virtual networks, subnets, peering, Azure DNS, Azure VPN Gateway, and ExpressRoute"
+        },
+        {
+          "id": "az-900.2.2.6",
+          "description": "Define public and private endpoints"
+        },
+        {
+          "id": "az-900.2.3.1",
+          "description": "Compare Azure Storage services"
+        },
+        {
+          "id": "az-900.2.3.2",
+          "description": "Describe storage tiers"
+        },
+        {
+          "id": "az-900.2.3.3",
+          "description": "Describe redundancy options"
+        },
+        {
+          "id": "az-900.2.3.4",
+          "description": "Describe storage account options and storage types"
+        },
+        {
+          "id": "az-900.2.3.5",
+          "description": "Identify options for moving files, including AzCopy, Azure Storage Explorer, and Azure File Sync"
+        },
+        {
+          "id": "az-900.2.3.6",
+          "description": "Describe migration options, including Azure Migrate and Azure Data Box"
+        },
+        {
+          "id": "az-900.2.4.1",
+          "description": "Describe directory services in Azure, including Microsoft Entra ID and Microsoft Entra Domain Services"
+        },
+        {
+          "id": "az-900.2.4.2",
+          "description": "Describe authentication methods in Azure, including single sign-on (SSO), multifactor authentication (MFA), and passwordless"
+        },
+        {
+          "id": "az-900.2.4.3",
+          "description": "Describe external identities in Azure"
+        },
+        {
+          "id": "az-900.2.4.4",
+          "description": "Describe Microsoft Entra Conditional Access"
+        },
+        {
+          "id": "az-900.2.4.5",
+          "description": "Describe Azure role-based access control (RBAC)"
+        },
+        {
+          "id": "az-900.2.4.6",
+          "description": "Describe the concept of Zero Trust"
+        },
+        {
+          "id": "az-900.2.4.7",
+          "description": "Describe the purpose of the defense-in-depth model"
+        },
+        {
+          "id": "az-900.2.4.8",
+          "description": "Describe the purpose of Microsoft Defender for Cloud"
+        }
+      ],
+      "topics": [
+        {
+          "id": "azure-architecture",
+          "title": "Azure geography and resource hierarchy",
+          "objectiveIds": [
+            "az-900.2.1.1",
+            "az-900.2.1.2",
+            "az-900.2.1.3",
+            "az-900.2.1.4",
+            "az-900.2.1.5",
+            "az-900.2.1.6",
+            "az-900.2.1.7"
+          ],
+          "blocks": [
+            "az-900.azure-architecture"
+          ]
+        },
+        {
+          "id": "azure-compute",
+          "title": "Virtual machines, containers and functions in Azure",
+          "objectiveIds": [
+            "az-900.2.2.1",
+            "az-900.2.2.2",
+            "az-900.2.2.3",
+            "az-900.2.2.4"
+          ],
+          "blocks": [
+            "az-900.azure-compute"
+          ]
+        },
+        {
+          "id": "azure-networking",
+          "title": "Azure networks and service endpoints",
+          "objectiveIds": [
+            "az-900.2.2.5",
+            "az-900.2.2.6"
+          ],
+          "blocks": [
+            "az-900.azure-networking"
+          ]
+        },
+        {
+          "id": "azure-storage",
+          "title": "Azure Storage, replication and data movement",
+          "objectiveIds": [
+            "az-900.2.3.1",
+            "az-900.2.3.2",
+            "az-900.2.3.3",
+            "az-900.2.3.4",
+            "az-900.2.3.5",
+            "az-900.2.3.6"
+          ],
+          "blocks": [
+            "az-900.azure-storage"
+          ]
+        },
+        {
+          "id": "azure-identity",
+          "title": "Azure identity, access and defense in depth",
+          "objectiveIds": [
+            "az-900.2.4.1",
+            "az-900.2.4.2",
+            "az-900.2.4.3",
+            "az-900.2.4.4",
+            "az-900.2.4.5",
+            "az-900.2.4.6",
+            "az-900.2.4.7",
+            "az-900.2.4.8"
+          ],
+          "blocks": [
+            "az-900.azure-identity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management-and-governance",
+      "title": "Describe Azure management and governance",
+      "weight": [
+        30,
+        35
+      ],
+      "objectives": [
+        {
+          "id": "az-900.3.1.1",
+          "description": "Describe factors that can affect costs in Azure"
+        },
+        {
+          "id": "az-900.3.1.2",
+          "description": "Explore the pricing calculator"
+        },
+        {
+          "id": "az-900.3.1.3",
+          "description": "Describe cost management capabilities in Azure"
+        },
+        {
+          "id": "az-900.3.1.4",
+          "description": "Describe the purpose of tags"
+        },
+        {
+          "id": "az-900.3.2.1",
+          "description": "Describe the purpose of Microsoft Purview in Azure"
+        },
+        {
+          "id": "az-900.3.2.2",
+          "description": "Describe the purpose of Azure Policy"
+        },
+        {
+          "id": "az-900.3.2.3",
+          "description": "Describe the purpose of resource locks"
+        },
+        {
+          "id": "az-900.3.3.1",
+          "description": "Describe the Azure portal"
+        },
+        {
+          "id": "az-900.3.3.2",
+          "description": "Describe Azure Cloud Shell, Azure CLI, and Azure PowerShell"
+        },
+        {
+          "id": "az-900.3.3.3",
+          "description": "Describe the purpose of Azure Arc"
+        },
+        {
+          "id": "az-900.3.3.4",
+          "description": "Describe infrastructure as code (IaC)"
+        },
+        {
+          "id": "az-900.3.3.5",
+          "description": "Describe Azure Resource Manager (ARM) and ARM templates"
+        },
+        {
+          "id": "az-900.3.4.1",
+          "description": "Describe the purpose of Azure Advisor"
+        },
+        {
+          "id": "az-900.3.4.2",
+          "description": "Describe Azure Service Health"
+        },
+        {
+          "id": "az-900.3.4.3",
+          "description": "Describe Azure Monitor, including Log Analytics, Azure Monitor alerts, and Azure Monitor Application Insights"
+        }
+      ],
+      "topics": [
+        {
+          "id": "azure-cost",
+          "title": "Estimating and managing Azure costs",
+          "objectiveIds": [
+            "az-900.3.1.1",
+            "az-900.3.1.2",
+            "az-900.3.1.3",
+            "az-900.3.1.4"
+          ],
+          "blocks": [
+            "az-900.azure-cost"
+          ]
+        },
+        {
+          "id": "azure-governance",
+          "title": "Azure Policy, resource locks and Purview",
+          "objectiveIds": [
+            "az-900.3.2.1",
+            "az-900.3.2.2",
+            "az-900.3.2.3"
+          ],
+          "blocks": [
+            "az-900.azure-governance"
+          ]
+        },
+        {
+          "id": "azure-management",
+          "title": "Portal, Cloud Shell, Azure Arc and infrastructure as code",
+          "objectiveIds": [
+            "az-900.3.3.1",
+            "az-900.3.3.2",
+            "az-900.3.3.3",
+            "az-900.3.3.4",
+            "az-900.3.3.5"
+          ],
+          "blocks": [
+            "az-900.azure-management"
+          ]
+        },
+        {
+          "id": "azure-monitoring",
+          "title": "Advisor, Service Health and Azure Monitor",
+          "objectiveIds": [
+            "az-900.3.4.1",
+            "az-900.3.4.2",
+            "az-900.3.4.3"
+          ],
+          "blocks": [
+            "az-900.azure-monitoring"
+          ]
+        }
+      ]
+    }
+  ]
+}

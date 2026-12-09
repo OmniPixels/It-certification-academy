@@ -1,0 +1,8 @@
+[
+  {
+    "id": "identity-perimeter-recall",
+    "conceptId": "identity-perimeter",
+    "prompt": "What is the main role of an identity provider?",
+    "answer": "Authenticate identities and issue verifiable proof for services that trust it."
+  }
+]

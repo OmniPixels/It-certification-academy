@@ -1,0 +1,17 @@
+{
+  "title": "Cloud models and shared responsibility",
+  "conceptId": "cloud-security",
+  "prerequisites": [],
+  "objectives": [
+    "4.3"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

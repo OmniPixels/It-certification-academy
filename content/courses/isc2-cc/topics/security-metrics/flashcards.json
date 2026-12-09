@@ -1,0 +1,8 @@
+[
+  {
+    "id": "security-metrics-recall",
+    "conceptId": "security-metrics",
+    "prompt": "What makes a metric actionable?",
+    "answer": "A defined population, reliable data, threshold or target, owner, and planned response."
+  }
+]

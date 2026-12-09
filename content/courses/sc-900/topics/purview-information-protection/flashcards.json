@@ -1,0 +1,8 @@
+[
+  {
+    "id": "purview-information-protection-recall",
+    "conceptId": "purview-information-protection",
+    "prompt": "How does DLP complement sensitivity labels?",
+    "answer": "Labels classify and can protect content. DLP evaluates configured conditions and can restrict or monitor how content moves."
+  }
+]

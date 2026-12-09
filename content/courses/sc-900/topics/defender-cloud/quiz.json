@@ -1,0 +1,37 @@
+[
+  {
+    "id": "defender-cloud-check",
+    "objectiveIds": [
+      "sc-900.3.2.2"
+    ],
+    "type": "single",
+    "prompt": "Which Defender for Cloud capability helps find configuration gaps and track recommendations across supported cloud resources?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Single sign-on",
+        "rationale": "SSO reuses authentication and does not identify configuration gaps."
+      },
+      {
+        "id": "a",
+        "text": "Cloud Security Posture Management",
+        "rationale": "CSPM assesses configurations, inventories exposure and tracks improvement opportunities."
+      },
+      {
+        "id": "b",
+        "text": "A resource lock",
+        "rationale": "A lock restricts specific control-plane actions but does not assess cloud posture."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "title": "Access reviews, PIM and Identity Protection",
+  "conceptId": "entra-governance",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.2.4.1",
+    "sc-900.2.4.2",
+    "sc-900.2.4.3",
+    "sc-900.2.4.4"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+[
+  {
+    "id": "misdirected-records",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "single",
+    "prompt": "An employee sends an accurate patron spreadsheet to an unrelated organization. What property does the disclosure directly violate?",
+    "choices": [
+      {
+        "id": "confidentiality",
+        "text": "Confidentiality",
+        "rationale": "The recipient is outside the authorized audience."
+      },
+      {
+        "id": "integrity",
+        "text": "Integrity",
+        "rationale": "The scenario reports no improper change to the records."
+      },
+      {
+        "id": "availability",
+        "text": "Availability",
+        "rationale": "Authorized staff can still get the spreadsheet."
+      }
+    ],
+    "correctIds": [
+      "confidentiality"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/fips/199/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "incorrect-return-date",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "single",
+    "prompt": "An automatic synchronization process replaces a valid return date with yesterday\u2019s value. Which property did the process compromise?",
+    "choices": [
+      {
+        "id": "integrity",
+        "text": "Integrity",
+        "rationale": "The stored date no longer reflects the transaction."
+      },
+      {
+        "id": "confidentiality",
+        "text": "Confidentiality",
+        "rationale": "There is no evidence anyone read data without permission."
+      },
+      {
+        "id": "availability",
+        "text": "Availability",
+        "rationale": "The system still retrieves the record."
+      }
+    ],
+    "correctIds": [
+      "integrity"
+    ],
+    "difficulty": "foundational",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/fips/199/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "maintenance-continuity",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "single",
+    "prompt": "Which control best supports continuous checkout during maintenance on one application server?",
+    "choices": [
+      {
+        "id": "redundancy",
+        "text": "A healthy second server that can receive checkout requests",
+        "rationale": "A functioning alternate instance can serve requests while the first is down."
+      },
+      {
+        "id": "signature",
+        "text": "Digitally signing a spreadsheet export",
+        "rationale": "A signature can support integrity and origin verification but provides no service capacity."
+      },
+      {
+        "id": "backup",
+        "text": "Keeping yesterday\u2019s backup in an archive",
+        "rationale": "The archive supports restoration after failure and does not itself serve live checkout requests."
+      }
+    ],
+    "correctIds": [
+      "redundancy"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/fips/199/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "multiple-effects",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "multiple",
+    "prompt": "Someone without authorization reads a borrower\u2019s address and changes their phone number. Staff can still open the account. Which properties were directly affected? Select all that apply.",
+    "choices": [
+      {
+        "id": "confidentiality",
+        "text": "Confidentiality",
+        "rationale": "The unauthorized person read the address."
+      },
+      {
+        "id": "integrity",
+        "text": "Integrity",
+        "rationale": "The person changed a record without authorization."
+      },
+      {
+        "id": "availability",
+        "text": "Availability",
+        "rationale": "Authorized staff can still access the record."
+      }
+    ],
+    "correctIds": [
+      "confidentiality",
+      "integrity"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/fips/199/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "replication-and-backups",
+    "objectiveIds": [
+      "1.1"
+    ],
+    "type": "boolean",
+    "prompt": "A live replica and a tested backup serve the same recovery purpose in every failure scenario.",
+    "choices": [
+      {
+        "id": "false",
+        "text": "False",
+        "rationale": "A replica can propagate an incorrect write. A separate earlier backup may retain a recoverable state."
+      },
+      {
+        "id": "true",
+        "text": "True",
+        "rationale": "A replica can sustain service during some outages, while independently retained backups support restoration."
+      }
+    ],
+    "correctIds": [
+      "false"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://csrc.nist.gov/pubs/fips/199/final",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

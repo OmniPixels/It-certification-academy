@@ -1,0 +1,8 @@
+[
+  {
+    "id": "azure-storage-recall",
+    "conceptId": "azure-storage",
+    "prompt": "Why do Archive blobs take longer to access?",
+    "answer": "Archived blobs are offline and must be rehydrated into an online tier before normal reads."
+  }
+]

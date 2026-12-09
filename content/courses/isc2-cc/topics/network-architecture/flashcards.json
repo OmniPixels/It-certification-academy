@@ -1,0 +1,8 @@
+[
+  {
+    "id": "network-architecture-recall",
+    "conceptId": "network-architecture",
+    "prompt": "What principle does Zero Trust apply to office network location?",
+    "answer": "Being on the office network does not independently establish trust. Evaluate each access request using relevant signals and policy."
+  }
+]

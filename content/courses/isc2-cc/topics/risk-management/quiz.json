@@ -1,0 +1,37 @@
+[
+  {
+    "id": "risk-management-check",
+    "objectiveIds": [
+      "1.2"
+    ],
+    "type": "single",
+    "prompt": "Who should explicitly accept remaining exposure after a tablet mitigation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The designated risk owner",
+        "rationale": "This role has authority to accept risk within policy and is accountable for the decision."
+      },
+      {
+        "id": "b",
+        "text": "The first technician who notices the risk",
+        "rationale": "Identifying a risk does not confer the authority to accept it."
+      },
+      {
+        "id": "c",
+        "text": "The insurer",
+        "rationale": "Insurance can transfer selected financial consequences. The organization still owns its business exposure."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "id": "access-denial",
+    "objectiveIds": [
+      "1.1",
+      "sc-900.1.2.3"
+    ],
+    "type": "single",
+    "prompt": "A staff member signs in successfully but cannot approve a write-off. Which decision is directly responsible?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Authorization",
+        "rationale": "The system checks whether the identity is permitted to perform the approval."
+      },
+      {
+        "id": "2",
+        "text": "Authentication",
+        "rationale": "The staff member has already passed this check."
+      },
+      {
+        "id": "3",
+        "text": "Identification",
+        "rationale": "The account has already been identified."
+      }
+    ],
+    "correctIds": [
+      "1"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "factor-categories",
+    "objectiveIds": [
+      "1.1",
+      "sc-900.1.2.2"
+    ],
+    "type": "single",
+    "prompt": "Which pair tests two different authentication factor categories?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "A password and a proof signed by an enrolled physical security key",
+        "rationale": "The password is knowledge and the security key demonstrates possession."
+      },
+      {
+        "id": "2",
+        "text": "A username and a password",
+        "rationale": "The username identifies the account. Only the password supplies proof."
+      },
+      {
+        "id": "3",
+        "text": "A password and another password",
+        "rationale": "Both proofs test knowledge."
+      }
+    ],
+    "correctIds": [
+      "1"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "application-policy",
+    "objectiveIds": [
+      "1.1",
+      "sc-900.1.2.3"
+    ],
+    "type": "single",
+    "prompt": "An identity provider confirms a sign-in. What else does a library application need before exposing a particular loan?",
+    "choices": [
+      {
+        "id": "1",
+        "text": "An access decision for this identity and requested loan",
+        "rationale": "A valid sign-in establishes the subject. Access policy determines whether they may read the particular record."
+      },
+      {
+        "id": "2",
+        "text": "A second unique username for every loan",
+        "rationale": "Loan identifiers and account identities are distinct. A second username would not tell the application who is allowed to read the loan."
+      }
+    ],
+    "correctIds": [
+      "1"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

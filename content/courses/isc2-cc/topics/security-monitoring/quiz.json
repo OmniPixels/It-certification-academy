@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-monitoring-check",
+    "objectiveIds": [
+      "5.2"
+    ],
+    "type": "single",
+    "prompt": "Why should an analyst correlate endpoint evidence with a suspicious sign-in alert?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "It removes the need to record a triage decision",
+        "rationale": "The decision and its evidence should remain auditable."
+      },
+      {
+        "id": "a",
+        "text": "Corroboration can improve confidence and show what was affected",
+        "rationale": "The combined observations help prioritize the alert and identify likely scope."
+      },
+      {
+        "id": "b",
+        "text": "It automatically proves an adversary’s identity",
+        "rationale": "Events and behaviors rarely establish identity by themselves."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

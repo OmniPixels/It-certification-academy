@@ -1,0 +1,23 @@
+{
+  "title": "Cloud computing and its pricing models",
+  "conceptId": "cloud-computing",
+  "prerequisites": [],
+  "objectives": [
+    "az-900.1.1.1",
+    "az-900.1.1.2",
+    "az-900.1.1.3",
+    "az-900.1.1.4",
+    "az-900.1.1.5",
+    "az-900.1.1.6",
+    "az-900.1.1.7"
+  ],
+  "minutes": 11,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

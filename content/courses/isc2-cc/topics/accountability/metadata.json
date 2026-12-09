@@ -1,0 +1,23 @@
+{
+  "title": "Accounting and accountability",
+  "conceptId": "accountability",
+  "prerequisites": [
+    "authentication"
+  ],
+  "objectives": [
+    "1.1"
+  ],
+  "minutes": 6,
+  "version": 1,
+  "status": "reviewed",
+  "sources": [
+    {
+      "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

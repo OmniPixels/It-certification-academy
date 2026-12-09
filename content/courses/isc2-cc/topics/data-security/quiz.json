@@ -1,0 +1,37 @@
+[
+  {
+    "id": "data-security-check",
+    "objectiveIds": [
+      "5.1"
+    ],
+    "type": "single",
+    "prompt": "An approved recipient needs aggregate statistics and does not need individual patron identifiers. What best reduces exposure before sharing?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Compute a checksum of the full export and share it unchanged",
+        "rationale": "A checksum can help detect changes and does not reduce disclosure."
+      },
+      {
+        "id": "a",
+        "text": "Remove or appropriately mask unnecessary identifying fields",
+        "rationale": "The recipient gets the needed data while the disclosure of direct identifiers is reduced."
+      },
+      {
+        "id": "b",
+        "text": "Encrypt the full export in transit but send every field",
+        "rationale": "Transport encryption protects against some interception and still delivers unnecessary identifiers."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

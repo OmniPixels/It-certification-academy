@@ -1,0 +1,37 @@
+[
+  {
+    "id": "controls-check",
+    "objectiveIds": [
+      "1.4"
+    ],
+    "type": "single",
+    "prompt": "A supervisor reviews an export of role assignments every month. What is the primary mechanism of the supervisor’s review?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Technical",
+        "rationale": "The export is produced technically, but the review described is a human process."
+      },
+      {
+        "id": "a",
+        "text": "Administrative",
+        "rationale": "The review is a process performed under an organizational rule, even though it uses data from software."
+      },
+      {
+        "id": "b",
+        "text": "Physical",
+        "rationale": "No physical boundary or asset is being secured by the review itself."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

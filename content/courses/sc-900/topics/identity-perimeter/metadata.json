@@ -1,0 +1,24 @@
+{
+  "title": "Directories, identity providers and federation",
+  "conceptId": "identity-perimeter",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.1.2.1",
+    "sc-900.1.2.4",
+    "sc-900.1.2.5",
+    "sc-900.1.2.6"
+  ],
+  "minutes": 10,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

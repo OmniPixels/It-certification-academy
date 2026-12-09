@@ -1,0 +1,15 @@
+{
+  "id": "cisco-ccst",
+  "shortTitle": "Cisco CCST",
+  "title": "CCST Cybersecurity",
+  "examCode": "100-160",
+  "description": "Entry-level network and endpoint security, risk, and incident handling.",
+  "outline": {
+    "url": "https://learningnetwork.cisco.com/s/ccst-cybersecurity-exam-topics",
+    "effectiveDate": null,
+    "retrievedAt": "2026-12-09",
+    "verified": false,
+    "note": "The public exam overview was retrieved. The detailed Cisco Learning Network outline requires a separately verifiable copy before objective mapping or authoring."
+  },
+  "domains": []
+}

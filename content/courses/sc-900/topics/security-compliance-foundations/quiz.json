@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-compliance-foundations-check",
+    "objectiveIds": [
+      "sc-900.1.1.1"
+    ],
+    "type": "single",
+    "prompt": "A staff member publishes a confidential file through an unrestricted link in a SaaS tenant. Who is generally responsible for setting the tenant’s sharing policy?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "The provider’s datacenter operations staff",
+        "rationale": "Datacenter staff protect the platform and do not ordinarily define a tenant's sharing policy."
+      },
+      {
+        "id": "c",
+        "text": "The local Wi-Fi provider",
+        "rationale": "Connectivity does not determine permissions inside the application."
+      },
+      {
+        "id": "a",
+        "text": "The customer organization",
+        "rationale": "The customer governs access to its data and configures sharing controls available in the tenant."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

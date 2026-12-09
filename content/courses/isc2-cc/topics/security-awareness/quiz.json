@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-awareness-check",
+    "objectiveIds": [
+      "2.3"
+    ],
+    "type": "single",
+    "prompt": "A message from a supposed manager requests an urgent payroll change. What should staff do first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Verify the request using the approved internal contact method",
+        "rationale": "Independent verification checks the intent without relying on contact details supplied by the message."
+      },
+      {
+        "id": "b",
+        "text": "Reply to the message asking whether it is legitimate",
+        "rationale": "This relies on the same unverified person or channel."
+      },
+      {
+        "id": "c",
+        "text": "Complete the change because the message contains familiar phrasing",
+        "rationale": "Writing style is weak evidence of authority and can be imitated."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

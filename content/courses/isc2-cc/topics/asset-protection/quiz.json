@@ -1,0 +1,37 @@
+[
+  {
+    "id": "asset-protection-check",
+    "objectiveIds": [
+      "5.4"
+    ],
+    "type": "single",
+    "prompt": "A department discovers a supported workstation has settings that differ from its approved baseline. Which discipline identifies and controls this difference?",
+    "choices": [
+      {
+        "id": "b",
+        "text": "Business impact analysis",
+        "rationale": "It estimates impacts of disruption and does not maintain workstation baselines."
+      },
+      {
+        "id": "c",
+        "text": "Risk transfer",
+        "rationale": "It assigns some financial exposure to another party and does not track settings."
+      },
+      {
+        "id": "a",
+        "text": "Configuration management",
+        "rationale": "It tracks approved states and changes in deployed configuration."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

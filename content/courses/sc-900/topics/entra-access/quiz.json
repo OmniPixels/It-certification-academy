@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entra-access-check",
+    "objectiveIds": [
+      "sc-900.2.3.2"
+    ],
+    "type": "single",
+    "prompt": "A staff account needs to manage user records in Microsoft Entra ID. Which authorization should an administrator evaluate first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An appropriate Entra directory role",
+        "rationale": "Directory roles govern administrative actions on directory objects."
+      },
+      {
+        "id": "b",
+        "text": "A VM Contributor role on an Azure resource group",
+        "rationale": "That Azure resource role concerns compute resources rather than user directory records."
+      },
+      {
+        "id": "c",
+        "text": "A geographic exclusion in Conditional Access",
+        "rationale": "A sign-in policy exclusion does not grant directory administration."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

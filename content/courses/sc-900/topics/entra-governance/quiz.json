@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entra-governance-check",
+    "objectiveIds": [
+      "sc-900.2.4.3"
+    ],
+    "type": "single",
+    "prompt": "Which Entra capability makes privileged role activation time-limited and eligible on demand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Privileged Identity Management",
+        "rationale": "PIM can require activation controls and constrain the active period."
+      },
+      {
+        "id": "b",
+        "text": "Access reviews alone",
+        "rationale": "Reviews reevaluate existing access and do not provide just-in-time activation by themselves."
+      },
+      {
+        "id": "c",
+        "text": "Azure DNS",
+        "rationale": "DNS resolves names and does not govern privileged identities."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

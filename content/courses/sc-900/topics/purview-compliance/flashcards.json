@@ -1,0 +1,8 @@
+[
+  {
+    "id": "purview-compliance-recall",
+    "conceptId": "purview-compliance",
+    "prompt": "What does Compliance Manager organize?",
+    "answer": "Assessments, controls, improvement actions, responsibilities and related evidence."
+  }
+]

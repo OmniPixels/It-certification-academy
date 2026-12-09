@@ -1,0 +1,28 @@
+{
+  "title": "Microsoft Defender XDR and related security products",
+  "conceptId": "defender-xdr",
+  "prerequisites": [],
+  "objectives": [
+    "sc-900.3.4.1",
+    "sc-900.3.4.2",
+    "sc-900.3.4.3",
+    "sc-900.3.4.4",
+    "sc-900.3.4.5",
+    "sc-900.3.4.6",
+    "sc-900.3.4.7",
+    "sc-900.3.4.8"
+  ],
+  "minutes": 13,
+  "version": 1,
+  "status": "drafted",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "security-metrics-check",
+    "objectiveIds": [
+      "2.4"
+    ],
+    "type": "single",
+    "prompt": "Which measure is most directly a risk indicator for aging servers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The number of internet-facing servers whose vendor support has ended",
+        "rationale": "This signals a growing exposure because vendor fixes may no longer be available."
+      },
+      {
+        "id": "b",
+        "text": "The total number of staff who completed annual enrollment",
+        "rationale": "The measure concerns attendance or service use and does not show this asset risk."
+      },
+      {
+        "id": "c",
+        "text": "The number of slides in the security report",
+        "rationale": "Report length does not measure exposure."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

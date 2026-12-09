@@ -1,0 +1,347 @@
+{
+  "id": "isc2-cc",
+  "shortTitle": "ISC2 CC",
+  "title": "Certified in Cybersecurity",
+  "examCode": "CC",
+  "description": "Foundational security principles, governance, access, networking and operations.",
+  "outline": {
+    "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+    "effectiveDate": "2026-09-01",
+    "retrievedAt": "2026-12-09",
+    "verified": true
+  },
+  "domains": [
+    {
+      "id": "security-principles",
+      "title": "Security Principles",
+      "weight": 24,
+      "objectives": [
+        {
+          "id": "1.1",
+          "description": "Understand cybersecurity concepts"
+        },
+        {
+          "id": "1.2",
+          "description": "Understand risk management concepts"
+        },
+        {
+          "id": "1.3",
+          "description": "Understand governance concepts"
+        },
+        {
+          "id": "1.4",
+          "description": "Understand cybersecurity controls"
+        },
+        {
+          "id": "1.5",
+          "description": "Maintain professional and ethical conduct"
+        }
+      ],
+      "topics": [
+        {
+          "id": "cia-triad",
+          "title": "The CIA triad",
+          "objectiveIds": [
+            "1.1"
+          ],
+          "blocks": [
+            "shared.cia-triad"
+          ]
+        },
+        {
+          "id": "authentication",
+          "title": "Authentication and authorization",
+          "objectiveIds": [
+            "1.1"
+          ],
+          "blocks": [
+            "shared.authentication",
+            "isc2-cc.accountability"
+          ]
+        },
+        {
+          "id": "risk-management",
+          "title": "Managing cybersecurity risk",
+          "objectiveIds": [
+            "1.2"
+          ],
+          "blocks": [
+            "isc2-cc.risk-management"
+          ]
+        },
+        {
+          "id": "governance-documents",
+          "title": "Laws, frameworks, policies and procedures",
+          "objectiveIds": [
+            "1.3"
+          ],
+          "blocks": [
+            "isc2-cc.governance-documents"
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Technical, administrative and physical controls",
+          "objectiveIds": [
+            "1.4"
+          ],
+          "blocks": [
+            "isc2-cc.controls"
+          ]
+        },
+        {
+          "id": "professional-ethics",
+          "title": "Professional ethics and care",
+          "objectiveIds": [
+            "1.5"
+          ],
+          "blocks": [
+            "isc2-cc.professional-ethics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-governance",
+      "title": "Security Governance",
+      "weight": 17.3,
+      "objectives": [
+        {
+          "id": "2.1",
+          "description": "Plan Governance, Risk, and Compliance (GRC)"
+        },
+        {
+          "id": "2.2",
+          "description": "Understand redundancy"
+        },
+        {
+          "id": "2.3",
+          "description": "Understand security awareness"
+        },
+        {
+          "id": "2.4",
+          "description": "Measure cybersecurity effectiveness"
+        }
+      ],
+      "topics": [
+        {
+          "id": "grc-planning",
+          "title": "Planning a governance, risk and compliance program",
+          "objectiveIds": [
+            "2.1"
+          ],
+          "blocks": [
+            "isc2-cc.grc-planning"
+          ]
+        },
+        {
+          "id": "continuity-recovery",
+          "title": "Redundancy, business continuity and disaster recovery",
+          "objectiveIds": [
+            "2.2"
+          ],
+          "blocks": [
+            "isc2-cc.continuity-recovery"
+          ]
+        },
+        {
+          "id": "security-awareness",
+          "title": "Building security awareness",
+          "objectiveIds": [
+            "2.3"
+          ],
+          "blocks": [
+            "isc2-cc.security-awareness"
+          ]
+        },
+        {
+          "id": "security-metrics",
+          "title": "Metrics, risk indicators and reporting",
+          "objectiveIds": [
+            "2.4"
+          ],
+          "blocks": [
+            "isc2-cc.security-metrics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identity-and-access",
+      "title": "Identity And Access Management (IAM) Concepts",
+      "weight": 20,
+      "objectives": [
+        {
+          "id": "3.1",
+          "description": "Understand identity life cycle management"
+        },
+        {
+          "id": "3.2",
+          "description": "Understand logical access controls"
+        }
+      ],
+      "topics": [
+        {
+          "id": "identity-lifecycle",
+          "title": "The identity lifecycle",
+          "objectiveIds": [
+            "3.1"
+          ],
+          "blocks": [
+            "isc2-cc.identity-lifecycle"
+          ]
+        },
+        {
+          "id": "access-control-models",
+          "title": "Least privilege, separation of duties and access models",
+          "objectiveIds": [
+            "3.2"
+          ],
+          "blocks": [
+            "isc2-cc.access-control-models"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "networking-and-cloud",
+      "title": "Networking and Cloud Security Concepts",
+      "weight": 21.3,
+      "objectives": [
+        {
+          "id": "4.1",
+          "description": "Understand network security"
+        },
+        {
+          "id": "4.2",
+          "description": "Understand network security architecture"
+        },
+        {
+          "id": "4.3",
+          "description": "Understand cloud security"
+        }
+      ],
+      "topics": [
+        {
+          "id": "packet-paths",
+          "title": "Packets, models and VPNs",
+          "objectiveIds": [
+            "4.1"
+          ],
+          "blocks": [
+            "isc2-cc.packet-paths"
+          ]
+        },
+        {
+          "id": "network-defenses",
+          "title": "Firewalls, wireless and embedded systems",
+          "objectiveIds": [
+            "4.1"
+          ],
+          "blocks": [
+            "isc2-cc.network-defenses"
+          ]
+        },
+        {
+          "id": "network-architecture",
+          "title": "Segmentation, defense in depth and Zero Trust",
+          "objectiveIds": [
+            "4.2"
+          ],
+          "blocks": [
+            "isc2-cc.network-architecture"
+          ]
+        },
+        {
+          "id": "cloud-security",
+          "title": "Cloud models and shared responsibility",
+          "objectiveIds": [
+            "4.3"
+          ],
+          "blocks": [
+            "isc2-cc.cloud-security"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-operations",
+      "title": "Security Operations and Incident Response",
+      "weight": 17.3,
+      "objectives": [
+        {
+          "id": "5.1",
+          "description": "Understand data security"
+        },
+        {
+          "id": "5.2",
+          "description": "Understand security operations"
+        },
+        {
+          "id": "5.3",
+          "description": "Understand Incident Response (IR)"
+        },
+        {
+          "id": "5.4",
+          "description": "Understand asset protection"
+        },
+        {
+          "id": "5.5",
+          "description": "Understand security testing"
+        }
+      ],
+      "topics": [
+        {
+          "id": "data-security",
+          "title": "Data handling, encryption and hashing",
+          "objectiveIds": [
+            "5.1"
+          ],
+          "blocks": [
+            "isc2-cc.data-security"
+          ]
+        },
+        {
+          "id": "security-monitoring",
+          "title": "Logging, triage and threat intelligence",
+          "objectiveIds": [
+            "5.2"
+          ],
+          "blocks": [
+            "isc2-cc.security-monitoring"
+          ]
+        },
+        {
+          "id": "incident-response",
+          "title": "Incident response plans and exercises",
+          "objectiveIds": [
+            "5.3"
+          ],
+          "blocks": [
+            "isc2-cc.incident-response"
+          ]
+        },
+        {
+          "id": "asset-protection",
+          "title": "Asset lifecycle and controlled changes",
+          "objectiveIds": [
+            "5.4"
+          ],
+          "blocks": [
+            "isc2-cc.asset-protection"
+          ]
+        },
+        {
+          "id": "security-testing",
+          "title": "Security testing and readiness",
+          "objectiveIds": [
+            "5.5"
+          ],
+          "blocks": [
+            "isc2-cc.security-testing"
+          ]
+        }
+      ]
+    }
+  ]
+}

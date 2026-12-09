@@ -1,0 +1,8 @@
+[
+  {
+    "id": "security-testing-recall",
+    "conceptId": "security-testing",
+    "prompt": "What is the purpose of purple teaming?",
+    "answer": "Bring offensive simulation and defensive operations teams together to improve and validate monitoring and response."
+  }
+]

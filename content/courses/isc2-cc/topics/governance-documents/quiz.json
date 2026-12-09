@@ -1,0 +1,37 @@
+[
+  {
+    "id": "governance-documents-check",
+    "objectiveIds": [
+      "1.3"
+    ],
+    "type": "single",
+    "prompt": "Which document typically gives a technician step-by-step instructions for checking device encryption?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "A law",
+        "rationale": "A legal requirement can drive the decision but generally does not describe this organization's internal tool workflow."
+      },
+      {
+        "id": "a",
+        "text": "A procedure",
+        "rationale": "A procedure describes the steps and evidence expected for an operational task."
+      },
+      {
+        "id": "b",
+        "text": "A policy",
+        "rationale": "A policy expresses direction and typically leaves implementation steps to procedures."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

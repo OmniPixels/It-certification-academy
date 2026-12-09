@@ -1,0 +1,8 @@
+[
+  {
+    "id": "purview-retention-recall",
+    "conceptId": "purview-retention",
+    "prompt": "How do broad retention policies and retention labels differ?",
+    "answer": "A policy typically applies across configured locations. A label attaches behavior to selected items."
+  }
+]

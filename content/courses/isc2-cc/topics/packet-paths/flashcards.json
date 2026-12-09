@@ -1,0 +1,8 @@
+[
+  {
+    "id": "packet-paths-recall",
+    "conceptId": "packet-paths",
+    "prompt": "What differs between an IP address and a transport port?",
+    "answer": "An IP address is used to address and route traffic to an endpoint. A port identifies a transport endpoint for a service."
+  }
+]

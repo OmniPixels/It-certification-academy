@@ -1,0 +1,8 @@
+[
+  {
+    "id": "cloud-security-recall",
+    "conceptId": "cloud-security",
+    "prompt": "Which service model typically leaves guest OS patching to the customer?",
+    "answer": "Infrastructure as a service, subject to the product's actual contract and management options."
+  }
+]

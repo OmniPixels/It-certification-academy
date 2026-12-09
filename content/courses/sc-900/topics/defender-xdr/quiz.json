@@ -1,0 +1,37 @@
+[
+  {
+    "id": "defender-xdr-check",
+    "objectiveIds": [
+      "sc-900.3.4.3"
+    ],
+    "type": "single",
+    "prompt": "Which product is most directly focused on threat detection and response on an enrolled workstation?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Microsoft Purview Compliance Manager",
+        "rationale": "It helps manage compliance assessments and improvement actions."
+      },
+      {
+        "id": "a",
+        "text": "Microsoft Defender for Endpoint",
+        "rationale": "It supplies supported endpoint protection and detection and response."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft Defender for Office 365",
+        "rationale": "This product focuses on supported messaging and collaboration workloads."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

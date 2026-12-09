@@ -1,0 +1,37 @@
+[
+  {
+    "id": "professional-ethics-check",
+    "objectiveIds": [
+      "1.5"
+    ],
+    "type": "single",
+    "prompt": "A supervisor asks you to suppress a confirmed and material security exception. What is the best initial professional response?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Preserve the record and raise the concern through the approved process",
+        "rationale": "This preserves accurate evidence and limits disclosure to authorized channels."
+      },
+      {
+        "id": "b",
+        "text": "Publish the underlying records immediately",
+        "rationale": "That can expose confidential information and exceed your authority."
+      },
+      {
+        "id": "c",
+        "text": "Delete the exception because a manager requested it",
+        "rationale": "Deleting accurate material evidence can mislead decision-makers."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

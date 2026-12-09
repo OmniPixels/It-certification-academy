@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure-compute-check",
+    "objectiveIds": [
+      "az-900.2.2.2"
+    ],
+    "type": "single",
+    "prompt": "Which Azure option manages a group of VM instances that can scale in count?",
+    "choices": [
+      {
+        "id": "c",
+        "text": "Azure DNS",
+        "rationale": "DNS hosts name records and does not provision compute instances."
+      },
+      {
+        "id": "a",
+        "text": "Azure Virtual Machine Scale Sets",
+        "rationale": "Scale sets manage groups of virtual machines and can adjust capacity."
+      },
+      {
+        "id": "b",
+        "text": "Azure Virtual Desktop",
+        "rationale": "Virtual Desktop delivers desktops and applications to users."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

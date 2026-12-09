@@ -1,0 +1,37 @@
+[
+  {
+    "id": "identity-lifecycle-check",
+    "objectiveIds": [
+      "3.1"
+    ],
+    "type": "single",
+    "prompt": "An employee transfers departments and still has former access. Which process should correct this?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Review the move and remove entitlements that no longer have an approved purpose",
+        "rationale": "A mover must have permissions adjusted in both directions to prevent privilege accumulation."
+      },
+      {
+        "id": "b",
+        "text": "Add the new role and keep old roles indefinitely",
+        "rationale": "This creates persistent access beyond current responsibilities."
+      },
+      {
+        "id": "c",
+        "text": "Ask the employee to remember not to open the old application",
+        "rationale": "Relying on memory leaves the authorization in place."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

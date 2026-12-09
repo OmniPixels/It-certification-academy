@@ -1,0 +1,8 @@
+[
+  {
+    "id": "accounting",
+    "conceptId": "accountability",
+    "prompt": "What does accounting add to AAA?",
+    "answer": "Records of access activity and outcomes that support auditing and investigation."
+  }
+]

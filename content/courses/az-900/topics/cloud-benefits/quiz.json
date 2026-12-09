@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cloud-benefits-check",
+    "objectiveIds": [
+      "az-900.1.2.1"
+    ],
+    "type": "single",
+    "prompt": "What action is horizontal scaling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Adding more application instances behind a traffic distribution layer",
+        "rationale": "Horizontal scaling increases instance count."
+      },
+      {
+        "id": "b",
+        "text": "Increasing the processor capacity of one virtual machine",
+        "rationale": "This increases the size of one instance, which is vertical scaling."
+      },
+      {
+        "id": "c",
+        "text": "Creating an additional billing tag",
+        "rationale": "A tag supports organization or allocation and does not add serving capacity."
+      }
+    ],
+    "correctIds": [
+      "a"
+    ],
+    "difficulty": "applied",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]
